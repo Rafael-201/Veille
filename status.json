@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:16:04Z",
+ "generated_at": "2026-11-29T06:17:35Z",
  "sources": [
   {
    "name": "CNBC",
@@ -269,17 +269,17 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 31
+   "archived": 32
   },
   {
    "name": "Transactions · Europe",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Europe+OR+UK+OR+London+OR+Spain+OR+Germany+OR+Italy+OR+Portugal+OR+Greece+OR+Netherlands+OR+Switzerland%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 42
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 43
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 64
+   "archived": 65
   },
   {
    "name": "Marchés · Asie-Pacifique",
