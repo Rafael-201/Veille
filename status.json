@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:17:35Z",
+ "generated_at": "2026-11-29T07:30:02Z",
  "sources": [
   {
    "name": "CNBC",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 90
+   "archived": 91
   },
   {
    "name": "SpaceNews",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 51
+   "archived": 50
   },
   {
    "name": "Transactions · Amérique latine",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 34
+   "archived": 35
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 85
+   "archived": 84
   },
   {
    "name": "Marchés · Amérique latine",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 82
+   "archived": 81
   },
   {
    "name": "Marchés · Europe (FR)",

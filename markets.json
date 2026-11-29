@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:17:36Z",
+ "generated_at": "2026-11-29T07:30:04Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -95,10 +95,10 @@
    "symbol": "^TASI.SR",
    "name": "Tadawul (TASI)",
    "region": "moyen-orient",
-   "last": 9923.65,
-   "change_pct": 0.1,
-   "month_pct": 0.1,
-   "date": "2026-11-26",
+   "last": 9942.53,
+   "change_pct": 0.19,
+   "month_pct": 0.19,
+   "date": "2026-11-29",
    "currency": "SAR"
   },
   {
