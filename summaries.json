@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T06:17:57Z",
+ "generated_at": "2026-11-29T06:17:18Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Wall Street signe sa meilleure semaine depuis plus d'un an, tandis que la France encaisse une récession technique et une perspective négative de S&P.",
+   "titre": "Wall Street signe sa meilleure semaine en plus d'un an grâce au rebond de l'IA, tandis que la correction du KOSPI et la chute du peso pèsent sur les marchés émergents.",
    "points": [
     {
-     "texte": "Les actions américaines ont bondi vendredi pour clore une semaine erratique, la meilleure pour Wall Street depuis plus d'un an : le Nasdaq a gagné 2,31 %, Wall Street clôturant en hausse une semaine particulièrement nerveuse.",
+     "texte": "Wall Street a clôturé en hausse une semaine erratique, sa meilleure depuis plus d'un an, portée par le rebond des valeurs de l'IA malmenées. En Asie, les actions ont reculé sur fond de doutes autour de l'IA et de craintes tarifaires.",
      "articles": [
       {
        "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year",
@@ -14,89 +14,29 @@
        "source": "Chattanooga Times Free Press"
       },
       {
-       "titre": "US Stock Market Trends (November 28): Nasdaq up 2.31%, Anthropic gains nearly 11%, Dow records largest weekly gain in f…",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkRNcTZxT2VmYlJNVmNaajdBMmd2SzFEU1FER1JYS1dmTFJvRkRCLWNPWEsyc3MwRW5KRExVU25kSHE4ejRoV0N5U0NQbjlvcUh2ckFiT3NZUElVajdwV1VTRTh2OVR5aFZwRVFOZ2R2WWdzTDN6WHVOTWJZSXpsTEl4VG5KeEZrdUpaN18zMGd5ZDF5Z2k2Q0psLTg3Tlp6ZjB4N2htWkw2ckp0S0JmcXR4UzVsYV9qcHVPZw?oc=5",
-       "source": "深潮TechFlow"
+       "titre": "Wall Street ends higher as battered AI stocks gain in volatile week",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VY2dOdng2NUJIamtDMktqMVpUdVdrZHhJR1o4VVZKR0VlVzRhTFRBSkxTcFJNMzdwS0JfU1ZKbEFDb2RTX0F1ZTNlcVphUQ?oc=5",
+       "source": "Ammon News"
       },
       {
-       "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0ptbEwtbWEwNjM0ZElIaDlWY2FHNHNwdDVVRzRnN3I0MksyeC1CajU0RU80eHdyaU9WUjNBajZ4SVVza0dzRjk0T2FZYi1rcnprMjgyajA5a3g0U3hrVTBaNGRVeS1BbFFlMkFCcEEzcE9UTmVOckUtc0FoSWJGTDE0Ui1GTHlqUXU0c296a3U2UFFPY2NBX3ZhNVFvaUllZHZJQkZSbTQzS2pWMWtFNWRFNjN5cnJuOU42LS1pdDFqVU1JOFZDN0Y2QWZaaE1zcmpYSkxLN2trc1BHMV9YbUphaWxUblJlMlBpem91dkIxMUxWWG9SUHBn?oc=5",
-       "source": "Bourse Direct"
+       "titre": "Asian Stocks Lower on AI Doubts, Tariff Jitters",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDJ1MnFNV1NLNlMxbENCQUxMcTYxQm5OWEZ4WHlSWDJIaU12aTdYZGh4VmRPX1pWV096MFA5WU5zT2FQTTlKRXlvV2lrNmY5Ul85Z1ZRaVFrZDVRRW9DQ1BzU0M2cVRQRWxFbE4yaDFTS0hBRUVjZnVUZGQ4Z25XZWNLajFCY0xubkVNQlJLcmJpZE9vMGg3M3hNR1Z5Zw?oc=5",
+       "source": "WSJ"
       }
      ]
     },
     {
-     "texte": "Les valeurs cotées liées à l'IA et à l'espace ont mené le rebond : Anthropic a gagné près de 11 % et SpaceX plus de 4 %, après l'annonce par Elon Musk de dons d'actions annuels aux enfants américains ; Nvidia reste toutefois volatile après une forte baisse en novembre.",
+     "texte": "La correction du KOSPI frappe la Corée du Sud : le géant national des retraites a perdu 151 milliards de dollars et le bénéfice net des banques d'épargne a fondu de 72 % au troisième trimestre. En Inde, le Sensex (-0,69 %) et le Nifty (-0,75 %) ont mis fin à quatre semaines de hausse, et le peso mexicain a connu sa pire semaine en cinq ans à 19,65 pour un dollar.",
      "articles": [
       {
-       "titre": "Here's Why Anthropic Stock Rallied on Friday -- and Why Wall Street Analysts Say It's Still a Buy Right Now",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0tBaVVMMEhVcW8xV0hHZkMtTHdtcmd6QXBGTnhnd1NobXRYa0hwcThnR3hjTGFoWHZRaDhYeVIzc0RacTN2WExzVHQ5MWFidmtRbkNwQkNCMDYwcnZsTE9ka01uMG1XMVA3NTRZcUIwT2hiWkczRVJnNG50NDlPOGo0VllVUGpCM0ZxQzNZZS15Q0VIOEVFbWhQeTF6cW8?oc=5",
-       "source": "Yahoo Finance"
+       "titre": "South Korea's Pension Giant Sheds $151 Billion as KOSPI Correction Bites",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PSFpCSGU1VlJndGtweEFSSDBJNWdHOFpqRE1xVFp0TTN5YllqamEyQk9vM2FzT0hrcTZJdkQ4LTFhYUd5bmozaVo0b1Z4NEFKRVA1TThuV3A5TjVLYmtrdUdsRGR3bDlzRk9WX0VoNnh6aXR0aGc?oc=5",
+       "source": "BigGo Finance"
       },
       {
-       "titre": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-       "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-       "source": "CNBC"
-      },
-      {
-       "titre": "Nasdaq 100 Forecast: Nasdaq plunges as Nvidia selloff continues",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTR5VzRQbGd4WHVXa1hPbzl5X3lUTmZtY0p1RzJPTmRTTmJ3OXhWRUxIUk1VS2xMdmJXQllLSjVLMkZuRGluUFl6c2swVGVVa2QzNXBBcnozSEJMbk0tY3hnMlM3cGtDWlJyTnk2ZDU2dzI3Ry1EVVNMcUEyaV80bkc0Q3lsYktTdi1hQXpGQTZkb1BfWWZrNTJVaU94anN0YTJ1dXNjVzZseU5ra2c?oc=5",
-       "source": "FOREX.com"
-      }
-     ]
-    },
-    {
-     "texte": "En France, l'Insee a annoncé un recul de 0,2 % de l'activité au troisième trimestre (contre -0,1 % attendu), plaçant le pays en récession technique ; S&P a maintenu la note A+ mais abaissé sa perspective de stable à négative, invoquant les incertitudes budgétaires et politiques. Le CAC 40 a fini la séance en hausse de 0,58 %.",
-     "articles": [
-      {
-       "titre": "La croissance patine plus que prévu, la France techniquement en récession",
-       "url": "https://www.liberation.fr/economie/la-croissance-patine-plus-que-prevu-la-france-techniquement-en-recession-20261127_LD37KX77AVFLBO65UP6QJDPNLY/",
-       "source": "Libération Économie"
-      },
-      {
-       "titre": "Dette : S&P dégrade la perspective française de stable à négative, mais maintient sa note à A+",
-       "url": "https://www.liberation.fr/economie/dette-sp-degrade-la-perspective-francaise-de-stable-a-negative-mais-maintient-sa-note-a-a-20261127_Z5M25BQXERGLXLJDRM5MDHTN5Q/",
-       "source": "Libération Économie"
-      },
-      {
-       "titre": "+0,58% pour le CAC 40, OPA, IA... Le journal de la Bourse du vendredi 27 novembre 2026",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONGNTZDBrZk9qYl94cE91NVhkbG1GMFBHeFZ4a1ppYmRFWmxKOEx6UnZCWTNCSl9sYmVBOXdOdmhueC1NMUs0U2pDT1FlWnFLRWRlS3B4ekpubnBuMmtJVUFiblJTVTIzZHJrOGU3TENkV3k5emEwSXRJT3pGelhJeTIyUHVQUjZ2S2F1blBCZlFZUnhQT2MwNTlZU1BWakJZdVpWaHBJdl9TV2E5THN1bzRLRlI3TDlqanZOZzktQTBtc1kxMDA0?oc=5",
-       "source": "MoneyVox"
-      }
-     ]
-    },
-    {
-     "texte": "L'Europe a enregistré de fortes hausses hebdomadaires, les valeurs des semi-conducteurs et minières tirant les indices (+1,1 % vendredi) avant les élections en Espagne, dont l'économie affiche une croissance deux fois supérieure à la zone euro malgré une forte colère sociale.",
-     "articles": [
-      {
-       "titre": "European stocks close up 1.1% as chipmakers and miners extend rebound",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0R0QkxtQms4QWsxODl4VGxGNmtjT2c4VXJZNGZYLTJXWkhCbHpHN3NIZVhsYXlha0xKNC1NX2xUS1VWaC03Yy1zVjdpT0c2UEpGUzdWWHJhaXNWOVZRT0NESVhaSXhFTng1a0V1UUZ3T1U4cWhZSGxxLWhQTFJOanVLNENaejd6NmJ6Z2RTS1JCQQ?oc=5",
-       "source": "MLQ.ai"
-      },
-      {
-       "titre": "European shares log strong weekly gains; markets await Spanish election By Reuters",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRl9ObHpBMTMwdjAxVzNqY3NnWllCXzk0TFozclVSS1I0NkRkb25UbjVyUllmd25PVjk4UHA3VEpiMU8tUzVNM182MGxSaHhRc1lvaWlVOUkxN2lZVzBTeGhzUVRjb2x1Q0sxQTNqQWJjX08xMXFFdndLYnRlZXdHUVpaTlc0SmpSRUNMM0JzbzJxQS11d1RBZGN5a25VTTFOc2ZoeUlBcHp2c01tbTJfMA?oc=5",
-       "source": "Investing.com"
-      },
-      {
-       "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
-       "url": "https://www.bfmtv.com/economie/international/l-economie-espagnole-fait-rever-toute-l-europe-et-pourtant-les-espagnols-n-en-peuvent-plus-comment-expliquer-cette-colere-sociale-qui-peut-emporter-le-gouvernement-socialiste_AN-202611280101.html",
-       "source": "BFM Business"
-      }
-     ]
-    },
-    {
-     "texte": "En Asie et sur les émergents, le Shanghai Composite a bondi de 3,73 % en une séance et le Hang Seng de 2,07 %, tandis que le Sensex et le Nifty ont reculé sur la semaine sous l'effet de la hausse du pétrole (Brent au-dessus de 97 dollars) et que le peso mexicain a signé sa pire semaine en cinq ans.",
-     "articles": [
-      {
-       "titre": "China's Shanghai Composite Soars 3.73% in One Day as Combined Turnover Nears 2 Trillion Yuan; Memory Chip Stocks Surge to Limit-Up",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6M3hob0FkRl9NMjRxY1dzQVgzeVdfeHlxNmgzeTJOX05NZmlCXzUtY0xyVVl2YW9BYXZsTFlyRzVfSWJmX0hxblNzWDNKQ1hUdzlsd3JjUFUybEtYeU9wYXFGc1oybERkN1ptcTBVQ0RMNW5wQkE?oc=5",
-       "source": "finance.biggo.com"
-      },
-      {
-       "titre": "Hang Seng Closes Up 2.07% as Asia Turns Risk-On",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbVdLMVVyMFl0NjNWb0J6TTYyZ2NMdHhxc1UtSkpmb0Q5MVlsVTFNYjNOdU96Nm9zY29ra2VyREkxV1NiMERVTnE2eEpHU2pTNkRNdE1ZdXdGazJSdnhaLTVYd2U5b2xpNmJaMFI3c3J4NFBkXzlmR1pSTW5QTUVfcTFiY1hNMEdzWk5FcUFHYlJQelAtVzhDOUFXbm5HWWZELUJIdS1NSldLSTVSb1ltS05fZWVXU0QwOXVQbFE1anpkakpmY3o4Sw?oc=5",
-       "source": "24/7 Wall St."
+       "titre": "South Korea's KOSPI Plunge Hits Savings Banks: Q3 Net Profit Evaporates 72%",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxd0NVZ2NOQk1TTi1xRkx2cnZKUGMxZXd6S3Ayam1GeGZLZi1UZnIzby13aEYtajFQUmxXNkVaWDZ5NWxLbU11Vm5pUWZmY0FyS0NlelJzZEQ5WVNXSGptbHlIYVlVb2g0aWNQZXJVbVUyU0hvdFE?oc=5",
+       "source": "BigGo Finance"
       },
       {
        "titre": "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally",
@@ -109,63 +49,133 @@
        "source": "BigGo Finance"
       }
      ]
+    },
+    {
+     "texte": "Le pétrole a reculé en novembre, les investisseurs anticipant un surplus avec la reprise des exportations du Moyen-Orient, mais la guerre en Iran pourrait remettre en cause ce scénario. En Inde, la banque centrale renforce sa surveillance des prêts adossés à l'or (247 milliards de dollars) après la chute du métal, et le jeton crypto de World Liberty Financial, soutenu par la famille Trump, a perdu plus de la moitié de sa valeur.",
+     "articles": [
+      {
+       "titre": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+       "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+       "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+       "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "texte": "En France, le ministre du Commerce Serge Papin juge « inévitable » l'inflation alimentaire avant les négociations commerciales, et les commerçants espèrent que le Black Friday et les fêtes relanceront une activité freinée depuis mi-octobre. L'UE envisage de revenir sur son accord de libre-échange avec la Turquie pour protéger l'automobile européenne, et l'Espagne porte son salaire minimum à 1 286 euros en 2027.",
+     "articles": [
+      {
+       "titre": "\"L'inflation dans l'alimentaire est inévitable\": Serge Papin, le ministre du Commerce, avertit sur l'augmentation des prix",
+       "url": "https://www.bfmtv.com/economie/l-inflation-dans-l-alimentaire-est-inevitable-serge-papin-le-ministre-du-commerce-avertit-sur-l-augmentation-des-prix_AD-202611290116.html",
+       "source": "BFM Business"
+      },
+      {
+       "titre": "Black Friday et fêtes de fin d'année: les commerçants espèrent renouer avec une activité soutenue après plusieurs semaines difficiles",
+       "url": "https://www.bfmtv.com/economie/video-black-friday-et-fetes-de-fin-d-annee-les-commercants-esperent-renouer-avec-une-activite-soutenue-apres-plusieurs-semaines-difficiles_VN-202611290114.html",
+       "source": "BFM Business"
+      },
+      {
+       "titre": "«Made in Europe» : la Turquie, victime collatérale de la guerre commerciale entre Bruxelles et Pékin ?",
+       "url": "https://www.liberation.fr/economie/transports/made-in-europe-la-turquie-victime-collaterale-de-la-guerre-commerciale-entre-bruxelles-et-pekin-20261128_JKUFBAHCKZBHVD2IOVOU53DBI4/",
+       "source": "Libération Économie"
+      },
+      {
+       "titre": "SMI 2027 en Espagne : le salaire minimum passe à 1 286 euros",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVg1N2p4c3VTXzFRVDJkZzB0cXZGbmNLV0lhalZJVFNvNlg4em91TmFFeVdUc2VIdklxTGtUNy1hNWh6RWxxTGVoWjgyclBpQmFmb1o0Znhyano2N2tKcXBnZTgtdzhVMnNuRG5oMVdFMmZMdlRZbEVHM0xDX3pvTE9EQlBlSG1k?oc=5",
+       "source": "Le Courrier d'Espagne -"
+      }
+     ]
+    },
+    {
+     "texte": "La Bourse de Johannesburg discute avec le groupe nigérian Dangote d'une cotation secondaire de sa raffinerie. Apple et OpenAI s'accusent mutuellement de vol de secrets industriels et de débauchage, et deux syndicats d'Aéroports de Paris ont déposé un préavis de grève du 17 au 20 décembre.",
+     "articles": [
+      {
+       "titre": "JSE in talks with Nigeria's Dangote Group over secondary listing for oil refinery",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTl9FNUxtR243OVZwN1VHRS1reWFwbk5YVVp4NTRRZDZWb3NvdnpOcVRfV0c4VTg5OEJ6QjhrcUpaSnRJT0FfbHJ2N3FWNElwTktrOHlJWi12SHFvMExvTVl0MUd2YmtCbFp5YUJWLTlJUE9QTllmMF9DNDV2cExxR1lzUVJQMGpJdGFVcjJjbFI1Zmw3dHZveUotb09VNXNUeHg4VW1n?oc=5",
+       "source": "EWN"
+      },
+      {
+       "titre": "JSE targets secondary listing of Dangote Refinery in Johannesburg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDN6TmNIS2oxRFpvZXhzUndlVW5wYzRTV1lmVUxweERMWVFPQnB3S0N1R2xHWmNQUW10bnhhdVMyMDVHZTc1cjR4a2F3WE5DYmo2VW1yYkJVaGpHYnFwd09WbFlwU3JVbnRKZWM5YzNCek9nMWZpUUwxMmlzbHJWUWJDYldBLXlLSFZXY043NU5PeWprcXdoQkNnTHRORGJUVjlUXw?oc=5",
+       "source": "Nairametrics"
+      },
+      {
+       "titre": "Apple et OpenAI s’accusent mutuellement de vol, sur fond de course aux objets connectés",
+       "url": "https://www.liberation.fr/economie/economie-numerique/apple-et-openai-saccusent-mutuellement-de-vol-sur-fond-de-course-aux-objets-connectes-20261128_ZMCKZHS73RE5RC2KGTEGWL7H7I/",
+       "source": "Libération Économie"
+      },
+      {
+       "titre": "Aéroports de Paris : un préavis de grève déposé au début des vacances de Noël",
+       "url": "https://www.liberation.fr/economie/social/aeroports-de-paris-un-preavis-de-greve-depose-au-debut-des-vacances-de-noel-20261128_Y7IDDYNOXZB25KYUPB2CPNZ6MM/",
+       "source": "Libération Économie"
+      }
+     ]
     }
    ]
   },
   "science": {
-   "titre": "Climat, recyclage et santé dominent une actualité scientifique où l'Antarctique est mis en cause dans la journée la plus chaude jamais mesurée.",
+   "titre": "Biomédecine et géosciences dominent : un frein moléculaire à la régénération des nerfs, CRISPR utilisé pour contrôler les gènes et un moteur tectonique daté de 2,5 milliards d'années.",
    "points": [
     {
-     "texte": "Une nouvelle étude attribue un rôle à l'Antarctique dans le record de la journée la plus chaude jamais mesurée sur Terre, le 22 juillet 2024, en éclairant son influence sur les fluctuations de la température moyenne mondiale.",
+     "texte": "Des chercheurs du Mount Sinai ont identifié une protéine qui freine la régénération des fibres nerveuses ; la lever a amélioré la récupération motrice et sensorielle de souris blessées. Des traitements basés sur CRISPR qui activent ou désactivent des gènes, sans les modifier, sont par ailleurs testés en essais cliniques.",
      "articles": [
       {
-       "titre": "Le 22 juillet 2024, la Terre connaît sa journée la plus chaude jamais mesurée : deux ans plus tard, les chercheurs mettent en cause l'Antarctique",
-       "url": "https://www.futura-sciences.com/planete/actualites/climat-22-juillet-2024-terre-connait-journee-plus-chaude-jamais-mesuree-deux-ans-plus-tard-chercheurs-mettent-cause-antarctique-139612/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Côté énergie et matériaux, l'Australie a installé tant de panneaux solaires qu'un dispositif gouvernemental offre depuis juillet 2026 trois heures d'électricité gratuite par jour à certains foyers, et des chercheurs de Virginia Tech ont transformé du PVC, l'un des plastiques les plus difficiles à recycler, en ingrédient d'huile moteur haute performance.",
-     "articles": [
-      {
-       "titre": "Les Australiens ont installé tellement de panneaux solaires que, depuis juillet 2026, certains foyers bénéficient de trois heures d'électricité gratuite par jour",
-       "url": "https://www.futura-sciences.com/tech/actualites/panneaux-solaires-australiens-ont-installe-tellement-panneaux-solaires-que-depuis-juillet-2026-certains-foyers-beneficient-trois-heures-electricite-gratuite-jour-139605/#xtor%3DRSS-8",
-       "source": "Futura"
+       "titre": "Why damaged nerves struggle to heal may come down to a single protein",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+       "source": "ScienceDaily"
       },
       {
-       "titre": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-       "source": "ScienceDaily"
-      }
-     ]
-    },
-    {
-     "texte": "En santé, un implant stimulant le nerf vague a ralenti la croissance et la propagation du cancer du pancréas chez la souris en rendant les tumeurs plus sensibles à l'immunothérapie ; une autre étude identifie la petite enfance et l'entrée à l'école comme les deux périodes où les écrans nuisent le plus à l'apprentissage et à la mémoire.",
-     "articles": [
-      {
-       "titre": "Vagus nerve stimulation slows growth and spread of pancreatic cancer",
-       "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "CRISPR is now being used to control genes, not just edit them",
+       "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
-      },
-      {
-       "titre": "Scientists identify two ages when children may be most vulnerable to screen time",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-       "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "Google DeepMind explore quatre scénarios pour faire émerger une intelligence artificielle supérieure à celle des humains, tandis qu'une équipe internationale a révélé par imagerie aux rayons X la remarquable ingénierie de la défense spiralée du narval.",
+     "texte": "Une vaste étude française pointe un risque sanitaire lié aux moisissures, présentes dans près d'un logement sur quatre en France. Les recommandations de la Société européenne de cardiologie fixent désormais un objectif de tension systolique de 120 à 129 après 60 ans.",
      "articles": [
       {
-       "titre": "Google DeepMind envisage quatre scénarios pour faire émerger une intelligence supérieure à celle des humains",
-       "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-deepmind-envisage-quatre-scenarios-faire-emerger-intelligence-superieure-celle-humains-139689/#xtor%3DRSS-8",
+       "titre": "Vous avez des traces de moisissures chez vous ? Une vaste étude française révèle un risque pour votre santé",
+       "url": "https://www.futura-sciences.com/sante/actualites/asthme-vous-avez-traces-moisissures-chez-vous-vaste-etude-francaise-revele-risque-votre-sante-139601/#xtor%3DRSS-8",
        "source": "Futura"
       },
       {
-       "titre": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+       "titre": "Ce n'est plus 14 : après 60 ans, la tension visée par les nouvelles recommandations européennes est plus basse qu'avant",
+       "url": "https://www.futura-sciences.com/sante/actualites/hypertension-ce-nest-plus-14-apres-60-ans-tension-visee-nouvelles-recommandations-europeennes-plus-basse-quavant-prf21-139432/#xtor%3DRSS-8",
+       "source": "Futura"
+      }
+     ]
+    },
+    {
+     "texte": "Une empreinte chimique dans des roches anciennes suggère que la tectonique des plaques s'est mise en marche il y a environ 2,5 milliards d'années. En Chine, une découverte de 30 millions de tonnes d'uranium sous le désert d'Ordos est présentée comme un bouleversement pour la course au nucléaire.",
+     "articles": [
+      {
+       "titre": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la course mondiale au nucléaire",
+       "url": "https://www.futura-sciences.com/planete/actualites/geologie-sous-desert-chine-aurait-mis-main-tresor-pourrait-course-mondiale-nucleaire-g6r7-139696/#xtor%3DRSS-8",
+       "source": "Futura"
+      }
+     ]
+    },
+    {
+     "texte": "Selon l'université d'État de l'Oregon, les carouges à épaulettes sauraient distinguer les serpents venimeux des espèces peu dangereuses sans jamais les avoir rencontrés.",
+     "articles": [
+      {
+       "titre": "Blackbirds may recognize venomous snakes without ever encountering them",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
        "source": "ScienceDaily"
       }
      ]
@@ -173,140 +183,105 @@
    ]
   },
   "spatial": {
-   "titre": "La militarisation de l'espace s'accélère, avec 71,8 milliards de dollars investis par les gouvernements dans la défense spatiale.",
+   "titre": "SpaceX enchaîne les missions, du ravitaillement de l'ISS par Cygnus XL au lancement reporté pour la Space Force, pendant que Rocket Lab bat un record avec Electron.",
    "points": [
     {
-     "texte": "Selon l'étude Space Defense & Security de Novaspace, les gouvernements ont investi environ 71,8 milliards de dollars dans la défense et la sécurité spatiales en 2025 ; dans le même esprit, deux entreprises européennes ont signé un accord pour étudier le largage de missiles depuis l'orbite.",
+     "texte": "Un Falcon 9 doit lancer le 29 novembre le cargo Cygnus XL de Northrop Grumman vers l'ISS depuis Cap Canaveral : la mission NG-25 est le 25e vol de Cygnus dans le cadre du contrat de ravitaillement commercial de la NASA.",
      "articles": [
       {
-       "titre": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-       "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-       "source": "SpaceNews"
-      },
-      {
-       "titre": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-       "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-       "source": "Space.com"
-      }
-     ]
-    },
-    {
-     "texte": "Les nouveaux lanceurs progressent : le booster Nova Pathfinder de Stoke Space est arrivé au SLC-14 en vue d'un premier lancement début 2027, et Atmos fera voler sa première capsule de retour Phoenix sur la mission Bandwagon 3 de SpaceX ce printemps.",
-     "articles": [
-      {
-       "titre": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-       "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+       "titre": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+       "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
        "source": "NASASpaceflight"
       },
       {
-       "titre": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-       "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-       "source": "Space.com"
+       "titre": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+       "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+       "source": "Spaceflight Now"
       }
      ]
     },
     {
-     "texte": "La NASA prépare la mission de ravitaillement NG-25 de Northrop Grumman vers l'ISS, qui embarquera un système inédit de production de cultures dans l'espace, et l'astronaute Andre Douglas, spécialiste de mission d'Artemis III, a visité le bâtiment d'assemblage du Kennedy Space Center.",
+     "texte": "SpaceX a annulé le lancement de la mission USSF-380 depuis Vandenberg, le septième vol au service d'une constellation de satellites de données de la Space Force américaine.",
      "articles": [
       {
-       "titre": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-       "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-       "source": "NASA"
-      },
+       "titre": "SpaceX scrubs launch for U.S. Space Force’s data network",
+       "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+       "source": "Spaceflight Now"
+      }
+     ]
+    },
+    {
+     "texte": "Rocket Lab a établi un nouveau record pour sa fusée légère Electron avec la mission « Night Owls Never Sleep », qui a placé en orbite un satellite radar à synthèse d'ouverture pour la société japonaise Synspective le 27 novembre.",
+     "articles": [
       {
-       "titre": "Artemis III Astronaut Andre Douglas Visits VAB",
-       "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-       "source": "NASA"
+       "titre": "Rocket Lab Electron launch marks new record for small-lift rocket",
+       "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+       "source": "Spaceflight Now"
+      }
+     ]
+    },
+    {
+     "texte": "Face au coût de la construction sur la Lune, des recherches explorent l'usage du régolithe lunaire, associé à du carton recyclé, pour bâtir la future base de la NASA.",
+     "articles": [
+      {
+       "titre": "How moon dust and recycled cardboard could help NASA build its lunar base",
+       "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
+       "source": "Space.com"
       }
      ]
     }
    ]
   },
   "hotellerie": {
-   "titre": "Les transactions animent le secteur, de la vente d'Accent Inns et Hotel Zed pour 210 millions au rachat d'un hôtel des Pyrénées par Lionel Messi.",
+   "titre": "Les transactions animent l'hôtellerie européenne, de Venise aux Pyrénées, tandis qu'Accor mise sur une forte croissance en Espagne.",
    "points": [
     {
-     "texte": "Synvest a finalisé le rachat des chaînes canadiennes Accent Inns et Hotel Zed pour 210 millions de dollars ; Corendon acquiert quatre hôtels à Miami Beach pour 36,2 millions d'euros et iAM Capital l'Empire Hotel à Rome via son fonds ICE III.",
+     "texte": "H10 Hotels acquiert un quatre-étoiles à Venise, son deuxième hôtel dans la ville. À Évian, le rachat de l'ancien Hilton s'accompagne d'une rénovation et d'un nouveau concept lifestyle.",
      "articles": [
       {
-       "titre": "Synvest Buys Accent Inns, Hotel Zed for $210M",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM241TmVSSlhRQ20ydlROQWRmR2lMMjh2UEdjUThuN2FUd0FWNzZsR1h4emFSNUswaWJNd3J1SjRBOFBMUmZfR1BZTVFBSndnTG5pb2Q2U0g1ZTQ3QkpjRWdCSTRYZVU2WnBEZm0xeEFaZEllQ0NkY25kam1WbEJ1NlVSRFBHVUZUWWc?oc=5",
-       "source": "Wisevoter"
-      },
-      {
-       "titre": "$210M sale of BC hotel chains Accent Inns and Hotel Zed now complete",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXJKc2czeFlsWHhKeDBQT1dyZjNxRjRsMEJqLXdpZkR2YS1NTU1MNGR4RXJFMEZ1Ynp5dEdtX3dNN3pKYjJTS3NlR21mQlpoWGxoV1JBM25SeU13MHNkOHlsN0VDVUNxdTRMdno4dkNMUlp1OUpBcU9KcWF2VDNEbGYwSWliY2JHWFJ4UUJabzFjdkdNZTdvYmRVWERJdDhWT0lvSF81Yw?oc=5",
-       "source": "KelownaNow"
-      },
-      {
-       "titre": "États-Unis | Corendon rachète quatre hôtels à Miami Beach pour 36,2 millions d’euros",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOENJQTNBWkxLT256eTRVczZVMmpLcGdDSXRkYUVxdl81SUxxN3BlazZmd1hkZF9EZ0dVbnhqZkNWU0RveWFSbWRlWVUxdUtFVjdWQkM0aGJScl9ad0YyTnJpZ2FRQmo0Q05uNGtUblJ2Rm1kWG5VZnlDOFBLdVNNYURBcF9BODVEbWc?oc=5",
+       "titre": "Italie | H10 Hotels acquiert un quatre étoiles à Venise, son deuxième hôtel dans la ville",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rTWxxX1lQel9xTHI3ek5yb3ZIVjlqcG1XeS1nRWZHUDA4Wk85Sk14cm44MENLLW5KLXRxa1ZUMnZ5X3JJWDhKdlJYdDJzUWcxYTRsM2xELXBJWWlMTlRHOEhneWpOQjlnSm5Fd0ZhQUQza2l5cmVVWWlBaw?oc=5",
        "source": "La Tribune de l'Hôtellerie"
       },
       {
-       "titre": "Italie | iAM Capital acquiert l’Empire Hotel à Rome via son fonds ICE III",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWVndVBTWWRLV1JKeGs1ZExoRGdlUHVaQ0FEOVNTV3VVU3A3ZkZwMVRlQnNIZ3ZXUUh0WTJwS1g5UnJyXzZXY0VpcG1oaHFleWZhRGJYNzRXeEVZUlg5QzFId0dkVGZZNDE5R1ViaU4waXhWcGxEOFZPOFdxdEJTZnhkLUtvUVAtclhRbVlR?oc=5",
-       "source": "La Tribune de l'Hôtellerie"
+       "titre": "Rénovation et nouveau concept lifestyle : les enjeux autour du rachat de l’ancien hôtel Hilton à Evian",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON21QX2lnWFBwSGRFQVZiU3p6NHNQY2E0YnpxMF80bDJiUGwxYmdZZFM5THB5dEdJa1lwX1F0ZFd2UFFkODRUNVJHd19MZDNwdG9KN0V1X1ZHbGtyT0thOGdhcjBTelFNSDU2amx3bEpaTmJhc1lEekNQcVRFSnRDZDNPM1AwdVpTY0VMUU42TUdOY1pBQ0d4Yy1DSU9aU0pjNVk2WDBWMmF5QVJiSEN1bFZnb295Q0pIblZLamd3QVNJREVzWTlLZEZFUHJEYXc?oc=5",
+       "source": "Le Messager"
       }
      ]
     },
     {
-     "texte": "Lionel Messi a acheté un hôtel de ski de 39 chambres dans les Pyrénées espagnoles, et le Milestone Hotel de Dubbo, en Australie, a été vendu pour environ 22 millions de dollars.",
+     "texte": "Lionel Messi a racheté un hôtel quatre étoiles de 39 chambres dans les Pyrénées espagnoles, portant son portefeuille immobilier au-delà de 250 millions de dollars.",
      "articles": [
       {
-       "titre": "Football star Lionel Messi buys 39-room ski hotel in Spain's Pyrenees",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORERsM3JiUUNQdG91STU2NWUtUHl5d2NyeXM3TmZYUWlDRVNsQzlXWE5xT1FoNUNNN0N1XzZqaXJ4bFhkNkVWWmJFT1ZiQlBiRXFVcXRQcWxvMFNuVElhaktjUUt6NndLcGRHckc3N3NZVHNURnJwVVZyX1hETHZOVS1FVTAwaGt2d1pRTzg0bEVoSzlzN213MmR5ZGVvRDBTbWZGNzd4d2t6QUIyME91UmtB?oc=5",
-       "source": "Billionaires.Africa"
+       "titre": "Lionel Messi: Argentine Billionaire buys 39-room hotel as property portfolio grows past $250 million",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVGM3bVpuQ25CSmtlTmNHVmpTV0sxdUdoLVZVUllUcVRuYzIwbVJzWjVmRm9Uam15OURIUlpFejhfV1RVSWpBR2pLLXBrVzhfRUwwbjNSVGcydnZIQ1pGLUxsMGI0U3B2SUNybHZPNmdhbmEwODh5bEgxcHVkNW55VzhpYjZxVG93Q0gySW9NLUJ3eGNka3hVRWUwMnFtV3l1LTZudEZVUHB0WFBmTkp0cU9oWENjc2dlQWtQWmZVdmJlUVdqR3hkV3g3YThxRkhJTERPemc0YXBLaWd2c3BMVC1HaF9BZw?oc=5",
+       "source": "Pulse Nigeria"
       },
       {
-       "titre": "Dubbo’s Milestone Hotel sold for circa $22m - HTL Property",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2FLbVpueTl1VW84czFKVDdsVTBuVGNqNWl4RmJsWUZNV1pqRXpQUWhRQl9peS1Tc3NPNHQ3ZTRWUlRCaFFXckVOTHdoQzY3SVpmdlFUTUZhT3BlU1VrX0lSd2hIaHI5MUNXZ29hTlBlTEtTQW5Nc18zTFZLUWgtQXlrRHpsR1U0VE9XSnBHcUo3R2luMmFKTjFkLXE2SmZIWjl6NzdXdVRZc19uSVpHa3d3SG9hZnNGbWY0U2wxTGNQOTAtSkJWVTZnMGE?oc=5",
-       "source": "The Hotel Conversation"
+       "titre": "Messi Buys Four Star Hotel in Spain's Pyrenees",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DcDk4RnEzeGx0TEVBLXgxWVI4cW5SMFYyaVJoM29sdFJPOWd5OXpSVGVZQzFJb25oeW9yWHJtcEk1VnBCTmVvX0dVZEhEeU1KNU5sNGtfWDRRcVRWaVBBR1Q3b29IUi1aX00tRHVjaw?oc=5",
+       "source": "www.suaralandak.co.id"
       }
      ]
     },
     {
-     "texte": "En France, octobre accélère la tendance des dix premiers mois (RevPAR +4,1 %), mais la croissance se concentre sur le haut de gamme et l'Île-de-France, tandis que la province recule ; à Cuba, les arrivées internationales ont chuté de 65,7 % à 507 083 touristes sur dix mois et 73 % des hôtels sont fermés.",
+     "texte": "Accor table sur une hausse de 35 % de la demande d'hébergement en Espagne d'ici 2036, après 96,8 millions de touristes internationaux en 2025, et en fait l'un de ses marchés prioritaires.",
      "articles": [
       {
-       "titre": "Tendances Hôtellerie France – Octobre 2026",
-       "url": "https://hospitality-on.com/fr/gestion-operationnelle/tendances-hotellerie-france-octobre-2026",
-       "source": "Hospitality ON"
-      },
-      {
-       "titre": "Cuba perd deux tiers de ses touristes en dix mois, 73 % de ses hôtels sont fermés",
-       "url": "https://hospitality-on.com/fr/hotellerie/cuba-perd-deux-tiers-de-ses-touristes-en-dix-mois-73-de-ses-hotels-sont-fermes",
+       "titre": "« Les chiffres parlent par eux-mêmes » : Accor table sur 35 % de croissance en Espagne d'ici 2036",
+       "url": "https://hospitality-on.com/fr/investisseurs/les-chiffres-parlent-par-eux-memes-accor-table-sur-35-de-croissance-en-espagne-dici",
        "source": "Hospitality ON"
       }
      ]
     },
     {
-     "texte": "Côté distribution, Hotelbeds accepte un taux de commission plus bas pour gagner des parts de marché et fait un pari de 112 millions de dollars en investissant dans de nouvelles sources de revenus ; au Royaume-Uni, les pertes de Leonardo illustrent les limites du modèle locatif face à la hausse des loyers et des coûts.",
+     "texte": "La 26e cérémonie des Hospitality Awards, organisée par Hospitality ON le 23 novembre, s'est conclue par un hommage à Evelyne Chabrot et un don de 5 000 euros à l'Institut Paoli-Calmettes.",
      "articles": [
       {
-       "titre": "Hotelbeds’ $112 Million Bet as Its Core Business Comes Under Pressure",
-       "url": "https://skift.com/2026/11/27/hotelbeds-112-million-bet-as-its-core-business-comes-under-pressure/",
-       "source": "Skift"
-      },
-      {
-       "titre": "Leonardo’s UK Loss Shows the Cost of Renting Hotels",
-       "url": "https://skift.com/2026/11/27/leonardos-uk-loss-shows-the-cost-of-renting-hotels/",
-       "source": "Skift"
-      }
-     ]
-    },
-    {
-     "texte": "Mama Shelter (Ennismore) ouvre le 1er décembre son premier hôtel en Afrique, au Cap, et le même jour sa première adresse en Amérique latine, à Mexico ; dans l'aérien, la branche norvégienne de Norse Atlantic a déposé le bilan.",
-     "articles": [
-      {
-       "titre": "Mama Shelter débarque en Afrique, le jour de son ouverture à Mexico",
-       "url": "https://hospitality-on.com/fr/hotellerie/mama-shelter-debarque-en-afrique-le-jour-de-son-ouverture-mexico",
+       "titre": "En mémoire d'Evelyne Chabrot, un don de 5 000 euros à l'Institut Paoli-Calmettes",
+       "url": "https://hospitality-on.com/fr/hotellerie/en-memoire-develyne-chabrot-un-don-de-5-000-euros-linstitut-paoli-calmettes",
        "source": "Hospitality ON"
-      },
-      {
-       "titre": "Norse Atlantic Collapses as Norwegian Arm Files for Bankruptcy",
-       "url": "https://skift.com/2026/11/27/norse-atlantic-collapses-as-norwegian-arm-files-for-bankruptcy/",
-       "source": "Skift"
       }
      ]
     }
