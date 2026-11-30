@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T06:16:17Z",
+ "generated_at": "2026-11-30T06:17:49Z",
  "sources": [
   {
    "name": "CNBC",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 42
+   "archived": 43
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -319,7 +319,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 24
+   "archived": 23
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 70
+   "archived": 71
   },
   {
    "name": "Marchés · Europe",
