@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:16:57Z",
+ "generated_at": "2026-12-02T06:18:41Z",
  "sources": [
   {
    "name": "CNBC",
@@ -79,7 +79,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 91
+   "archived": 90
   },
   {
    "name": "Le Parisien Économie",
@@ -289,7 +289,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 44
+   "archived": 45
   },
   {
    "name": "Transactions · Moyen-Orient",
