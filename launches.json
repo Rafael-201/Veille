@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-01T16:08:24Z",
+ "generated_at": "2026-12-02T06:16:57Z",
  "launches": [
-  {
-   "name": "Kinetica 1 | Tiangang Group 01",
-   "net": "2026-12-01T01:49:00Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "CAS Space",
-   "pad": "South China Sea (launch location 4)",
-   "location": "Haiyang Oriental Spaceport",
-   "mission_type": "Navigation",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png"
-  },
   {
    "name": "Kuaizhou 11 | Unknown Payload",
    "net": "2026-12-02T11:55:00Z",
@@ -24,17 +13,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg"
   },
   {
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-03T20:16:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
-  },
-  {
    "name": "Falcon 9 Block 5 | CHORUS",
    "net": "2026-12-04T12:55:00Z",
    "status": "Go",
@@ -44,6 +22,17 @@
    "location": "Cape Canaveral SFS, FL, USA",
    "mission_type": "Earth Science",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-132",
+   "net": "2026-12-04T20:02:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
   },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -85,6 +74,17 @@
    "status_label": "To Be Determined",
    "provider": "SpaceX",
    "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "mission_type": "Communications",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "TBD",
+   "status_label": "To Be Determined",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA",
    "mission_type": "Communications",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
