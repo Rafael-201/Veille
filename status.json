@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T06:17:06Z",
+ "generated_at": "2026-12-03T06:18:59Z",
  "sources": [
   {
    "name": "CNBC",
@@ -166,10 +166,10 @@
    "cat": "spatial",
    "topic": null,
    "url": "https://www.nasaspaceflight.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "archived": 29
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 31
   },
   {
    "name": "Spaceflight Now",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 44
+   "archived": 45
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 37
+   "archived": 36
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -316,9 +316,9 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Africa+OR+Morocco+OR+Egypt+OR+Kenya+OR+Nigeria+OR+Tanzania+OR+Mauritius+OR+%22South+Africa%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 28
   },
   {
