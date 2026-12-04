@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-04T01:07:16Z",
+ "generated_at": "2026-12-04T06:16:54Z",
  "launches": [
-  {
-   "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "net": "2026-12-03T04:00:00Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-   "pad": "43/3 (43L)",
-   "location": "Plesetsk Cosmodrome, Russian Federation",
-   "mission_type": "Communications",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg"
-  },
   {
    "name": "Falcon 9 Block 5 | CHORUS",
    "net": "2026-12-04T12:55:00Z",
@@ -88,6 +77,17 @@
    "location": "Guiana Space Centre, French Guiana",
    "mission_type": "Earth Science",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "TBD",
+   "status_label": "To Be Determined",
+   "provider": "SpaceX",
+   "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "mission_type": "Communications",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
   }
  ]
 }
