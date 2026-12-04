@@ -1,12 +1,87 @@
 {
- "generated_at": "2026-12-03T06:18:39Z",
+ "generated_at": "2026-12-04T06:16:34Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Salesforce plombé par des prévisions décevantes et les craintes liées à l'IA, pendant que Paris et Londres s'envolent et que Nvidia est sous le feu du Sénat américain.",
+   "titre": "Les marchés évoluent en ordre dispersé, entre l'enquête américaine visant Nvidia, la chute du bitcoin et l'envolée de la Bourse sud-coréenne.",
    "points": [
     {
-     "texte": "Saison des résultats contrastée aux États-Unis : Salesforce a battu les attentes mais chute de 10 à 13 % sur une prévision de chiffre d'affaires jugée faible, nourrissant les craintes d'une disruption par l'IA. Snowflake bondit de 10 % grâce à un chiffre d'affaires supérieur aux attentes et une prévision solide, tandis que Macy's recule de 15 % malgré un sixième trimestre de hausse des ventes comparables.",
+     "texte": "À Wall Street, la séance s'est terminée en ordre dispersé après l'audition du patron de Nvidia, Jensen Huang, par des sénateurs américains ; il conteste tout détournement de puces vers la Chine par Megaspeed. Selon une estimation citée par MarketWatch, environ 4 dollars sur 10 du S&P 500 dépendent directement du développement de l'IA.",
+     "articles": [
+      {
+       "titre": "Wall Street ends mixed after US senators grill Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "titre": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+       "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "titre": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnNVNzdjQVZLUFN2RlBQMVBqYzNuZlp6b2JVc2pzM2ZTTmVFTmtCcURGQjhESW50b1hLM0RGSks0X1N0MlduY0h0WGJ6TUlDX2dvWjF4Q0h2emFud2pIeEpuQzRUcW84akpPLXBWZmdZMmxvbXg0Wnp0QTVEMDIyNW5NSGVSZHNzenNwaGtpUjczMXRLSlBXeElwVUFWS2FLcWVwRFpud3A?oc=5",
+       "source": "Yahoo Finance"
+      }
+     ]
+    },
+    {
+     "texte": "Le bitcoin est tombé à son plus bas niveau depuis deux ans. En Europe, le Stoxx 600 a fini en légère hausse, la défense et la tech compensant le recul des financières, tandis que la Bourse de Paris a terminé prudemment et que la Bourse suisse a reculé.",
+     "articles": [
+      {
+       "titre": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMFU1UUZCYXM4aHQzbjNIN1pUTFdLZ092QkoyOEJPZXZWd3NuWHg5WWpIUzd5YkdiS093R09wbVRzMHpCWlpveEctNnBaLW9rU1FPZldZRWRncWVhOUpLX0dVTTBJSmRrNnNxODZCOVNYWXdIejRoLXJPblpoRl9pTWxDRnB3TjU1TW9ITmdiY21FNDdWSk04anhqV3ZxVkR5YktJclFXVVRDYmVIUElRMlFXLVVZSTFVMUtJVGUtUUhzc3k2Z3lYSlV0X1ZDNmJFQWl2VXNRTQ?oc=5",
+       "source": "Toledo Blade"
+      },
+      {
+       "titre": "Europe’s Stoxx 600 ends slightly higher as defence, tech offset financials’ slide",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT2RjMi12T08xQ2tyd3BtNlVoY3VwdVMySzVsY1BkWF9wMi1OUC1uRzNGTl9SSnRRdnF3ZGdqREpNMzBsYmxheW5wTUdRMDh3VHN4aEFKY1dWTzVqNDdka0NkQVBxMkJKbU0wcWVxSUk3aWFLZ1M3X0tuUEpURWxDVnQyV2djNGhJXzRsX1ZVa3V5alM0WWRERHVOZ0QxeWkyLXBEQ3dwQXJqclo1RDV6MlJqeVFTVVJfaXZOZDJXNl9VcXltbzVENVJWQW0wWEhsOFAzU1dHZDZ0QXBiSDJlVElNRk1MVGJB?oc=5",
+       "source": "The Business Times"
+      },
+      {
+       "titre": "La Bourse de Paris termine prudemment",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGVrSkpqN3oxX1czVXZGQzFUVFpRaTRQRXY4MnFpS3lGT0JZalJxWmVtQjdZa0k5QTd3ZGFwcFc2RXd5OC0zMmpHaTlQOGpPdnlDZTY3cFNDWm82OU02QVNfQW9ISlVnR2ZPU1h5a0xvMU1GODZkNVZtcG1CVUhmSlk2ei02cEpRSFh3Q3hZUUtCZEVjdHI5ZTFrTjR4YTZKNGNMY1Y5NEJGX1REckVjTjU5cEp5aFhpZU9z0gG7AUFVX3lxTE84ZWtKSmo3ejFfVzNVdkZDMVRUWlFpNFBFdjgycWlLeUZPQllqUnFaZW1CN1lrSTlBN3dkYXBwVzZFd3k4LTMyakdpOVA4ak92eUNlNjdwU0NabzY5TTZBU19Bb0hKVWdHZk9TWHlrTG8xTUY4NmQ1Vm1wbUJVSGZKWTZ6LTZwSlFIWHdDeFlRS0JkRWN0cjllMWtONHhhNko0Y0xjVjk0QkZfVERyRWNONTlwSnloWGllT3M?oc=5",
+       "source": "Boursorama"
+      },
+      {
+       "titre": "La Bourse suisse termine en baisse",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tdTZzVUlhMVNJOEl1Wmdyel8wekl4ODJ0anFva1plSng3aHVkdmdfWW9QM3Zzd2VaQkpMQzlnMHRibFpMZnJuMFdKMFlnSVVWTGYxRkNGdTBNRVIyd0VzQkJBeFVXWXlBUmpSTzdCdTVaaEVEdWpfeGpEdk5WZw?oc=5",
+       "source": "agefi.com"
+      }
+     ]
+    },
+    {
+     "texte": "En Asie, le Kospi sud-coréen a dépassé 5 600 points en séance, soit plus de 20 % de hausse depuis son plus bas de novembre, porté par Samsung Electronics et SK Hynix (plus de 3 % chacun). Au Brésil, le Bovespa a cédé environ 1 % sur fond d'inquiétudes budgétaires.",
+     "articles": [
+      {
+       "titre": "Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "South Korea's Kospi set to enter bull market — gains over 20% from November low",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1HSAXtBVV95cUxNbFJxVUMxNXZlWDhuZDdjUHR0b2dFYTNUc3BURms0RmZON1FJNkRqYmx4WHk0OGZMT2VtUXVKeFNpdDFrQ3B0Y2FwUkdaTHVyeTVFd2d4a0F0NnlRaGVKMVB1QVN0VTN3aFQ0VnFuU2g1b0ltMDVJY1p5dFE?oc=5",
+       "source": "CNBC"
+      },
+      {
+       "titre": "South Korea's KOSPI Tops 5,600 as Samsung Electronics, SK Hynix Both Climb Over 3%",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CYkIteDZ3NjFIU0xfSy1qVGx0WDhVRVVRR3VCNFZhdlZieFpuaEx3MUpMMzdleVUyM1pZc3ZxTDJYZU1aaGYzaE1XUm5xVm9TcEQ2ZUtWUm0tbktKaEZrR2F0M01sRnAyeGotN3VmZTdxek56SFE?oc=5",
+       "source": "BigGo Finance"
+      },
+      {
+       "titre": "Bovespa Closes Down 1.16% at 170,617.56 on Fiscal Worries",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjNmTWx1ZjJhOGV4M0dIenEzX19pTFU5bzFwZTJoZ3NVVm9QWHJORTFRRWVuYmozM09SNnB0R3pKY1RvMUR3OTdzWHlTdXVDa2J6VXFVRVV6b1R1eXpTazdTSW1XT1AzWTRITnhaX3dwaWc5elBZZmNXQzZocUxSNlY2UDRMR0RiYTRNY2ZRWlVjMHJvb2NRRV9vRTlsbFl1V3ZEQUdiLS12UGJZbWtvZHRwQ2djZTVMOGc?oc=5",
+       "source": "AD HOC NEWS"
+      }
+     ]
+    },
+    {
+     "texte": "Côté entreprises, Salesforce a chuté de 10 % malgré des résultats supérieurs aux attentes, sanctionné pour une prévision décevante pour le trimestre en cours. Anthropic rejoindra l'indice Nasdaq-100 lors de la reconstitution annuelle de décembre, et Tesla a tenu son assemblée générale, Elon Musk estimant le Cybercab pas encore prêt pour le grand public.",
      "articles": [
       {
        "titre": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
@@ -14,398 +89,258 @@
        "source": "CNBC Résultats"
       },
       {
-       "titre": "Salesforce Slides 13% on Weak Revenue Outlook as AI Disruption Fears Grow | Closing Bell",
-       "url": "https://www.bloomberg.com/news/videos/2026-12-02/salesforce-slides-on-weak-outlook-closing-bell-video",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
-       "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
-       "source": "CNBC Résultats"
-      },
-      {
-       "titre": "Macy's stock drops 15% as guidance underwhelms Wall Street",
-       "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-       "source": "CNBC Résultats"
-      }
-     ]
-    },
-    {
-     "texte": "Nvidia au centre de l'attention : Jensen Huang, attendu à une audition au Sénat, conteste que Megaspeed ait détourné des puces vers la Chine. L'élargissement de l'enquête pèse sur le titre et sur les Bourses asiatiques ; Wall Street termine en ordre dispersé, le Dow Jones gagnant 0,63 %.",
-     "articles": [
-      {
-       "titre": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-       "source": "CNBC"
-      },
-      {
-       "titre": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
-       "source": "Investor's Business Daily"
-      },
-      {
-       "titre": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnNVNzdjQVZLUFN2RlBQMVBqYzNuZlp6b2JVc2pzM2ZTTmVFTmtCcURGQjhESW50b1hLM0RGSks0X1N0MlduY0h0WGJ6TUlDX2dvWjF4Q0h2emFud2pIeEpuQzRUcW84akpPLXBWZmdZMmxvbXg0Wnp0QTVEMDIyNW5NSGVSZHNzenNwaGtpUjczMXRLSlBXeElwVUFWS2FLcWVwRFpud3A?oc=5",
+       "titre": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkN5RXBLMDJnRHAwMVdfNE55MnBiV29vbEFUbWt1WFVOdzZZMUJ4ZFFwMGFGREZJTjRGNXhuLWtGVFM0U3BwYWkzWnVRN3cwbmxFS1kwSmVzdno1dG5fYVY3NlNkRy15SG5CYnAyVFdhdHFjN0NqVHViUGstYXZramhZamJ5SmVWSU5NMTBhLXloeUhCZmdOR2lB?oc=5",
        "source": "Yahoo Finance"
       },
       {
-       "titre": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average up 0.63%",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSTNXM0xMZGplZ0hrRTYzTjV3YjN2OElUTGQtTG03WXZGUlJnMkItM1FnTzNVR3RnTlVhbzVEUlJqZ1l2STVrN3NjMDRoV2ZwY3lzX3BDQjRxZmF4ei1GanFrMzdQNFNvRUZMd2FNNFdnV2lsSi1vU1JSeDBFWnFmWTUwblFEVFhqcHZzSjhSZ2xwbzBsOHlOZlp5NUllTXpBYWo3Y185QTJ4UWZGZHl3cHZvZlB5Rng1RVNuX3NQdzNnTzN0?oc=5",
-       "source": "Investing.com"
-      }
-     ]
-    },
-    {
-     "texte": "Séance euphorique en Europe mercredi : le CAC 40 a progressé de 1,7 %, porté par Airbus (+6,4 %) et Exosens (+16 %), le FTSE 100 a clôturé à un record après un rebond généralisé, et la Bourse suisse a fini nettement dans le vert, soutenue par l'emploi américain.",
-     "articles": [
-      {
-       "titre": "Bourses en bref - l’indice CAC 40 a progressé de 1,7 % mercredi",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd01xVURDbjZNbUpKSHF5Ry1Vbm9PSGprSTVxbFdQaS1feG5aekt6YXlBRmszdnktZExCRDRTQ0xHWVgzTEJyVnBMX19wZk1aMDZpcnlONmRsa004elM2c05ERFoyMlVvRmo5VGU1ZUNZY2V3MV9acE9mc0hCdmIwQk9JaDVNRnJ1RVRWcnFQX3RIcHB2OGxMem42OUt0WEhIVzl0YWR6eW5fRXNWU2NuckNiSGpUOUs5RU03WA?oc=5",
-       "source": "Zonebourse Suisse"
-      },
-      {
-       "titre": "CAC40 : Airbus bondit de 6,4 %, Exosens s'envole de 16 %",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWdVaUE2MFFVTmdicGl5SV9ZOC14STdacG1LOGtkanY1OXZweW1XVElpVWFzODhPNTZUc21oaUUxSDk4bDNEcnhwaEd0c0FaRTRkc3NOcXZjbUtMQWdmSXA0dTRNenc2WkxGdTNrZXo5aFRGM1NLeG1GTlk1VkVXUVUtY09OZU95QUxKaGRmS1k3WTBmY2djZ21oX0ZOUXQxbE1mMHZMSQ?oc=5",
-       "source": "Le Revenu"
-      },
-      {
-       "titre": "FTSE 100 closes at record high after broad-based rally",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
-       "source": "Reuters"
-      },
-      {
-       "titre": "La Bourse suisse dans le vert foncé, soutenue par l'emploi américain",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkkxRFF4ZlM1NFJMaUdIY3FnTDYxZjZBODExYkl6Y0FJN3lJaENnb2loUVNjbzRRSUo2bHlBVEZmSi0xSzBWRkFoVjlKNERNcXgzeFp1bnRsa2dhS2hKQUNjd0xvU1dQdG5XOXBMb0RmZ3BDYmxIVlMwQi1kUFd5RWpqa0pfclAwX1FTTUhjX3ZoVG53OXhuTjNFcHJRdWFHMm1oc3dn?oc=5",
-       "source": "agefi.com"
-      }
-     ]
-    },
-    {
-     "texte": "Grandes opérations : l'émission convertible de 13 milliards de dollars d'Amazon porte à 486 milliards les levées en actions et titres liés des géants de la tech, Goldman Sachs se dit optimiste pour les fusions-acquisitions en 2027, et l'État de Singapour prend 5,2 % de Rasan. En France, Lidl est condamné à verser plus de 23 millions d'euros à Carrefour et le fabricant de jeans 1083 est placé en redressement judiciaire.",
-     "articles": [
-      {
-       "titre": "Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Goldman Sachs' McClure Optimistic for 2027 M&A Outlook",
-       "url": "https://www.bloomberg.com/news/videos/2026-12-03/goldman-sachs-mcclure-optimistic-for-2027-m-a-outlook-video",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Singapore’s government buys 5.2% of Rasan, making it Tadawul’s most foreign-owned stock",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDIzTnQ1Q0I1WEZEUlQzTW1hY0ZaQ1dQNmdOR0xDNTJCVk1yTkxKdFpQTGV6Nzh5TGJZM0NnbVN0R0F4M09ESGhyZDdkSzdVNVkyU3pvY3lWV1pWVHVESGdUSTVuNGRINVA0aGlGc1ZFeTM3MGY5RjJZQl95UTVSRnBBa2RtdEh4eEdaV25pTWhxWDNUM3prWXo5RFp1RWtqSUxzaTNlRkFNdEZ4MU5IbGpQWXh3STY3RU5EMkVOVWQzZw?oc=5",
-       "source": "EnterpriseAM"
-      },
-      {
-       "titre": "Lidl condamné à payer plus de 23 millions d’euros à Carrefour pour concurrence déloyale et pratiques commerciales trompeuses",
-       "url": "https://www.leparisien.fr/economie/lidl-condamne-a-payer-plus-de-23-millions-deuros-a-carrefour-pour-concurrence-deloyale-et-pratiques-commerciales-trompeuses-02-12-2026-WRU6CHA2HFCRHDP4VFI5Z4QD4Y.php",
-       "source": "Le Parisien Économie"
-      }
-     ]
-    },
-    {
-     "texte": "Géopolitique et marchés émergents : l'Iran menace de frapper les infrastructures énergétiques de toute la région si ses sites sont visés, et le Congrès américain s'apprête à voter l'exclusion des constructeurs automobiles chinois. En Asie, le Sensex gagne 400 points avec la détente du pétrole avant la décision de la RBI et le Kospi repasse les 5 500 points ; le peso mexicain progresse sur l'espoir d'un accord commercial et des prévisions de croissance relevées.",
-     "articles": [
-      {
-       "titre": "Iran threatens to retaliate regionwide if its energy sites are hit",
-       "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+       "titre": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+       "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
        "source": "CNBC"
       },
+      {
+       "titre": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+       "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "texte": "Sur le plan macroéconomique et géopolitique, des élus américains s'apprêtent à voter sur l'exclusion des constructeurs automobiles chinois du marché américain, et l'Iran menace de représailles contre les infrastructures énergétiques de toute la région si ses propres installations sont visées. En France, Emmanuel Macron a annoncé trois nouveaux projets de petits réacteurs nucléaires modulaires, et la fortune des milliardaires a grimpé de près de 25 % en 2026.",
+     "articles": [
       {
        "titre": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
        "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
        "source": "CNBC"
       },
       {
-       "titre": "Sensex jumps 400 points, Nifty crosses 25,800 as oil prices cool",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm1vZkVuZ0ctNEZjS25TOV9IS0RXOWQ5SmZObm55QTc4cU1oRnh4SUdVb2tBdlo0a3ctQlFUdnNtREd5YlpZS3pyYjV3OVdWbVljb0VpSFNwcFd6QjZiYmNvaFNTam5aazRSTDZJQ2J0WFBKeklaVTQyTTJhR0tHeHZwN3BXNVdBMW9fSkpqV1A1MS1PSGtHZGVjOHVnODV6bzZyeWNGdlE?oc=5",
-       "source": "Awaz The Voice"
+       "titre": "Iran threatens to retaliate regionwide if its energy sites are hit",
+       "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+       "source": "CNBC"
       },
       {
-       "titre": "Mexican Peso rallies on trade deal hopes, upgraded GDP forecasts | FXStreet",
-       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UMndzZHJ2QUcyMkNucHpIVUtnV0J4TEE4bTEyNlNmVmxtc0Jfb1VGS3hlaHFrci01TmV3UUktSC1tNk9kbThYbjNNSTdFVTAtbWJz?oc=5",
-       "source": "شبكة تواصل الإخبارية"
+       "titre": "Nucléaire : trois nouveaux projets de petits réacteurs modulaires annoncés par Emmanuel Macron",
+       "url": "https://www.liberation.fr/economie/nucleaire-trois-nouveaux-projets-de-petits-reacteurs-modulaires-annonces-par-emmanuel-macron-20261203_2UA674VF4VCSFGHPTVWWQ7PORI/",
+       "source": "Libération Économie"
+      },
+      {
+       "titre": "La fortune des milliardaires dans le monde a grimpé de près de 25 % en 2026 pour atteindre un niveau record",
+       "url": "https://www.leparisien.fr/economie/la-fortune-des-milliardaires-dans-le-monde-a-grimpe-de-pres-de-25-en-2026-pour-atteindre-un-niveau-record-03-12-2026-FTEX2MC2PFCGRL7DBMDVBTCFCQ.php",
+       "source": "Le Parisien Économie"
       }
      ]
     }
    ]
   },
   "science": {
-   "titre": "Entre un télescope oublié de Galilée, des matériaux qui « apprennent » et l'arrivée du Wegovy contre une maladie du foie, la science avance sur tous les fronts.",
+   "titre": "Un système de trois étoiles « impossible » et la fin probable d'une énigme de 50 ans sur l'azote dominent une actualité scientifique riche en découvertes.",
    "points": [
     {
-     "texte": "Histoire des sciences : un manuscrit oublié de 1666 décrit et illustre un télescope à quatre lentilles explicitement attribué à Galilée, ce qui pourrait révéler une prouesse technique jusqu'ici inconnue.",
+     "texte": "Des astronomes ont découvert, à seulement 28 années-lumière de la Terre, un système de trois étoiles qui ne devrait pas exister, comprenant deux étoiles mortes. La Nasa prépare par ailleurs le Habitable Worlds Observatory, un télescope géant destiné à masquer les étoiles pour photographier des planètes semblables à la Terre.",
      "articles": [
       {
-       "titre": "Galileo may have built a remarkable telescope that history forgot",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+       "titre": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "Sommes-nous seuls dans l'Univers ? La Nasa veut masquer les étoiles pour photographier des jumelles de la Terre",
+       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-sommes-nous-seuls-univers-nasa-veut-masquer-etoiles-photographier-jumelles-terre-139811/#xtor%3DRSS-8",
+       "source": "Futura"
+      }
+     ]
+    },
+    {
+     "texte": "En physique, des chercheurs ont réuni des preuves solides qui pourraient résoudre un mystère vieux de 50 ans sur la structure cristalline de l'azote solide, en confirmant une théorie de longue date.",
+     "articles": [
+      {
+       "titre": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
        "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "Santé : le Wegovy (sémaglutide) sera disponible sur le NHS britannique en 2027 pour une forme sévère de stéatose hépatique. Une étude américaine relie des étés plus chauds à des taux d'obésité plus élevés, en partie parce qu'on fait moins d'exercice quand il fait trop chaud, et des chercheurs ont identifié des bactéries liées aux inflammations intestinales grâce à une expérience cachée dans le jeu Borderlands 3.",
+     "texte": "En biologie, une carte moléculaire détaillée du développement humain précoce révèle des différences inattendues entre les modèles d'embryons cultivés en laboratoire et les vrais embryons humains.",
      "articles": [
       {
-       "titre": "Wegovy will be available on the NHS for severe liver disease next year",
-       "url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      },
-      {
-       "titre": "Hotter summers may drive obesity by making it harder to exercise",
-       "url": "https://www.newscientist.com/article/2601866-hotter-summers-may-drive-obesity-by-making-it-harder-to-exercise/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      },
-      {
-       "titre": "En 2020, des chercheurs cachent une expérience scientifique dans un jeu vidéo : six ans plus tard, ils identifient des bactéries liées aux inflammations de l’intestin !",
-       "url": "https://www.futura-sciences.com/sante/actualites/microbiotes-2020-chercheurs-cachent-experience-scientifique-jeu-video-six-ans-plus-tard-ils-identifient-bacteries-liees-inflammations-intestin-139821/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Cerveau et calcul : des chercheurs de Yale ont mis au point une interface cerveau-machine permettant de jouer à des jeux vidéo par la pensée après moins d'une heure d'entraînement ; des nanoparticules d'or soumises à des impulsions électriques forment un matériau qui « apprend », pistes vers des ordinateurs plus sobres ; et une respiration intense peut faire chuter de 45 % le flux sanguin cérébral, provoquant un état proche des psychédéliques.",
-     "articles": [
-      {
-       "titre": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+       "titre": "Lab-grown human embryo models have a surprising problem",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
        "source": "ScienceDaily"
-      },
-      {
-       "titre": "Des chercheurs soumettent des nanoparticules d’or à des impulsions électriques : la matière commence à « apprendre »",
-       "url": "https://www.futura-sciences.com/tech/actualites/technologie-chercheurs-soumettent-nanoparticules-or-impulsions-electriques-matiere-commence-apprendre-139802/#xtor%3DRSS-8",
-       "source": "Futura"
-      },
-      {
-       "titre": "Sans aucune drogue, des volontaires ont vécu un état proche des psychédéliques en respirant : leurs IRM révèlent un phénomène étonnant",
-       "url": "https://www.futura-sciences.com/sante/actualites/cerveau-aucune-drogue-volontaires-ont-vecu-etat-proche-psychedeliques-respirant-leurs-irm-revelent-phenomene-etonnant-k8p9-139792/#xtor%3DRSS-8",
-       "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Environnement et matériaux : les batteries usagées renferment des milliards de dollars de matériaux critiques et la croissance de ces déchets impose une économie circulaire ; quatre échantillons de bois ont quitté la Terre pour tester son usage dans la fabrication de satellites, à la place de l'aluminium polluant.",
+     "texte": "En archéologie, la plus ancienne preuve de déplacement d'animaux par l'homme a été trouvée sur une île indonésienne colonisée par des wallabies il y a 42 000 ans. Côté IA, Claude a analysé 1 009 pages de carnets manuscrits du mathématicien Kurt Gödel.",
      "articles": [
       {
-       "titre": "Our discarded batteries contain billions’ worth of critical materials",
-       "url": "https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "Oldest evidence of humans relocating animals found on remote island",
+       "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
       },
       {
-       "titre": "Ils veulent construire des flottes de satellites avec du bois : quatre échantillons viennent de quitter la Terre pour un test décisif",
-       "url": "https://www.futura-sciences.com/sciences/actualites/astronautique-ils-veulent-construire-flottes-satellites-bois-quatre-echantillons-viennent-quitter-terre-test-decisif-139815/#xtor%3DRSS-8",
+       "titre": "Pendant 80 ans, les carnets de ce génie des mathématiques ont gardé leurs secrets : une IA vient de les déchiffrer",
+       "url": "https://www.futura-sciences.com/sciences/actualites/mathematiques-pendant-80-ans-carnets-ce-genie-mathematiques-ont-garde-leurs-secrets-ia-vient-dechiffrer-k8p9-139813/#xtor%3DRSS-8",
        "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Mathématiques et exploration : un contre-exemple montre qu'un critère de référence d'équité et d'absence d'envie ne peut pas toujours être atteint, et la sonde Europa Clipper de la NASA s'apprête à frôler la Terre pour gagner de la vitesse vers Jupiter et sa lune Europe.",
-     "articles": [
-      {
-       "titre": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-       "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-       "source": "Quanta Magazine"
-      },
-      {
-       "titre": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-       "source": "ScienceDaily"
       }
      ]
     }
    ]
   },
   "spatial": {
-   "titre": "Des satellites en bois testés sur l'ISS et la 5G venue de l'orbite démontrée : l'actualité spatiale mise sur l'innovation en orbite basse.",
+   "titre": "La commande géante de 120 lancements New Glenn par Amazon domine une actualité spatiale marquée aussi par le survol de la Terre par Europa Clipper.",
    "points": [
     {
-     "texte": "L'expérience ArboSat est arrivée à bord de la Station spatiale internationale pour tester du bois compressé, qui pourrait remplacer l'aluminium des satellites et réduire la pollution toxique lors de leur rentrée dans l'atmosphère.",
+     "texte": "Amazon a commandé 120 lancements sur la fusée New Glenn de Blue Origin pour déployer et entretenir sa constellation de télécommunications Amazon Leo en orbite basse.",
      "articles": [
       {
-       "titre": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
-       "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+       "titre": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
        "source": "Space.com"
-      },
-      {
-       "titre": "Ils veulent construire des flottes de satellites avec du bois : quatre échantillons viennent de quitter la Terre pour un test décisif",
-       "url": "https://www.futura-sciences.com/sciences/actualites/astronautique-ils-veulent-construire-flottes-satellites-bois-quatre-echantillons-viennent-quitter-terre-test-decisif-139815/#xtor%3DRSS-8",
-       "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Télécoms spatiales : Tyvak International a achevé sa mission LIDE, un nanosatellite en orbite basse qui a démontré des communications 5G bidirectionnelles entre terminaux au sol. Sa maison mère Terran Orbital étend son réseau au sol avec de nouvelles antennes en bandes S et X en Italie pour MapSat.",
+     "texte": "La sonde Europa Clipper de la NASA, lancée en octobre 2024 depuis la Floride, a survolé la Terre sur sa route vers le système de Jupiter. Une étude estime par ailleurs que les tardigrades pourraient survivre 1 000 ans sur Mars dans des conditions favorables.",
      "articles": [
       {
-       "titre": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-       "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-       "source": "SpaceNews"
+       "titre": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+       "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+       "source": "NASASpaceflight"
       },
+      {
+       "titre": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+       "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+       "source": "Space.com"
+      }
+     ]
+    },
+    {
+     "texte": "À la NASA, Lori Glaze, responsable des vols habités, prendra sa retraite le 31 décembre après 19 ans, et le projet de moteur d'avion hybride a obtenu ses premiers succès à mi-parcours.",
+     "articles": [
+      {
+       "titre": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+       "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+       "source": "NASA"
+      },
+      {
+       "titre": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+       "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+       "source": "NASA"
+      }
+     ]
+    },
+    {
+     "texte": "Dans l'industrie, Terran Orbital, via sa filiale Tyvak International, étend son réseau sol avec de nouvelles antennes en bandes S et X en Italie pour MapSat, et Cimarron adopte SPARK Pro d'AdaCore pour son intergiciel spatial AURORA.",
+     "articles": [
       {
        "titre": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
        "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
        "source": "SpaceNews"
-      }
-     ]
-    },
-    {
-     "texte": "Station spatiale : un cargo Progress 97, chargé d'environ trois tonnes de nourriture, de carburant et de fournitures, a été photographié le 26 novembre en approche de l'ISS au-dessus de l'Afrique, et l'équipage de l'Expédition 74 a été célébré à Houston après son retour.",
-     "articles": [
-      {
-       "titre": "Approach Above Africa",
-       "url": "https://www.nasa.gov/image-article/approach-above-africa/",
-       "source": "NASA"
       },
       {
-       "titre": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-       "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-       "source": "NASA"
-      }
-     ]
-    },
-    {
-     "texte": "Exploration et observation : Europa Clipper se prépare à un survol de la Terre pour rejoindre Jupiter, et des données de la NASA ont capté en novembre les ondes de Kelvin liées à El Niño qui ont fait monter le niveau de la mer de 30 à 40 cm sur la côte sud de la Californie.",
-     "articles": [
-      {
-       "titre": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-       "source": "ScienceDaily"
-      },
-      {
-       "titre": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-       "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-       "source": "NASA"
-      }
-     ]
-    },
-    {
-     "texte": "Cosmologie : de nouveaux travaux suggèrent que l'énergie noire, moteur de l'expansion accélérée de l'Univers, pourrait émerger de la même force qui assure sa cohésion, sans recourir à une nouvelle physique.",
-     "articles": [
-      {
-       "titre": "Dark energy may emerge from the same force that holds the universe together",
-       "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
-       "source": "Space.com"
+       "titre": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+       "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+       "source": "SpaceNews"
       }
      ]
     }
    ]
   },
   "hotellerie": {
-   "titre": "Vague de transactions hôtelières en Europe et à l'international, de la Défense à Zanzibar, pendant que Marriott mise sur un luxe volontairement rare.",
+   "titre": "Les transactions hôtelières rythment l'actualité, de l'achat des co-ops du Lombardy à New York par Extell aux investissements de Messi dans les Pyrénées.",
    "points": [
     {
-     "texte": "Transactions en Europe : Fattal a finalisé l'acquisition du Renaissance Paris La Défense pour 87 millions d'euros, le London Heathrow Marriott a été racheté par GCH (Gold Care Homes), Limestone Capital acquiert deux hôtels en Toscane et prévoit une marque de luxe en 2027, et Lionel Messi étoffe son portefeuille avec un hôtel dans les Pyrénées.",
+     "texte": "Extell, le groupe de Gary Barnett, rachète les co-ops de l'hôtel Lombardy à New York pour près de 150 millions de dollars. Lionel Messi acquiert un nouvel hôtel quatre étoiles dans les Pyrénées, et Paradise Co prend une participation dans un hôtel de Jeju via 38 % d'un fonds d'investissement.",
      "articles": [
       {
-       "titre": "News | Fattal closes on €87 million Renaissance Paris La Defense hotel acquisition",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUgzMzc4X2FvcDZzVEczalpXS2xaYUFFRDNhN0hlM0JIQlJzTlVMUUp2Y3I1MDYyeE55MzZBc3p2bmJTVFVnQXY2THZKOE1Pb3NuRXl6LVhBMkdEOXVaSEFYRFgwQk9PM3MyaG9LQVhvbHpVSERpSXU3cUh6ekhGSF91azk1T2FpMzJnQ1hHVHZ1SkZDcmM5RHpDV2E3bWlRNzIya2psWVF2YVNlaS1aZU1OT0dzQQ?oc=5",
-       "source": "CoStar"
+       "titre": "Gary Barnett’s Extell Buying Lombardy Hotel Co-ops for Close to $150M",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0ZwcG04X3dGaTNuel9DN1RkbkU3TnY5aUtONHJDMFgxZTBxaHhXS0kzbWlfU29XR1Y2bkVnQUdPRnN4bFNBcGhobkJjc2Z2LTBpRGJmNWhCZHpiLTZFRlRoOXRsVGdrUGFzMjBLajM4X3IzUm1nTFlLOVlFMTl1MXpUVWk1U0l6TEF4RTlMckNyd2RJMS1Hc051VE5sU19UNXc?oc=5",
+       "source": "Commercial Observer"
       },
       {
-       "titre": "News | Gold Care Homes acquires London Heathrow Marriott",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRm5ZaTduazBkdkVtMFFiYXE4Ni1pek9hQTdpU3RyUHlVYVdIcmdHVXJpN0lYRDBDd3U5a1VVYWRyTkRxdHVkU3NmeGVyaHNtcHlfS1hYaHd2TG42NF9NNTgtTGo0RHV1cV81a0tKbmtSX0hLaWoyTFV3TW1EVHZuVHVhTl9razFibEZZSm43YW5oSFNCRFE?oc=5",
-       "source": "CoStar"
+       "titre": "Messi buys another four-star hotel in the Pyrenees, expanding his investment in mountain tourism",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRFpkV3RRY2Zza1JGLVNNYnNWY2xSemh3SGNjZkN0dERUMVNEbnpoR1h3UFlFVFlrTVNsdkdTc3d2TXp0cXR4aHpScjZ5UGpLZTFKYVMzSmJMYlgzaVdPNE5rNHBlaFZNWUJ0cVR3WHNPQjB6Ui1xaExvaE04OUpyX0owUQ?oc=5",
+       "source": "La Veu Lliure"
       },
       {
-       "titre": "Limestone Capital acquiert deux hôtels en Toscane et prévoit de lancer une marque hôtelière de luxe en 2027",
-       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQjlvaVV3NU12QUx2ZklsLWVWSnM4aG5Ma01UTk9YRXhUcWt3MzRua01fVUpaNjBxajJZWDFtTmowenM2Nmk0LUNyNUZuU05SV2JZMzB5M0NUbTJPOENXSjVHQ0h2Skt5NkJFOVJOQzZIaFBpSG9qdk5qNElYWEdNRW5Kb3dTUzNLWHQwMWJFSjJHMFZ5bjVkWThGUkdKM1NyeVljdUN6WWRWQnY2ZVFHVVVuVE93YkZvUFQwSzhRaTJ4NWlPNzRBTFJDMXdBZURuTjVFM0U5NThwTFMtR3ZuRnBSM2lobllKNjJ1N0l6N09ZWmlxZ1RzLWNKc3EwdEY3V2Z6YXhGVWxhbTBhUDBMb1d2bC1oWTl2WmVpSg?oc=5",
-       "source": "TendanceHotellerie"
-      },
-      {
-       "titre": "Lionel Messi expands Spanish hotel portfolio with acquisition in the Pyrenees",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVh0VjhqV2g2ZjJNRVVHc3YzdXNvZ0hwNHVjUlAwYk5SOHRSd1VOWFhUV2p5YlRqT1cyRE52Y3JicWlaemtvZkR2WjFSZ1dQRFZBcWVmNGxEcU03ODNlNHZmcV9HRnRrYzhzQ3dWTEFQd04tcE41RUFra2h2YkxfVERxZXEwNHZycWRzalVuTWxELUpiTXZONU5jdDJpeWZfTlE?oc=5",
-       "source": "Pax News"
-      }
-     ]
-    },
-    {
-     "texte": "Transactions à l'international : SkyCity finalisera le 15 décembre la vente du Grand Hotel de SkyCity Auckland pour 124 millions de dollars américains, New Mauritius Hotels rachète le Zuri Zanzibar, Accor étudie la cession de ses deux Ibis d'Abidjan et un promoteur floridien acquiert un grand resort aux Bahamas avec golf et marina.",
-     "articles": [
-      {
-       "titre": "SkyCity to complete US$124 million sale of The Grand Hotel at SkyCity Auckland on 15 December",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUlBWZk1UY0dlSUF4ZV9vYTZBS0hvYWcxRXh3T2d6emNnaWNBU0dPT0lyWjlPenpuQmQyT2tDRDg2STVjUFFPX19GYkFOVW8tN1hFTmhuRGhhaTUyV1hlRjJjYV8zcjNFZXRkR3lPNElMY0N5d1pMT0pPbE1jVXF6UndkNWpBLUViRkN5a0twY0tnd3RfMUQxMnFDeVZHS0xKLVBhNi1od1Zyc3hrOXFfaFV4SHJwQzZaQko1WGZpSQ?oc=5",
+       "titre": "Paradise Co acquires stake in Jeju hotel through 38% interest in investment fund",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY25VdElremhlblAybHJVbmI3bGFnS0NqcjlUMnZWMFMxWTJZc0otWklmUXU5Q2ozdTZNcmgwV1NweXlSQzJkQTFmUmstal8tMzJXWVZ5cWl0WnZhTFltaXd1dTdNdFVpVUlDTUpzZmRRUlBOQXZDZ1JkcWV5UFVabHllSGtMOFl5UEZiSTJGTmtBVExNYUJUWjJNRDRLY3ZqOG1nQ1ZYX3Q5TEE2c2c?oc=5",
        "source": "IAG – Inside Asian Gaming"
-      },
-      {
-       "titre": "New Mauritius Hotels : acquires Zuri Zanzibar, expanding its international presence",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGhtTW5vdTh4UHpPQVV4TkRQeDVxUE9uaFN5SVJLSVRlR0plSVE2QmR5eHgzNFV6TVJFZkN1c0JYTDJqVmh5TjEyRkRwV2FnREpwQVI5LUoxWGJHREZEc1NUNzBJSXZGOG1BMDVGODlUZmJfXzluS3NGRkNtUlgwZDdIbUtGRTZFaHhzNUJnNHFuY3FEdkMzZFgzSGR4emRiQk52dWFBZzVQeU14UnhNenp1ME5JZUVTMFZBdko4VjJtZW1xRkJlVkNuMXVjdw?oc=5",
-       "source": "www.marketscreener.com"
-      },
-      {
-       "titre": "Côte d'Ivoire • Accor étudie la cession de ses deux hôtels Ibis d’Abidjan",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOS1wTnQ1S2cxUXdQM0lZdzJLdTdVN0FoVE1VLW9Rdk1aZ2lXMV9yZXpyRGppN0xSdlVrUVZQX2tKT0o2THFWN1pwSVlqVzg2MWNJWHdFZ1RkMm4wYWZGYnZTMXZmSXJQdjNjTV9TNFZYODFHMzJVUk5panNvZ1EwWTdVOU1ieTlqS2EycWFGbjRiejI0bkh6RjB1QmN2RE8zVk5nOGQ0TTJUZTlCd3BoT0dsR3N3R0RVRTRSWDItSHNVeFhnMlREQTFn?oc=5",
-       "source": "Africa Intelligence"
-      },
-      {
-       "titre": "Florida Developer Acquires Major Bahamas Resort, Including a Golf Course and a Marina",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTlNvWTdDYTJoMW52d1pXZUluRjcxNGlsRlBnSlhsM3ZtWHBiS1ZFN0h4MjhGdHVMRzZTZmczLUJ1UE1ia01mbWNrNkxrUTV2cGFGYlluR1JNb01oWHc0Ul9ZNnhJb3NFUzhTaGYtTlFhV2JlRVE?oc=5",
-       "source": "Caribbean Journal"
       }
      ]
     },
     {
-     "texte": "États-Unis : l'ancien Sheraton du centre d'Atlanta a été vendu dans le cadre de la liquidation d'Apollo Commercial Real Estate Finance, Summit Hotel Properties recule après une cession d'actions de 157 millions de dollars, et RLJ Lodging Trust convertit un hôtel de Key West sous l'enseigne Margaritaville, ouverture en janvier.",
+     "texte": "D'autres opérations ont été conclues : vente de l'Australian Hotel de Wingham, reprise par Hulsing Enterprises d'un bail hôtelier à Clearwater (Floride), et achat par DDC Hotels d'un ancien site Panera pour 1,1 million de dollars.",
      "articles": [
       {
-       "titre": "News | Former Sheraton hotel in downtown Atlanta sold in Apollo Commercial Real Estate Finance liquidation",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjByellIZ3dqczBmVjhsM1ZIRldHVnB6V1lCZ1QyN0lkb2YxaFEyZkVxcDh5RjgwM1dOVnhtYmNZYlFrbXM2bUpmcW5lbklBTzZIZHJUeUJyTG5hN2VwbFdQQ25YTko5UEgtdFZGQzg1bWhSU0lpX2twUFFYTlN1UlNuUGJtd0V3U1lLMzlHbW5Va0ZuV09abzNmbU1JVkZVYkpiUU41SDc0Z2xNXzNSeTZqNTF2aHNhZTNGN29n?oc=5",
+       "titre": "Australian Hotel Wingham sold - HTL Property",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2N3ZkhZLUxOZEtRSllrQnRSTVNFajh1TzQxUU4wWlE2NGY5MW9PX2dqdXlqd2kzLWhFaE93Q3A3cHpKaU9URHlVeHd4Unp2dWFVY29CTVkycDRmeG52SGlXTG52QmlFY3c4VnJpS191a21tc3kzaHV4RkRLTGZpZk9udWg3b0I0NkZ5Nk1kMGNXS1NpMDRXaUoxc2Y0NnpxZFVycG1Yc3BpMlE1U0VQZkxWNnBzUQ?oc=5",
+       "source": "The Hotel Conversation"
+      },
+      {
+       "titre": "News | Hulsing Enterprises acquires leasehold interest in Clearwater, Florida, hotel",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZE5mM2FwTVZRX09nOWhpY19DSnVvazJFSTl0NnZsel93YWdpU1FnTS1uaHdLUHZuVDgzdlphV21GbWpzYlNkUmtPTXh1b1ZaM3hnVFdrM25DQ2tyUjZ5SXNFb05BNENieEpzeE1IY3E4Nmp5U3pWT2dGdk5SY3g0UGJOT09GOVJDbk9BTGZTMkJ3R0Q1dmpaSXBEbXRoRUNfTEpHRXpQZ2R4WHZ1cG92cFJ1aS1KSVZZ?oc=5",
        "source": "CoStar"
       },
       {
-       "titre": "Summit Hotel Properties en baisse après une cession d'actions de 157 millions de dollars",
-       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSG5XMEpxZHNfSElOdmNEVmVxOUh4SHlwdkxpa1Y1OW9ZMmlfQjU0VmRrZUh3eDk0Vm05Wk5uT0ZpQ3ByN0VoMGNxaTQwTHMyOURGbndMRjlsSVA2SVdkREZ5SkV5djBCM0dpUThPaGRKaTRxNWo1Y1BjQ0R1LVZYc0wtNDh4alp1cHFTWVUxVlVRSWtRZXl0OU5FRmJvcW9iYWlmSnRfOGxVdUZzbjhXQ1hKdUpoQVpqT2tTdEppRXYxNnoyT3B4SzhhSVBqZzJkcXNndFg3SXlhYnVybDdRdVhTOEk4RjhXTWVIcHZqclJDVU5wUHktUGcxb3BYRE3SAf8BQVVfeXFMTUhuVzBKcWRzX0hJTnZjRFZlcTlIeEh5cHZMaWtWNTlvWTJpX0I1NFZka2VId3g5NFZtOVpObk9GaUNwcjdFaDBjcWk0MExzMjlERm53TEY5bElQNklXZERGeUpFeXYwQjNHaVE4T2hkSmk0cTVqNWNQY0NEdS1WWHNMLTQ4eGpadXBxU1lVMVZVUUlrUWV5dDlORUZib3FvYmFpZkp0XzhsVXVGc244V0NYSnVKaEFaak9rU3RKaUV2MTZ6Mk9weEs4YUlQamcyZHFzZ3RYN0l5YWJ1cmw3UXVYUzhJOEY4V01lSHB2anJSQ1VOcFB5LVBnMW9wWERN?oc=5",
-       "source": "Boursorama"
+       "titre": "DDC Hotels Buys Former Panera Site for $1.1M",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXBhZG1kN1loOFVxN0FGUU14Q0RzSlBCQzBVMHgzREFyYzBHREt4TF9DYW1CVjEwT3lCSDJtZW5na1ZjSUdLVGd2MzR1VnByRUtlbUZhVXIwUEd4UUppeEVlMXZkODFMN2wtS2lzZldscDRaYlpmNlBKN1VXbTNZYzY1WjF0OFZXOS1rRUxlRTdoUWprZ3hZMA?oc=5",
+       "source": "Wisevoter"
+      }
+     ]
+    },
+    {
+     "texte": "Côté distribution et technologie, Vrbo va inscrire automatiquement ses hôtes à un nouveau programme d'alignement des prix (Rate Match), et Flex rachète la fintech hôtelière Selfbook. Paris Hilton cofonde Human in Kind, qui prévoit 12 établissements et un siège de moins de 10 salariés grâce à l'IA.",
+     "articles": [
+      {
+       "titre": "Vrbo Will Auto-Enroll Hosts in New Rate Match Program",
+       "url": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
+       "source": "Skift"
       },
       {
-       "titre": "RLJ Lodging Trust converts Key West hotel under Margaritaville brand",
-       "url": "https://www.hoteldive.com/news/rlj-lodging-trust-converts-key-west-hotel-under-margaritaville-brand/876119/",
+       "titre": "Flex acquires hotel fintech Selfbook, launches travel concierge service",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jMzcyUmNyTTBwLWtHQTBla2pNZDVsN3pHclBDVVhhVW0xSXBpdzVETUxEcC1YZHp0ZTM0cFBRQ3lWeGVuQ3lKTEZwQ3JLaEQ2Q3ZsTExlU01nNjJrZXZtSWxRSHVhMTU2?oc=5",
+       "source": "FinTech Futures"
+      },
+      {
+       "titre": "Paris Hilton’s Hotel Group Plans 12 Properties and an HQ Staff Under 10: Exclusive",
+       "url": "https://skift.com/2026/12/03/paris-hiltons-hotel-group-plans-12-properties-and-an-hq-staff-under-10-exclusive/",
+       "source": "Skift"
+      }
+     ]
+    },
+    {
+     "texte": "Nominations et marques : Extended Stay America remanie sa direction franchise avec Tina Burnett comme directrice générale du développement, et le Sheraton Raleigh deviendra un Westin après 12 mois de rénovation à partir de mars.",
+     "articles": [
+      {
+       "titre": "Extended Stay America makes franchise leadership changes",
+       "url": "https://www.hoteldive.com/news/extended-stay-america-appoints-franchise-leaders/876261/",
+       "source": "Hotel Dive"
+      },
+      {
+       "titre": "Sheraton Raleigh to convert under Westin brand following renovation",
+       "url": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
        "source": "Hotel Dive"
       }
      ]
     },
     {
-     "texte": "Groupes et marques : Marriott compte plus de 300 hôtels de luxe en développement mais limite ses nouvelles marques à quelques dizaines d'adresses, Mandarin Oriental a posé la première pierre de son premier hôtel au Mexique, et la Compagnie des Alpes publie un chiffre d'affaires de 1 433 M€ (+2,6 %) et une marge brute de 467 M€ (+14 %), sa division Distribution & Hospitality gagnant en rentabilité.",
+     "texte": "Dans le transport, Air France-KLM devient Aravel Group, 22 ans après le rapprochement, en préparant l'arrivée de SAS ; les marques Air France, KLM, Transavia et Flying Blue sont conservées. Le secteur salue aussi la mémoire de Jean-Jacques Descamps, créateur de Maison de la France, mort à 91 ans.",
      "articles": [
       {
-       "titre": "Marriott’s Newest Luxury Brands Are Built to Stay Small",
-       "url": "https://skift.com/2026/12/02/marriotts-newest-luxury-brands-are-built-to-stay-small/",
-       "source": "Skift"
-      },
-      {
-       "titre": "Mandarin Oriental pose la première pierre de son premier hôtel au Mexique",
-       "url": "https://hospitality-on.com/fr/hotellerie/mandarin-oriental-pose-la-premiere-pierre-de-son-premier-hotel-au-mexique",
+       "titre": "Air France-KLM devient Aravel Group et prépare l'arrivée de SAS",
+       "url": "https://hospitality-on.com/fr/renovation/air-france-klm-devient-aravel-group-et-prepare-larrivee-de-sas",
        "source": "Hospitality ON"
       },
       {
-       "titre": "Résultats de la Compagnie des Alpes : Distribution & Hospitality gagne en rentabilité, MMV change de dimension",
-       "url": "https://hospitality-on.com/fr/finance/resultats-de-la-compagnie-des-alpes-distribution-hospitality-gagne-en-rentabilite-mmv",
-       "source": "Hospitality ON"
-      }
-     ]
-    },
-    {
-     "texte": "Distribution, politique et personnalités : Tambourine déploie une mise à niveau de visibilité dans les recherches IA sur son portefeuille de sites hôteliers, et une chaîne de plus de 50 hôtels dit avoir gagné environ 80 000 dollars de revenus par établissement en deux mois avec l'agent vocal de Dextr AI. Le PDG de MGM, Bill Hornbuckle, estime que la politique américaine fait fuir les visiteurs, et Jean-François Bourgois, pionnier de l'hôtellerie économique chez Novotel, est décédé à 92 ans.",
-     "articles": [
-      {
-       "titre": "Tambourine Delivers Global AI Search Upgrade to Hotel Website Portfolio",
-       "url": "https://www.hospitalitynet.org/news/4135819/tambourine-delivers-global-ai-search-upgrade-to-hotel-website-portfolio",
-       "source": "Hospitality Net"
-      },
-      {
-       "titre": "How a 50+ Property Hotel Chain Added $80K in Revenue per Property in 2 Months With Dextr AI",
-       "url": "https://www.hospitalitynet.org/casestudy/4135822/how-a-50-property-hotel-chain-added-80k-in-revenue-per-property-in-2-months-with-dextr-ai",
-       "source": "Hospitality Net"
-      },
-      {
-       "titre": "MGM CEO Bill Hornbuckle: U.S. Policy Is Driving Away Visitors",
-       "url": "https://skift.com/2026/12/02/mgm-ceo-bill-hornbuckle-u-s-policy-is-driving-away-visitors/",
+       "titre": "Air France-KLM Sheds Corporate Name After 22 Years, Unveils Aravel Group",
+       "url": "https://skift.com/2026/12/03/air-france-klm-sheds-corporate-name-after-22-years-unveils-aravel-group/",
        "source": "Skift"
       },
       {
-       "titre": "Jean-François Bourgois, l’un des pionniers de l’hôtellerie économique, nous a quitté à l’âge de 92 ans",
-       "url": "https://hospitality-on.com/fr/marketing/jean-francois-bourgois-lun-des-pionniers-de-lhotellerie-economique-nous-quitte-lage-de-1",
+       "titre": "Jean-Jacques Descamps, le ministre auquel on doit la création de Maison de la France, est décédé à 91 ans",
+       "url": "https://hospitality-on.com/fr/marketing/jean-jacques-descamps-le-ministre-auquel-doit-la-creation-de-maison-de-la-france-est",
        "source": "Hospitality ON"
       }
      ]
