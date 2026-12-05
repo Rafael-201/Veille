@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:16:13Z",
+ "generated_at": "2026-12-05T06:18:00Z",
  "sources": [
   {
    "name": "CNBC",
@@ -79,7 +79,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 91
+   "archived": 90
   },
   {
    "name": "Le Parisien Économie",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 93
+   "archived": 90
   },
   {
    "name": "Libération Économie",
@@ -269,7 +269,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 31
+   "archived": 30
   },
   {
    "name": "Transactions · Europe",
@@ -296,10 +296,10 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Dubai+OR+%22Abu+Dhabi%22+OR+Saudi+OR+UAE+OR+Qatar+OR+Oman+OR+Bahrain+OR+%22Middle+East%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 34
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 36
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -369,7 +369,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 74
+   "archived": 75
   },
   {
    "name": "Marchés · Moyen-Orient",
