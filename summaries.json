@@ -1,166 +1,176 @@
 {
- "generated_at": "2026-12-05T06:17:41Z",
+ "generated_at": "2026-12-06T06:17:27Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Les doutes sur l'IA font reculer les marchés, tandis que l'Inde relève ses taux et que la Fed s'apprête à en faire autant",
+   "titre": "Nvidia dans la tourmente et marchés nerveux avant la décision de la Fed",
    "points": [
     {
-     "texte": "Retour de la nervosité sur l'IA : le Nikkei a chuté de plus de 3 % après un rapport sur des ventes faibles d'OpenAI, les actions reculent et le bitcoin prolonge sa baisse. Le S&P 500 casse un support alors que Nvidia retarde son rapport 10-Q, à l'approche d'une hausse de taux attendue de la Fed.",
+     "texte": "Après l'audition chaotique de Jensen Huang au Sénat, Nvidia a reconnu le 4 décembre auprès du gendarme de la Bourse américain des « faiblesses » dans ses procédures de contrôle financier entre 2025 et début 2026. Le titre a encore reculé, tandis que les valeurs de cybersécurité poursuivaient leur hausse et que Salesforce décevait.",
      "articles": [
       {
-       "titre": "BREAKING NEWS: Nikkei falls over 3% on report of weak OpenAI sales report",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5icHZJM0FUVFZlN3hCaTFiN3hGMnFzNENTUHpQZENVRUdDWTFuZU5zVVpJQTVMc3pUNEhzZWhJQkRUUkc3eXE5d2VhOEpkSWpMcEgtaHpnYzBoZw?oc=5",
-       "source": "Japan Wire by Kyodo News"
+       "titre": "Crise à Nvidia : après l’audition chaotique de Jensen Huang, le géant des puces reconnaît des «faiblesses» dans ses procédures de contrôle",
+       "url": "https://www.liberation.fr/economie/economie-numerique/crise-a-nvidia-apres-laudition-chaotique-de-jensen-huang-le-geant-des-puces-reconnait-des-faiblesses-dans-ses-procedures-de-controle-20261205_L3IDCVQ22VH4NOEPFZMGV4D4FE/",
+       "source": "Libération Économie"
       },
       {
-       "titre": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-       "source": "Reuters"
+       "titre": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+       "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+       "source": "CNBC"
       },
       {
-       "titre": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
+       "titre": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "texte": "Wall Street a terminé dans le rouge, plombée par la technologie, à l'approche d'une décision de la Fed qui pourrait gâcher une année boursière plutôt correcte. Autre sujet de fond : les actions américaines vont pouvoir s'échanger près de 24 heures sur 24.",
+     "articles": [
+      {
+       "titre": "Wall Street ends in the red as tech stocks stumble",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQODNjRTduQXd4dUZJRTl1YVBNa041Y1F4WHo5VnZUbmF6SFdVeDJNYVhpbE1VeURQSU1lLWM5TlRSM0tyb0dSV01nck1PVGxIdUt3Ym91VXFfR0pjajF5emJsa25aU0xOS2VDdU9mWlhRNERDb2NZRjQ0X0VyQTNmbHlxeThya2p3T2EtaDB1SEdDS0wybElmdnVWX190SFVl?oc=5",
+       "source": "The Brussels Times"
+      },
+      {
+       "titre": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
+       "source": "WSJ"
+      },
+      {
+       "titre": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
        "source": "Investor's Business Daily"
       }
      ]
     },
     {
-     "texte": "En Europe, le FTSE 100 dépasse pour la première fois les 11 000 points malgré les inquiétudes sur la tech américaine ; à Paris, le CAC 40 recule légèrement vendredi mais gagne 2,35 % sur la semaine.",
+     "texte": "En Asie, le Hang Seng a perdu 1,86 % sur la semaine sur fond d'inquiétudes autour de l'IA, tandis que le KOSPI s'envole malgré des positions vendeuses dépassant 15 000 milliards de wons. En Inde, Sensex et Nifty finissent la semaine en hausse malgré la remontée du taux repo par la RBI ; le peso mexicain tombe à son plus bas en douze mois face au dollar.",
      "articles": [
       {
-       "titre": "FTSE 100 tops 11,000 as US tech worries resurface",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa19EWHdJTFJyWU91cHpza1Y3a3I2aWVBN0lObF9qbEtaZFdLbmpvQVp6VV9hLVNja2RNbkZDVU9uYW9ZUm90SVZJSy1GSmR5RDcwcWU3OGd6VG1GZHBBR0xsNXhXT3RRa0hZWHI4Zk5yZVJqcklLdG8zTjNRVGQ4T1F6ODR6eFd2YUNjWUdyN3RjcTl2YlZMejQyMjhTOG84cjFBS1p2dUFYaVd1eXhVZV9QM0FJcWdiY1ExbA?oc=5",
-       "source": "London Evening Standard"
+       "titre": "Hang Seng Falls 1.86% For The Week, AI Concerns Weigh On Hong Kong Stocks",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUVWRU0yUWJjNEwwRlUwMmFyNDN4RFJDejhGWkR1dlJmaFVpVVBHalBHS0VLSjVMMWlZNzVYSmp1Z0lDb3BHM0xrdE9JbEs2NngzRUVxdElWMkdQblV1MFJ5Nk5hQXZabWRDS3J1RFd5YmRNMVd0UGVOU2J5eHI1bFpQQWI0VXZDQUhYMlF5TUZiVGhJNF9WMGRYVTlYQWRPenpJclh4M19EcEVSdUo4NGVEcDBoeE0?oc=5",
+       "source": "BusinessToday Malaysia"
       },
       {
-       "titre": "CAC40 : Paris recule légèrement, mais gagne 2,35 % sur la semaine",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX29HSkdTSEFvcUJGTUoyaXpwX1lsN3ZGOFg0N1ZhRmdBSzBseE9NVENJdDVWcDBGSU9BTmNhMHZoZHVFUWlFRl9EcFVuRVE3Um00c2YxVlE0eW90T1dfbHBHX1FNMmcxd2lnUlF2YnctTEFndkVIZTFUT2VmS3NiS2VUbG5hVzZ4RmdkMGdpYU1CTEZXLWRpcnYxREFfZ28wQU5xeWF3?oc=5",
-       "source": "Le Revenu"
+       "titre": "South Korea's KOSPI Surges but Short-Selling Balance Tops 15 Trillion Won, Up 1 Trillion Won in Five Sessions",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BNXFmUGJ5YXNoeDJ4bkRKQlkzbGR5cUg3dzlscGhIUDNXOUdKdm9GOTktYTZ3cm5qOFJoVFZBcnBNNmkzbV9vSXZXaVNKNUl2Z29UbWxrZno0Yzk5MlRvWC1zal92NGJKczlkOHZLVVFWME1VRVE?oc=5",
+       "source": "BigGo Finance"
+      },
+      {
+       "titre": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW5hMVNsM2d3SGVXdzAzbnpMMkRPV0dCQ0FVcHRyU0JxVTdoM05POEQxdTNpLTNSZVNyQmhHOFUyWk5DM2daX0kxQXJ0NGotOXJhbVc5ZF9VQzJ0RTFPbUJqd0N4SW00WnZnTWtoUF8tRVptSmhWOS01UzZ3UnlVM0ZsZ19UX3lCMjFwejRXbDBQcWRhVEZpNi1FTE1FYVVUSHBneEE5OGo?oc=5",
+       "source": "HDFC Sky"
+      },
+      {
+       "titre": "Peso Slides to 12-Month Low Against Dollar",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnVCUEZEdUFQeHFna3ctbTg1Wkx1aXBzN0ZRd3RNSFR4VkJYVnpTV2JOSUgyNDRaVHVPVVpCU0JROTBGdWdxWTc1eGZtRDkzYUFhVzVaeWlSQjRXazNKSWpHS2lIT3Q1TzlMTlhKSldVZWxaQXdrT3ZqTE1URnNzUVpEQnhUdw?oc=5",
+       "source": "Wisevoter"
       }
      ]
     },
     {
-     "texte": "Politique monétaire : la Banque de réserve de l'Inde relève son taux directeur de 50 points de base à 6 %, plus que prévu, avec une inflation de 6,09 % en octobre. Le peso mexicain tombe à son plus bas depuis avril 2025 avant la hausse de la Fed, le Japon étudie un soutien aux ménages jusqu'à 18,8 milliards de dollars par an, et en France le taux du Livret A (1,7 %) devrait nettement augmenter au 1er février.",
+     "texte": "Énergie et transport aérien : selon le directeur de la CIA, l'Iran n'aura plus aucun revenu pétrolier d'ici la fin de l'année, une première en 47 ans. En France, le kérosène a doublé en quelques mois et les tarifs court-courriers ont bondi de près de 58 % en cinq ans ; en Inde, SpiceJet, à court de trésorerie, suspend ses vols pendant six jours.",
      "articles": [
       {
-       "titre": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-       "source": "CNBC"
+       "titre": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+       "source": "Bloomberg Markets"
       },
       {
-       "titre": "Peso closes at weakest value since April 2025 as Fed rate hike looms",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkx6SjdvSXBOcm5QWV92dzVjR05XZzF5MVZWRnUzQU5QQ3BqSFZQYnFaRXN5TUNraGtZeGpiVjJ0NDVReUFMWDAwU1d2UnlvQzlzdjBtazhwR0RTamgtaVJmTmFtWnFiaHFxbnUzTUw3ZXQzZzczWEF1WFVfTEoydkNwSjZJbmo3Y1BJQ09vbGlwbWhGM2JQek5wQWdXQQ?oc=5",
-       "source": "Mexico News Daily"
-      },
-      {
-       "titre": "Japan eyes household support programme of up to $18.8 billion a year, Nikkei says",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3ZFbEFsbDhEU09LZEpLR2MzQXlwM0M3dFBtZURYNDFBbWdEdlptYTF5ZW1WWTZVY2lUQzAxMUhUWDBUdl9xY2cycUJKcUhibkUtWkJtcGItUm5wOF9MYmYwOHlGdlNmS0ZZUXRFX2JEbF9IWnRjVWk1ZF9jWjFFZXR4UnlCdw?oc=5",
-       "source": "Tri-City Herald"
-      },
-      {
-       "titre": "Livret A, LEP, PEL... Vers une hausse des taux de l'épargne réglementée en 2027",
-       "url": "https://www.bfmtv.com/economie/video-livret-a-lep-pel-vers-une-hausse-des-taux-de-l-epargne-reglementee-en-2027_VN-202612050118.html",
+       "titre": "Kérosène, fiscalité… Pourquoi les prix des billets d'avion flambent",
+       "url": "https://www.bfmtv.com/economie/video-kerosene-fiscalite-pourquoi-les-prix-des-billets-d-avion-flambent_VN-202612060074.html",
        "source": "BFM Business"
+      },
+      {
+       "titre": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
+       "source": "Bloomberg Markets"
       }
      ]
     },
     {
-     "texte": "Nvidia dans la tourmente : Jensen Huang témoignera le 10 décembre à huis clos devant la commission du renseignement de la Chambre, sur fond de scandale lié à une liaison avec une cadre de Megaspeed soupçonnée d'espionnage pour la Chine. Côté semi-conducteurs, TSMC ajoute 100 milliards de dollars à son chantier en Arizona, portant l'investissement à 265 milliards.",
+     "texte": "Côté France, les retraités pourraient être mis à contribution (désindexation des pensions ou suppression de l'abattement) si le gouvernement recourt au 49-3 ou aux ordonnances pour le budget, tandis que la percée de David Lisnard dans les sondages intrigue la presse financière internationale. Au Japon, le gouvernement étudie un programme de soutien aux ménages pouvant atteindre 18,8 milliards de dollars par an.",
      "articles": [
       {
-       "titre": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-       "source": "CNBC"
+       "titre": "Désindexation des pensions ou suppression de l'abattement? Voici les efforts auxquels doivent s'attendre les retraités en cas de recours du gouvernement au 49-3 ou aux ordonnances pour le budget",
+       "url": "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html",
+       "source": "BFM Business"
       },
       {
-       "titre": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-       "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-       "source": "MarketWatch"
+       "titre": "Le Financial Times en fait l'un de ses articles les plus lus, Bloomberg multiplie les sujets: comment \"l'effet Lisnard\" en France intrigue et fascine la presse étrangère et les marchés",
+       "url": "https://www.bfmtv.com/economie/le-financial-times-en-fait-l-un-de-ses-articles-les-plus-lus-bloomberg-multiplie-les-sujets-comment-l-effet-lisnard-en-france-intrigue-et-fascine-la-presse-etrangere-et-les-marches_AV-202612050067.html",
+       "source": "BFM Business"
       },
       {
-       "titre": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-       "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-       "source": "CNBC"
-      }
-     ]
-    },
-    {
-     "texte": "Grandes opérations et vie des marchés : Anthropic intègre le Nasdaq-100 quelques semaines après son introduction en Bourse, Airtel Money rejoindra le FTSE 100 le 21 décembre après sa cotation à Londres, et le Nasdaq et NYSE Arca préparent une séance de nuit portant les échanges à 23 heures par jour. Air France-KLM rebaptise sa holding Aravel Group, et Christine Lagarde est élue à la présidence du Forum économique mondial.",
-     "articles": [
-      {
-       "titre": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-       "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "titre": "Airtel Money to join the FTSE 100 on December 21, two months after its London listing",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUTBZMVZzU1VMZ1d6ZVV4S3NBbkNmMW5vYUxYWE81VlpxOGZyNHBHeVhWRWJQZjVmU25GRlZjVThmSXBmTlJ2UkpDcE1tYkFxOUJuWE1iRXdDT1dTeUVqQmk0bnlQUTlJQXlnS3IwQjJsTmFzSFpnNm9aRUIwa1VsaQ?oc=5",
-       "source": "Socialnetlink"
-      },
-      {
-       "titre": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-       "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "titre": "Air France-KLM rebaptisé Aravel Group : «Avec ce changement, l’entreprise vise à rassurer les investisseurs et les marchés financiers»",
-       "url": "https://www.liberation.fr/economie/transports/air-france-klm-rebaptise-aravel-group-avec-ce-changement-lentreprise-vise-a-rassurer-les-investisseurs-et-les-marches-financiers-20261204_BGPGO5EQ3FAKXB6H2GYBA3PA5Q/",
-       "source": "Libération Économie"
+       "titre": "Japan weighs $18.8 billion annual household support program - Nikkei",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa0h6bWhEcFNuQ2FoVmp6NGYzTUJ2aGFXWmRVWFZwVFdQTmowSHJOOFFLSGNhNTI3bl9lY3RUbnVMMll4WDlnVkxBQU1LSDBMb29RZ3lCSnA1TUY0TmxlWkp6bmhpZW9ZY0wzeXdXUlY5akFDaEQydVJaSkxTdlJvU0NLX1JENzc4NHRWR0RUM0ItaVB6cmlXUGdFQ095aUZuVi1QQjdxQ0dNUTVybHdJZ0ZfOG9URXFM?oc=5",
+       "source": "Investing.com"
       }
      ]
     }
    ]
   },
   "science": {
-   "titre": "Chimie des piles à combustible, santé et biodiversité dominent une actualité scientifique variée",
+   "titre": "L'archéologie à l'honneur, des sculptures de 40 000 ans à une épée de bronze polonaise",
    "points": [
     {
-     "texte": "Énergie : des chercheurs ont mis au jour un principe chimique expliquant pourquoi des paires d'atomes surpassent des atomes isolés dans des réactions de conversion d'énergie ; associée à la conception de matériaux par IA, la découverte pourrait rendre les piles à combustible moins chères.",
+     "texte": "Deux figurines d'oiseaux de deux centimètres, sculptées dans l'ivoire de mammouth il y a 40 000 ans, ont été découvertes dans une grotte allemande et désignées « découverte de l'année ». Près de Gdańsk, un détectoriste a mis au jour une épée en bronze vieille de 2 700 ans, plantée verticalement dans le sol.",
      "articles": [
       {
-       "titre": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-       "source": "ScienceDaily"
-      }
-     ]
-    },
-    {
-     "texte": "Santé : la glucosamine, complément populaire contre les douleurs articulaires, est associée à une probabilité 25 % plus élevée de passer d'un trouble cognitif léger à la démence. Une autre étude, sur près de 500 personnes, montre que le microbiome intestinal est assez singulier pour identifier un individu.",
-     "articles": [
-      {
-       "titre": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+       "titre": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "Your gut microbiome may be unique enough to single you out in a crowd",
-       "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
+       "titre": "Un détectoriste aperçoit du métal qui sort tout droit du sol d'une forêt près de Gdańsk. C'était une épée de bronze vieille de 2 700 ans",
+       "url": "https://www.futura-sciences.com/sciences/actualites/histoire-detectoriste-apercoit-metal-sort-tout-droit-sol-foret-cetait-epee-bronze-vieille-2-700-ans-prf21-139623/#xtor%3DRSS-8",
+       "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Biodiversité : en Nouvelle-Zélande, plus de 11 000 wētās géants, parmi les insectes les plus lourds du monde, ont été relâchés et l'espèce se rétablit. Les mouches des neiges, elles, survivent au gel en combinant des stratégies antigel empruntées à tout le règne animal.",
+     "texte": "Grâce à la tomographie (CT), des chercheurs ont déchiffré le code à quatre lettres d'un cadenas à combinaison récupéré sur une épave vieille de plus de 400 ans. Dans les Évangiles d'York, vieux d'environ mille ans, des fragments d'ADN d'un virus qui frappait les troupeaux ont été retrouvés dans le parchemin.",
      "articles": [
       {
-       "titre": "One of the world’s largest insects is making an incredible comeback",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+       "titre": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-       "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-       "source": "Quanta Magazine"
+       "titre": "Il y a 1 000 ans, des scribes écrivent sur des peaux d'animaux : ils préservent sans le savoir les traces d'un virus mortel",
+       "url": "https://www.futura-sciences.com/sante/actualites/virus-il-y-1-000-ans-scribes-ecrivent-peaux-animaux-ils-preservent-savoir-traces-virus-mortel-139863/#xtor%3DRSS-8",
+       "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Astrophysique : grâce à des observations couvrant près de trente ans, une équipe a pu suivre en images l'évolution du reste de la supernova de Tycho, observée il y a plus de quatre siècles.",
+     "texte": "Une analyse de 139 essais cliniques portant sur près de 10 000 patients montre que les genouillères, l'hydrothérapie et l'exercice sont les traitements non médicamenteux les plus prometteurs contre l'arthrose du genou.",
      "articles": [
       {
-       "titre": "Il y a quatre siècles et demi, une explosion d’étoile stupéfiait les astronomes. Aujourd'hui, ils la filment !",
-       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-il-y-quatre-siecles-demi-explosion-etoile-stupefiait-astronomes-aujourdhui-ils-filment-139869/#xtor%3DRSS-8",
+       "titre": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+       "source": "ScienceDaily"
+      }
+     ]
+    },
+    {
+     "texte": "Un vaste gisement de lithium découvert dans les Appalaches pourrait renforcer l'indépendance des États-Unis pour ce métal stratégique. Côté biologie, une étude se penche sur la capacité des tardigrades, déjà survivants du vide spatial, à résister plus de 1 000 ans sur Mars.",
+     "articles": [
+      {
+       "titre": "500 milliards de téléphones : c’est ce que pourrait produire le lithium découvert sous ces montagnes",
+       "url": "https://www.futura-sciences.com/planete/actualites/terre-500-milliards-telephones-cest-ce-pourrait-produire-lithium-decouvert-sous-ces-montagnes-g6r7-139881/#xtor%3DRSS-8",
+       "source": "Futura"
+      },
+      {
+       "titre": "Les tardigrades ont déjà survécu au vide spatial : sur Mars, ils pourraient résister plus de 1 000 ans, mais à une condition",
+       "url": "https://www.futura-sciences.com/planete/actualites/tardigrade-tardigrades-ont-deja-survecu-vide-spatial-mars-ils-pourraient-resister-plus-1-000-ans-mais-condition-139897/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
@@ -168,64 +178,54 @@
    ]
   },
   "spatial": {
-   "titre": "SpaceX enchaîne lancement Falcon 9 et préparatifs Starship, Blue Origin avance sur New Glenn",
+   "titre": "SpaceX lance de nouveaux satellites espions pour le NRO, Blue Origin avance sur New Glenn",
    "points": [
     {
-     "texte": "SpaceX a lancé les satellites radar canadiens de la mission MDA Chorus avec une Falcon 9 depuis Cape Canaveral, à l'heure prévue (7 h 55 EST). Moins d'un mois après le vol 15, le Ship 43 doit passer un essai de mise à feu statique tandis que le Booster 24 se prépare à rejoindre le Kennedy Space Center.",
+     "texte": "SpaceX a lancé le 5 décembre depuis Vandenberg (Californie) un nouveau lot de satellites classifiés pour le National Reconnaissance Office, cinquième mission de 2026 pour la constellation de renseignement en orbite basse de l'agence.",
      "articles": [
       {
-       "titre": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-       "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-       "source": "Spaceflight Now"
+       "titre": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+       "source": "Space.com"
       },
       {
-       "titre": "Ship 43 set for static fire as Booster 24 preps for KSC",
-       "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-       "source": "NASASpaceflight"
+       "titre": "SpaceX launches intelligence-gathering satellites for the NRO",
+       "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+       "source": "Spaceflight Now"
       }
      ]
     },
     {
-     "texte": "Blue Origin a réalisé le premier essai à feu du deuxième étage (GS2) de New Glenn sur le banc historique B-2. Sur le front lunaire commercial, l'atterrisseur privé Blue Ghost a franchi une revue critique avant son lancement prévu en 2029 vers le pôle sud de la Lune.",
+     "texte": "Blue Origin a réalisé le premier essai à feu d'un deuxième étage (GS2) de New Glenn sur le banc historique B-2.",
      "articles": [
       {
        "titre": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
        "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
        "source": "NASASpaceflight"
-      },
-      {
-       "titre": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
-       "url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
-       "source": "Space.com"
       }
      ]
     },
     {
-     "texte": "Programme Artemis : l'équipage d'Artemis III (Randy Bresnick, Frank Rubio, Andre Douglas de la NASA et Luca Parmitano de l'ESA) a inspecté son vaisseau Orion.",
-     "articles": [
-      {
-       "titre": "Artemis III Crew Inspects Orion",
-       "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-       "source": "NASA"
-      }
-     ]
-    },
-    {
-     "texte": "Exploration et observation : la caméra MAHLI de Curiosity continue de servir plus de 14 ans après l'arrivée du rover dans le cratère Gale, BepiColombo livre une image du nord de Mercure, et la NASA documente une tempête majeure ayant noyé le sud de la Californie après s'être intensifiée sur des eaux côtières record de chaleur.",
+     "texte": "Sur Mars, l'équipe de Curiosity rend hommage à MAHLI, la petite caméra située sous le rover qui travaille depuis plus de 14 ans dans le cratère Gale.",
      "articles": [
       {
        "titre": "Sols 5091-5096: The Little Camera That Could",
        "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
        "source": "NASA"
-      },
+      }
+     ]
+    },
+    {
+     "texte": "Héliophysique et exploration du système solaire : l'image astronomique du jour de la NASA fait entendre les « sons » du vent solaire captés par Parker, après avoir rappelé la première journée de la sonde MESSENGER.",
+     "articles": [
       {
-       "titre": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-       "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+       "titre": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+       "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
        "source": "NASA"
       },
       {
-       "titre": "Major Storm Soaks Southern California",
-       "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+       "titre": "APOD: 2026 December 5 – MESSENGER’s First Day",
+       "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
        "source": "NASA"
       }
      ]
@@ -233,94 +233,54 @@
    ]
   },
   "hotellerie": {
-   "titre": "Transactions hôtelières en série et Espagne au cœur des investissements",
+   "titre": "Messi étoffe son portefeuille hôtelier, Paris Hilton mise sur l'IA",
    "points": [
     {
-     "texte": "Transactions : Brookfield cède The Equinox, plus vieil hôtel du Vermont, à la new-yorkaise Bridgeton Holdings ; CapitaLand Trust vend un hôtel de Sydney pour 210,5 millions de dollars australiens ; Lionel Messi rachète le Meliá de Tredós à Baqueira ; et un investisseur international reprend un projet de resort cinq étoiles à Comporta-Melides, au Portugal.",
+     "texte": "Lionel Messi a acquis un nouvel hôtel de ski en Espagne, portant son portefeuille à huit établissements ; selon Forbes, sa fortune dépasse désormais le milliard d'euros, entre immobilier, hôtels et rachats de clubs.",
      "articles": [
       {
-       "titre": "Brookfield sells The Equinox, Vermont’s oldest hotel, to NYC-based real estate firm",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkxXcWJUckNNcm1LbFVnYmo1MEo3M3NlMGl4TFA3TXZpd2tKYzl2eVFMTHg4d25XbmloWGtHSjRLR3lNNUExam5DdXp6Mm9BNTRSTFB2MVNCQVo3VzZBOXF2czluRFJMMzgtd0pTdkcxUnhkWV9nU3JGX24xazRacU5va0x0N2c5ZGxUNHpPRUNCNXBWX042djVBZWI?oc=5",
-       "source": "HOTELSMag.com"
+       "titre": "Lionel Messi Buys Another Spanish Ski Hotel as His Portfolio Reaches Eight Properties",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjVUb0Q2WHZPeTJVdXdyNXkzaUVROGw5YkdjU0phLTQtRW96ZUhiV05HNWtSZzUxZlk2ZkxuUEN1Z2VLWFY5THJ1NXpqbGtka1BFYmFtOV9XMjB3eVFyQWt6NDhZUVpjVjUyQUl5MFRDeUR3MXEwdjlZNWFIN1F2V1hyeVBNaE5fZmhna3BfYS00NWpXYXJNM0ZCRFBNdF9DeFFZRG9BWUFaTjRfNlFLdmxwNHJ6RGNSRGFLczhRbWctaGZUcTNF?oc=5",
+       "source": "Rus Tourism News"
       },
       {
-       "titre": "CapitaLand Trust Sells Sydney Hotel for A$210.5M",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmJ6VDF0Wld1T096WEk0SUNJbDBWOWxiZVEwaFFCZlZFVUIwMmRxTWNya2RRbHo1YmNuWDFSTGF1VWdWcGZMOUd4cU1aSXNYdnNxbjdnMGRxY0trYmZHUjg2WVJHek11SnJLaDl1MDl3M2tZZjZsQjhQc2kxRGdIMXBaVUFtY2R3?oc=5",
-       "source": "Wisevoter"
-      },
-      {
-       "titre": "Meliá de Tredós à Baqueira : l'hôtel racheté par Messi",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2VjZ2YzcxekJheV96dWU5MFNlUzdVUEk1MWtlZ0NEc0w4SjNjN0lmRWRzZmxDc0diNzVPcy1xYmtVNVo1VW5PSXF6NVJ5bnNOa2ZEUVlwOWNqVlJQSWR2MFQyX3ZFNUlhRmNFQTh2Sk5QbmhoYUVYeA?oc=5",
-       "source": "La Revue des Hôtels"
-      },
-      {
-       "titre": "Portugal | Un investisseur international rachète un projet de resort cinq étoiles à Comporta-Melides",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXBVWDRRQ0VJQ1VWR1I2dkR6TndfZzlhYkdzajk3N25HSDZrUTktak1ubTZqQzRBUm1PNFVDYnNnSF9YMzl4OTNYUHgwMFRUaU13dG1idHVzbmpTdldOQXBKVUJwRTdqcGJKTTRMVGZpQVBPWWFZLTNkRU8wWWFuT3lwMA?oc=5",
-       "source": "La Tribune de l'Hôtellerie"
+       "titre": "Messi's net worth passes €1bn as Forbes details property, hotels and club buys",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3Q1dxSTZvQ09YN05xRUNSMGxyakNHbmdNY3A5UHFLcTNSYkRuVDVMVW5GNTZyTTRiVmFyM05iaHhkNi1sTDg1M25yUlBRTjQ?oc=5",
+       "source": "懂球帝"
       }
      ]
     },
     {
-     "texte": "Espagne : selon Fred Le Fichoux (Cushman & Wakefield), le pays figure parmi les trois premiers marchés d'investissement hôtelier européens, avec 80 % des capitaux du premier semestre 2026 venus d'acheteurs domestiques et davantage de transactions au-delà de 100 millions d'euros. Arrivé en tête des élections du 29 novembre, le PP pourrait revenir sur des mesures du gouvernement Sánchez visant l'hébergement touristique.",
+     "texte": "Le nouveau groupe hôtelier indépendant de Paris Hilton vise 12 établissements d'ici 2030 avec un modèle opérationnel piloté par l'IA et moins de 10 salariés au siège, promettant aux propriétaires jusqu'à 50 % de marge supplémentaire.",
      "articles": [
       {
-       "titre": "Fred Le Fichoux (C&W): \"In hotels, everybody is now looking at Spain\"",
-       "url": "https://www.hospitalitynet.org/opinion/4135865/fred-le-fichoux-c-w-in-hotels-everybody-is-now-looking-at-spain",
+       "titre": "Paris Hilton's Big Bet on AI, Human Connection and Hotel Profitability",
+       "url": "https://www.hospitalitynet.org/opinion/4135868/paris-hiltons-big-bet-on-ai-human-connection-and-hotel-profitability",
        "source": "Hospitality Net"
-      },
-      {
-       "titre": "Espagne : après les élections, ce que le changement de majorité peut changer pour l'hébergement touristique",
-       "url": "https://hospitality-on.com/fr/hotellerie/espagne-apres-les-elections-ce-que-le-changement-de-majorite-peut-changer-pour",
-       "source": "Hospitality ON"
       }
      ]
     },
     {
-     "texte": "Réseaux et marques : Logis Hôtels vise 200 nouvelles adresses premium d'ici 2030 pour porter la part des quatre et cinq étoiles de 16 % à 20-22 % de son portefeuille. Hilton achève une rénovation de 80 millions de dollars à La Nouvelle-Orléans et G6 reprend le contrôle de ses franchises canadiennes.",
+     "texte": "Transactions : Woodvale a acquis un hôtel à Atlanta, et le contrôleur de Host Hotels & Resorts a cédé des actions pour 393 272 dollars.",
      "articles": [
       {
-       "titre": "Logis Hôtels veut porter à plus de 20 % la part des quatre et cinq étoiles dans son réseau d'ici 2030",
-       "url": "https://hospitality-on.com/fr/hotellerie/logis-hotels-veut-porter-plus-de-20-la-part-des-quatre-et-cinq-etoiles-dans-son-reseau",
-       "source": "Hospitality ON"
+       "titre": "Woodvale acquires Atlanta hotel",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHTnlYd1dXWjM2bTFEYzh3d2hRTU5jdUVVMWVKeDZ0eTVvYWNKRlg5WXkwcWRmLVh4c0FnOEhaWi1UT0F1N0JBSzhwdUpxY0lUa1pfV2lydm41YXVFeF9remt1ZzY5ZmZBUWpNYmVIQlN1YTA?oc=5",
+       "source": "Asian Hospitality"
       },
       {
-       "titre": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
-       "url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/",
-       "source": "Hotel Dive"
+       "titre": "Le contrôleur de Host Hotels & Resorts cède des actions pour 393.272$",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMElVNVNqaDdSSzR0dGkxQnNUWjRVQkN6Y01SMEkzMEZSY3RlTW15U2F5YnFrSTVZVi00QU5UV3RCeWtERmwtUGJEcmUxdkZabnAxblNfbGIyRzkyV1FiQXBfN1h2bnNIUDAyaEVIV2tuVk1JemhIdm9Wd185U0NpX0NIR01YRHJCQjU1MEZYYzlKT3NkYlBHakIzRU9EcUQtQndhN0ZPZi1jcFRPbEM1VXNmeDZPSWJYZ0xiM2YtVGVBUGpBVDdZdDl3?oc=5",
+       "source": "Investing.com France"
       }
      ]
     },
     {
-     "texte": "Réglementation aux États-Unis : l'AHLA et l'AAHOA saluent l'adoption par la Chambre de l'American Franchise Act, pas vers un standard unique d'employeur conjoint. À New York, le lobbying du tourisme a obtenu des exceptions à l'interdiction de la tarification de surveillance, et des actions collectives accusent compagnies aériennes et ATPCO d'entente sur les tarifs.",
+     "texte": "Distribution et technologie : Capital One a racheté la start-up d'IA voyage Outfit Labs, dont l'équipe doit renforcer les recommandations personnalisées de voyages, sur fond de course aux talents de l'IA dans le secteur.",
      "articles": [
       {
-       "titre": "Hospitality orgs react to passage of the American Franchise Act",
-       "url": "https://www.hoteldive.com/news/hospitality-orgs-react-to-american-franchise-act-passage/876406/",
-       "source": "Hotel Dive"
-      },
-      {
-       "titre": "Filings Reveal Travel’s Lobbying Push on New York’s Surveillance Pricing Rules",
-       "url": "https://skift.com/2026/12/04/inside-push-to-soften-new-york-travel-surveillance-pricing-bans/",
-       "source": "Skift"
-      },
-      {
-       "titre": "Airline Price-Fixing Lawsuits: What to Know About ATPCO and Fares",
-       "url": "https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/",
-       "source": "Skift"
-      }
-     ]
-    },
-    {
-     "texte": "Distribution et demande : les compagnies ont programmé 46 % de sièges en moins vers Cuba cet hiver, et 90 % de moins pour Varadero. Au Japon, JR Central attend environ 63 millions de dollars de revenus annuels supplémentaires de sa Supreme Class, misant sur le luxe de l'intimité.",
-     "articles": [
-      {
-       "titre": "Cuba perd 46 % de ses sièges d'avion cet hiver et 90% pour la ville de Varadero",
-       "url": "https://hospitality-on.com/fr/hotellerie/cuba-perd-46-de-ses-sieges-davion-cet-hiver-et-90-pour-la-ville-de-varadero",
-       "source": "Hospitality ON"
-      },
-      {
-       "titre": "Japan’s Bullet Train Is Selling the Luxury of Privacy",
-       "url": "https://skift.com/2026/12/04/japans-bullet-train-is-selling-the-luxury-of-privacy/",
+       "titre": "Capital One Acquired AI Travel Startup Outfit Labs: Scoop",
+       "url": "https://skift.com/2026/12/05/capital-one-acquired-ai-travel-startup-outfit-labs-scoop/",
        "source": "Skift"
       }
      ]
