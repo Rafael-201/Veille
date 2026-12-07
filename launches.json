@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-06T07:37:32Z",
+ "generated_at": "2026-12-07T06:16:25Z",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-05T21:00:00Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20261205204358.jpg"
-  },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
    "net": "2026-12-07T15:50:00Z",
@@ -85,6 +74,17 @@
    "status_label": "To Be Determined",
    "provider": "SpaceX",
    "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "mission_type": "Communications",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "TBD",
+   "status_label": "To Be Determined",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA",
    "mission_type": "Communications",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
