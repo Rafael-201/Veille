@@ -1,47 +1,52 @@
 {
- "generated_at": "2026-12-06T06:17:27Z",
+ "generated_at": "2026-12-07T06:17:35Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Nvidia dans la tourmente et marchés nerveux avant la décision de la Fed",
+   "titre": "Wall Street passe au trading presque 24 h/24 tandis que l'IA, Nvidia et la Fed pèsent sur les marchés",
    "points": [
     {
-     "texte": "Après l'audition chaotique de Jensen Huang au Sénat, Nvidia a reconnu le 4 décembre auprès du gendarme de la Bourse américain des « faiblesses » dans ses procédures de contrôle financier entre 2025 et début 2026. Le titre a encore reculé, tandis que les valeurs de cybersécurité poursuivaient leur hausse et que Salesforce décevait.",
+     "texte": "Les actions américaines entrent dans une nouvelle ère avec le début des échanges sur 23 heures : la nouvelle journée de cotation de Wall Street commence désormais le lundi matin en Asie. Les Bourses américaines étendent leurs horaires pour attirer les investisseurs de tous les fuseaux horaires, notamment asiatiques.",
      "articles": [
       {
-       "titre": "Crise à Nvidia : après l’audition chaotique de Jensen Huang, le géant des puces reconnaît des «faiblesses» dans ses procédures de contrôle",
-       "url": "https://www.liberation.fr/economie/economie-numerique/crise-a-nvidia-apres-laudition-chaotique-de-jensen-huang-le-geant-des-puces-reconnait-des-faiblesses-dans-ses-procedures-de-controle-20261205_L3IDCVQ22VH4NOEPFZMGV4D4FE/",
-       "source": "Libération Économie"
+       "titre": "US stocks begin 23-hour trading in new era for Wall Street By Reuters",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamFwOTdJUTUwRFpfcjhvNEVBeGJOcmJiZEdad2MxNGowbzRZdzk5YjJVeE1FRFUyNHg5QlZCY0oxUnI4RmFhUFZidDh5MDVnd2lEaS1EMzdZR09PbW5oYUZoTjdzNVl4V0hkVElCQS1CWW45Uk1OZHhHSWplYVNCdlVOQ1pqZU13ZHlLSGxZMGI5OUFKVjcxdUxsUHpBZ2Iy?oc=5",
+       "source": "Investing.com"
       },
       {
-       "titre": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-       "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+       "titre": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
+       "source": "Bloomberg"
+      },
+      {
+       "titre": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+       "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
        "source": "CNBC"
-      },
-      {
-       "titre": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "texte": "Wall Street a terminé dans le rouge, plombée par la technologie, à l'approche d'une décision de la Fed qui pourrait gâcher une année boursière plutôt correcte. Autre sujet de fond : les actions américaines vont pouvoir s'échanger près de 24 heures sur 24.",
-     "articles": [
-      {
-       "titre": "Wall Street ends in the red as tech stocks stumble",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQODNjRTduQXd4dUZJRTl1YVBNa041Y1F4WHo5VnZUbmF6SFdVeDJNYVhpbE1VeURQSU1lLWM5TlRSM0tyb0dSV01nck1PVGxIdUt3Ym91VXFfR0pjajF5emJsa25aU0xOS2VDdU9mWlhRNERDb2NZRjQ0X0VyQTNmbHlxeThya2p3T2EtaDB1SEdDS0wybElmdnVWX190SFVl?oc=5",
-       "source": "The Brussels Times"
-      },
-      {
-       "titre": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
-       "source": "WSJ"
       },
       {
        "titre": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
        "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
        "source": "Bloomberg Markets"
+      }
+     ]
+    },
+    {
+     "texte": "Les Bourses asiatiques reculent, plombées par les incertitudes autour de Nvidia et les inquiétudes sur l'IA après la baisse de Wall Street. Les investisseurs surveillent aussi la décision de politique monétaire de la Fed : le KOSPI marque une pause après son rebond, et les contrats à terme américains se focalisent sur le bitcoin, Nvidia et la Fed.",
+     "articles": [
+      {
+       "titre": "Asian shares fall on Nvidia uncertainty",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wR1JMazNzTXpPejZmOGlnQ2lrWkxOb0UyV3hpTXVDV0xiZGZzM1VESnNqaXUtVzhjbDBsTXVhVldfeFNNdWo5Y2xvalBXdi0teWNpbmN5bXdIdTBZZm5ZSVVmY2FhM0tJWmc1cExyQQ?oc=5",
+       "source": "Ticker News"
+      },
+      {
+       "titre": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+       "source": "Bloomberg"
+      },
+      {
+       "titre": "[Market ING] KOSPI Takes a Breather After Rebound; FOMC in Focus",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CTmdpZ0tVbDFUTnR5bnNseGdqT1hQTUljekFlbVdZVE5pMFZjZ3ROaVFlcHoyaS1CRXFvaXZrWHVMMFAtS1BrY2hsbU9iMEdvUGo2c3VoT3A5ZEN4UXhiOWZJNEI?oc=5",
+       "source": "아시아경제"
       },
       {
        "titre": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
@@ -51,126 +56,131 @@
      ]
     },
     {
-     "texte": "En Asie, le Hang Seng a perdu 1,86 % sur la semaine sur fond d'inquiétudes autour de l'IA, tandis que le KOSPI s'envole malgré des positions vendeuses dépassant 15 000 milliards de wons. En Inde, Sensex et Nifty finissent la semaine en hausse malgré la remontée du taux repo par la RBI ; le peso mexicain tombe à son plus bas en douze mois face au dollar.",
+     "texte": "Les hostilités entre l'Arabie saoudite et les Houthis pèsent sur la plupart des places du Golfe, le Tadawul saoudien terminant en légère baisse dimanche. Saudi Aramco propose des prix du pétrole plus bas sur fond de frappes au Yémen.",
      "articles": [
       {
-       "titre": "Hang Seng Falls 1.86% For The Week, AI Concerns Weigh On Hong Kong Stocks",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUVWRU0yUWJjNEwwRlUwMmFyNDN4RFJDejhGWkR1dlJmaFVpVVBHalBHS0VLSjVMMWlZNzVYSmp1Z0lDb3BHM0xrdE9JbEs2NngzRUVxdElWMkdQblV1MFJ5Nk5hQXZabWRDS3J1RFd5YmRNMVd0UGVOU2J5eHI1bFpQQWI0VXZDQUhYMlF5TUZiVGhJNF9WMGRYVTlYQWRPenpJclh4M19EcEVSdUo4NGVEcDBoeE0?oc=5",
-       "source": "BusinessToday Malaysia"
+       "titre": "Mideast Stocks: Saudi-Houthi hostilities weigh on most Gulf markets",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeU11S1ZNNUhha25LbTZhSVpfbW9KNHIxNjktSGZMdEZxRjhsa2hBWnUzUEJMeHNXdy10MTNfd0MtQndRMng3eGh3aTQzNlVocElrR1ZERVlhUHZ1dWdfOUFRZEw2RklBc3FPcmVWc0k0dG5Id3BRTi1QZmx4eDQ5SEJ2ZFVNdEdnRUFkM1FibEgxTTB1SzloMk16QVg0UXc0WXlMOXhLWmh0WnVJX2lzdDBVM09jUQ?oc=5",
+       "source": "Zawya"
       },
       {
-       "titre": "South Korea's KOSPI Surges but Short-Selling Balance Tops 15 Trillion Won, Up 1 Trillion Won in Five Sessions",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BNXFmUGJ5YXNoeDJ4bkRKQlkzbGR5cUg3dzlscGhIUDNXOUdKdm9GOTktYTZ3cm5qOFJoVFZBcnBNNmkzbV9vSXZXaVNKNUl2Z29UbWxrZno0Yzk5MlRvWC1zal92NGJKczlkOHZLVVFWME1VRVE?oc=5",
-       "source": "BigGo Finance"
+       "titre": "Saudi Aramco offers lower oil prices amid Yemen strikes as Persian Gulf stocks fall",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclIzSXllbUNkTjYtQ1MtNHN3ZXRxUzhpV2xabG1GQUoza2dDaGhrTzBoeHgxdWtnaGc3dGhRdWphb0JRWnltbHY2QnRndWlrU2RMNTJCM0RySFZnc1lndmpvX3BvMjRFT2U0ZXVIald5emNGQjI3QnJUUEZ0QXVBYnFEemota2M1ZDFDcm1NdVF5LVNnbnByZ0NGTERydEE?oc=5",
+       "source": "ABNA English"
       },
       {
-       "titre": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW5hMVNsM2d3SGVXdzAzbnpMMkRPV0dCQ0FVcHRyU0JxVTdoM05POEQxdTNpLTNSZVNyQmhHOFUyWk5DM2daX0kxQXJ0NGotOXJhbVc5ZF9VQzJ0RTFPbUJqd0N4SW00WnZnTWtoUF8tRVptSmhWOS01UzZ3UnlVM0ZsZ19UX3lCMjFwejRXbDBQcWRhVEZpNi1FTE1FYVVUSHBneEE5OGo?oc=5",
-       "source": "HDFC Sky"
-      },
-      {
-       "titre": "Peso Slides to 12-Month Low Against Dollar",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnVCUEZEdUFQeHFna3ctbTg1Wkx1aXBzN0ZRd3RNSFR4VkJYVnpTV2JOSUgyNDRaVHVPVVpCU0JROTBGdWdxWTc1eGZtRDkzYUFhVzVaeWlSQjRXazNKSWpHS2lIT3Q1TzlMTlhKSldVZWxaQXdrT3ZqTE1URnNzUVpEQnhUdw?oc=5",
-       "source": "Wisevoter"
+       "titre": "Saudi Tadawul Inches Lower at Sunday Close",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVU1ZTDFBdmpnTW5INkowYy1hcHpwdFNidG9NYmNOVTl4bFlleDBWTXZTRkV1Z3dDYXdxNXZLT1NZSjcxdEItcFdWR2I3ZFRiNnBTTE9OVHpuUV9xeWlVVjdhNGY3UnNHS3lTQ2FaMUIwbXduaElCWE1KcC1EMVEydWhveXRPUzAzeC1oMkltUkdzSzN6U0dOdUg4NVU5SW1SdG1qZDg2UXc?oc=5",
+       "source": "Business Upturn"
       }
      ]
     },
     {
-     "texte": "Énergie et transport aérien : selon le directeur de la CIA, l'Iran n'aura plus aucun revenu pétrolier d'ici la fin de l'année, une première en 47 ans. En France, le kérosène a doublé en quelques mois et les tarifs court-courriers ont bondi de près de 58 % en cinq ans ; en Inde, SpiceJet, à court de trésorerie, suspend ses vols pendant six jours.",
+     "texte": "À Londres, DS Smith revient à la cote près de deux ans après son rachat par International Paper, tandis que le départ de Compass du FTSE inquiète le marché. Ailleurs, l'Indonésie perd six valeurs dans les indices FTSE Russell et la Bourse nigériane recule malgré la hausse de capitalisation apportée par la cotation de la raffinerie Dangote.",
      "articles": [
       {
-       "titre": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+       "titre": "DS Smith Returns to London Bourse Two Years After Delisting",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-07/ds-smith-returns-to-london-bourse-two-years-after-delisting",
        "source": "Bloomberg Markets"
       },
       {
-       "titre": "Kérosène, fiscalité… Pourquoi les prix des billets d'avion flambent",
-       "url": "https://www.bfmtv.com/economie/video-kerosene-fiscalite-pourquoi-les-prix-des-billets-d-avion-flambent_VN-202612060074.html",
-       "source": "BFM Business"
+       "titre": "Compass’s FTSE departure has triggered stock market alarm",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEZWaFMzbG9BSDJESy1iRDI2ZTkzdGp1QkRlazViTHY1c0hWUzAzZkotZTN5dS1CcENMTzJWWGc2cEk0SlVIQ3QtT2lRbHFIMllSbUNQaUhhbl9UcXNBWXBTdFIzUzBNSFZxc0R1eHM2ZDN4VFI5VVpkdlV6VWZmZTNjeEkwNjl0MzFqR0wzeXYyZGRZNWk4Q3VPSndUQlFNN1ctTkNnbw?oc=5",
+       "source": "The Telegraph"
       },
       {
-       "titre": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
-       "source": "Bloomberg Markets"
+       "titre": "Indonesia loses six stocks from FTSE Russell indices",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGN2R1BDalJKN2VNQUFzajNTX19CVW9EdTNmX0NpczE2UDc1WUVkV2h4MTNqSkVZMTdEOTloQVM0d1BtZmRoVFRJS1BYRGlVUnhRWnU0aGxMdlJkUW5qTUlkbXZoMjdGdkxzZGhDZE82LVJLczhMR2NraUNuTkZrcTlMeVJWUHRS?oc=5",
+       "source": "IntelliNews"
+      },
+      {
+       "titre": "Nigerian Stocks Fall as Dangote Refinery Listing Lifts Market Value",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQUYzNjNhZ0NHRE1fd2MyT25qWnVocnlfLUUzOGRaVklVUVVJUHE2ZDg0NUxfRnZQVHNYWm1JYmEzeDQtSGFDbjRlV2pZbWNrMkNTb3Z5QjUwZWxDendsbjlVaDNIMFE4RS0yeFVTZlhnaG9kdno5RUctckFIeXB4Q0hiRDB1RktBd3pINWl1MkM2S2x1NmpBSjhDSnQ1N0NCUExuRE4wYw?oc=5",
+       "source": "Dabafinance"
       }
      ]
     },
     {
-     "texte": "Côté France, les retraités pourraient être mis à contribution (désindexation des pensions ou suppression de l'abattement) si le gouvernement recourt au 49-3 ou aux ordonnances pour le budget, tandis que la percée de David Lisnard dans les sondages intrigue la presse financière internationale. Au Japon, le gouvernement étudie un programme de soutien aux ménages pouvant atteindre 18,8 milliards de dollars par an.",
+     "texte": "En France, le gouvernement de Sébastien Lecornu procède aux derniers arbitrages du budget 2027 avant une probable série de 49.3, avec des efforts possibles pour les retraités (désindexation des pensions ou suppression de l'abattement). Côté conjoncture, les ventes de smartphones et de PC sont attendues à leur plus bas depuis 15 et 20 ans en 2027, et le marché immobilier australien s'enfonce, moins de la moitié des biens mis aux enchères trouvant preneur pour la quatrième semaine consécutive.",
      "articles": [
+      {
+       "titre": "Budget 2027 : le gouvernement peaufine sa copie avant une probable série de 49.3",
+       "url": "https://www.liberation.fr/economie/budget-2027-le-gouvernement-peaufine-sa-copie-avant-une-probable-serie-de-493-20261207_OSYXJJ7A4BEWLKIZNJE23EPCZM/",
+       "source": "Libération Économie"
+      },
       {
        "titre": "Désindexation des pensions ou suppression de l'abattement? Voici les efforts auxquels doivent s'attendre les retraités en cas de recours du gouvernement au 49-3 ou aux ordonnances pour le budget",
        "url": "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html",
        "source": "BFM Business"
       },
       {
-       "titre": "Le Financial Times en fait l'un de ses articles les plus lus, Bloomberg multiplie les sujets: comment \"l'effet Lisnard\" en France intrigue et fascine la presse étrangère et les marchés",
-       "url": "https://www.bfmtv.com/economie/le-financial-times-en-fait-l-un-de-ses-articles-les-plus-lus-bloomberg-multiplie-les-sujets-comment-l-effet-lisnard-en-france-intrigue-et-fascine-la-presse-etrangere-et-les-marches_AV-202612050067.html",
+       "titre": "Les ventes de smartphones et de PC prévues au plus bas depuis 15 et 20 ans en 2027",
+       "url": "https://www.bfmtv.com/economie/video-les-ventes-de-smartphones-et-de-pc-prevues-au-plus-bas-depuis-15-et-20-ans-en-2027_VN-202612060075.html",
        "source": "BFM Business"
       },
       {
-       "titre": "Japan weighs $18.8 billion annual household support program - Nikkei",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa0h6bWhEcFNuQ2FoVmp6NGYzTUJ2aGFXWmRVWFZwVFdQTmowSHJOOFFLSGNhNTI3bl9lY3RUbnVMMll4WDlnVkxBQU1LSDBMb29RZ3lCSnA1TUY0TmxlWkp6bmhpZW9ZY0wzeXdXUlY5akFDaEQydVJaSkxTdlJvU0NLX1JENzc4NHRWR0RUM0ItaVB6cmlXUGdFQ095aUZuVi1QQjdxQ0dNUTVybHdJZ0ZfOG9URXFM?oc=5",
-       "source": "Investing.com"
+       "titre": "Australia House Auctions Struggle as Property Downturn Deepens",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+       "source": "Bloomberg Markets"
       }
      ]
     }
    ]
   },
   "science": {
-   "titre": "L'archéologie à l'honneur, des sculptures de 40 000 ans à une épée de bronze polonaise",
+   "titre": "Cancer, Alzheimer et énigmes de la physique fondamentale au cœur de l'actualité scientifique",
    "points": [
     {
-     "texte": "Deux figurines d'oiseaux de deux centimètres, sculptées dans l'ivoire de mammouth il y a 40 000 ans, ont été découvertes dans une grotte allemande et désignées « découverte de l'année ». Près de Gdańsk, un détectoriste a mis au jour une épée en bronze vieille de 2 700 ans, plantée verticalement dans le sol.",
+     "texte": "Des chercheurs ont mis au jour un mécanisme caché derrière des mutations présentes dans environ un cancer humain sur cinq : elles permettent à une protéine de réorganiser la structure physique de l'ADN et de modifier l'expression des gènes. Par ailleurs, le cerveau pourrait émettre des signaux annonciateurs d'Alzheimer des années avant les premières pertes de mémoire.",
      "articles": [
       {
-       "titre": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+       "titre": "One in five cancers may share the same hidden weakness",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
        "source": "ScienceDaily"
       },
+      {
+       "titre": "Des années avant les premières pertes de mémoire, notre cerveau pourrait déjà envoyer des signaux annonçant Alzheimer",
+       "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-annees-avant-premieres-pertes-memoire-notre-cerveau-pourrait-deja-envoyer-signaux-annoncant-alzheimer-139873/#xtor%3DRSS-8",
+       "source": "Futura"
+      }
+     ]
+    },
+    {
+     "texte": "Des chercheurs des universités de Colombie-Britannique et de Sheffield proposent que l'énergie noire s'explique par la même physique que celle qui maintient la matière. En Chine, l'étude de matériaux à base de nickel livre deux indices clés sur le mystère de la supraconductivité à haute température.",
+     "articles": [
+      {
+       "titre": "The same physics that holds matter together could be driving the universe apart",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+       "source": "ScienceDaily"
+      }
+     ]
+    },
+    {
+     "texte": "Portrait de Théau Peronnin, cofondateur en 2020 d'Alice & Bob avec Raphaël Lescanne, qui veut construire un ordinateur quantique réellement utile car dépourvu d'erreurs.",
+     "articles": [
+      {
+       "titre": "Théau Peronnin, le physicien qui veut dompter les erreurs de l’ordinateur quantique",
+       "url": "https://www.futura-sciences.com/sciences/actualites/ordinateur-quantique-theau-peronnin-physicien-veut-dompter-erreurs-ordinateur-quantique-138338/#xtor%3DRSS-8",
+       "source": "Futura"
+      }
+     ]
+    },
+    {
+     "texte": "Près de Gdańsk, un détectoriste a découvert une épée en bronze vieille de 2 700 ans plantée verticalement dans le sol d'une forêt. Retour aussi sur l'exploit d'une sonde soviétique qui, en 1982, a survécu 127 minutes sur Vénus alors qu'elle était conçue pour environ 30 minutes.",
+     "articles": [
       {
        "titre": "Un détectoriste aperçoit du métal qui sort tout droit du sol d'une forêt près de Gdańsk. C'était une épée de bronze vieille de 2 700 ans",
        "url": "https://www.futura-sciences.com/sciences/actualites/histoire-detectoriste-apercoit-metal-sort-tout-droit-sol-foret-cetait-epee-bronze-vieille-2-700-ans-prf21-139623/#xtor%3DRSS-8",
        "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Grâce à la tomographie (CT), des chercheurs ont déchiffré le code à quatre lettres d'un cadenas à combinaison récupéré sur une épave vieille de plus de 400 ans. Dans les Évangiles d'York, vieux d'environ mille ans, des fragments d'ADN d'un virus qui frappait les troupeaux ont été retrouvés dans le parchemin.",
-     "articles": [
-      {
-       "titre": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-       "source": "ScienceDaily"
       },
       {
-       "titre": "Il y a 1 000 ans, des scribes écrivent sur des peaux d'animaux : ils préservent sans le savoir les traces d'un virus mortel",
-       "url": "https://www.futura-sciences.com/sante/actualites/virus-il-y-1-000-ans-scribes-ecrivent-peaux-animaux-ils-preservent-savoir-traces-virus-mortel-139863/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Une analyse de 139 essais cliniques portant sur près de 10 000 patients montre que les genouillères, l'hydrothérapie et l'exercice sont les traitements non médicamenteux les plus prometteurs contre l'arthrose du genou.",
-     "articles": [
-      {
-       "titre": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-       "source": "ScienceDaily"
-      }
-     ]
-    },
-    {
-     "texte": "Un vaste gisement de lithium découvert dans les Appalaches pourrait renforcer l'indépendance des États-Unis pour ce métal stratégique. Côté biologie, une étude se penche sur la capacité des tardigrades, déjà survivants du vide spatial, à résister plus de 1 000 ans sur Mars.",
-     "articles": [
-      {
-       "titre": "500 milliards de téléphones : c’est ce que pourrait produire le lithium découvert sous ces montagnes",
-       "url": "https://www.futura-sciences.com/planete/actualites/terre-500-milliards-telephones-cest-ce-pourrait-produire-lithium-decouvert-sous-ces-montagnes-g6r7-139881/#xtor%3DRSS-8",
-       "source": "Futura"
-      },
-      {
-       "titre": "Les tardigrades ont déjà survécu au vide spatial : sur Mars, ils pourraient résister plus de 1 000 ans, mais à une condition",
-       "url": "https://www.futura-sciences.com/planete/actualites/tardigrade-tardigrades-ont-deja-survecu-vide-spatial-mars-ils-pourraient-resister-plus-1-000-ans-mais-condition-139897/#xtor%3DRSS-8",
+       "titre": "Une sonde soviétique conçue pour tenir environ 30 minutes sur Vénus s'y pose en 1982. Elle a résisté 127 minutes",
+       "url": "https://www.futura-sciences.com/sciences/actualites/venus-sonde-sovietique-concue-tenir-environ-30-minutes-venus-y-pose-1982-elle-resiste-127-minutes-prf21-139669/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
@@ -178,54 +188,54 @@
    ]
   },
   "spatial": {
-   "titre": "SpaceX lance de nouveaux satellites espions pour le NRO, Blue Origin avance sur New Glenn",
+   "titre": "SpaceX lance de nouveaux satellites espions pour le NRO, la NASA observe le reverdissement d'Anatahan",
    "points": [
     {
-     "texte": "SpaceX a lancé le 5 décembre depuis Vandenberg (Californie) un nouveau lot de satellites classifiés pour le National Reconnaissance Office, cinquième mission de 2026 pour la constellation de renseignement en orbite basse de l'agence.",
+     "texte": "SpaceX a lancé le 5 décembre depuis la Californie un nouveau lot de satellites classifiés pour le National Reconnaissance Office américain, qui étoffe ainsi sa constellation de renseignement.",
      "articles": [
       {
-       "titre": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+       "titre": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+       "source": "Space.com"
+      }
+     ]
+    },
+    {
+     "texte": "Plus de 20 ans après sa première éruption connue, le volcan Anatahan, dans les îles Mariannes du Nord, est redevenu vert selon les images de la NASA.",
+     "articles": [
+      {
+       "titre": "A Greener Anatahan",
+       "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+       "source": "NASA"
+      }
+     ]
+    },
+    {
+     "texte": "Le 6 décembre 1998, les astronautes de la navette Endeavour commençaient officiellement l'assemblage de la Station spatiale internationale.",
+     "articles": [
+      {
+       "titre": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+       "source": "Space.com"
+      }
+     ]
+    },
+    {
+     "texte": "Côté astrophysique, Space.com revient sur le paradoxe de l'information des trous noirs, et les images astronomiques du jour de la NASA mettent en avant Andromède en profondeur et les « sons » du vent solaire captés par Parker.",
+     "articles": [
+      {
+       "titre": "Do black holes destroy information?",
+       "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
        "source": "Space.com"
       },
       {
-       "titre": "SpaceX launches intelligence-gathering satellites for the NRO",
-       "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-       "source": "Spaceflight Now"
-      }
-     ]
-    },
-    {
-     "texte": "Blue Origin a réalisé le premier essai à feu d'un deuxième étage (GS2) de New Glenn sur le banc historique B-2.",
-     "articles": [
-      {
-       "titre": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-       "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-       "source": "NASASpaceflight"
-      }
-     ]
-    },
-    {
-     "texte": "Sur Mars, l'équipe de Curiosity rend hommage à MAHLI, la petite caméra située sous le rover qui travaille depuis plus de 14 ans dans le cratère Gale.",
-     "articles": [
-      {
-       "titre": "Sols 5091-5096: The Little Camera That Could",
-       "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-       "source": "NASA"
-      }
-     ]
-    },
-    {
-     "texte": "Héliophysique et exploration du système solaire : l'image astronomique du jour de la NASA fait entendre les « sons » du vent solaire captés par Parker, après avoir rappelé la première journée de la sonde MESSENGER.",
-     "articles": [
-      {
-       "titre": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-       "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+       "titre": "APOD: 2026 December 7 – Deep Andromeda",
+       "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
        "source": "NASA"
       },
       {
-       "titre": "APOD: 2026 December 5 – MESSENGER’s First Day",
-       "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+       "titre": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+       "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
        "source": "NASA"
       }
      ]
@@ -233,55 +243,55 @@
    ]
   },
   "hotellerie": {
-   "titre": "Messi étoffe son portefeuille hôtelier, Paris Hilton mise sur l'IA",
+   "titre": "Transactions hôtelières aux États-Unis, en Australie et en France, et l'IA s'invite dans la tech hôtelière",
    "points": [
     {
-     "texte": "Lionel Messi a acquis un nouvel hôtel de ski en Espagne, portant son portefeuille à huit établissements ; selon Forbes, sa fortune dépasse désormais le milliard d'euros, entre immobilier, hôtels et rachats de clubs.",
+     "texte": "Woodvale rachète le Courtland Grand, septième plus grand hôtel de Géorgie. En France, Lionel Messi a acquis un hôtel de luxe dans les Pyrénées.",
      "articles": [
       {
-       "titre": "Lionel Messi Buys Another Spanish Ski Hotel as His Portfolio Reaches Eight Properties",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjVUb0Q2WHZPeTJVdXdyNXkzaUVROGw5YkdjU0phLTQtRW96ZUhiV05HNWtSZzUxZlk2ZkxuUEN1Z2VLWFY5THJ1NXpqbGtka1BFYmFtOV9XMjB3eVFyQWt6NDhZUVpjVjUyQUl5MFRDeUR3MXEwdjlZNWFIN1F2V1hyeVBNaE5fZmhna3BfYS00NWpXYXJNM0ZCRFBNdF9DeFFZRG9BWUFaTjRfNlFLdmxwNHJ6RGNSRGFLczhRbWctaGZUcTNF?oc=5",
-       "source": "Rus Tourism News"
+       "titre": "Georgia’s 7th-Largest Hotel: Woodvale Buys Courtland Grand",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXJXVmVDbDBQclN1ZTVLNXhDc1JjdTE5Y1VPdkZMSVRHOWhwX2NxcWtqSlRxc09rSXJmNE0wZUl5OE9fOEdhLU55b2oxZHk1bGFpT05TZTZYQ0hlVnpzTmJfcXphWEZsT0RyZmFEdktKT1dKSGdMRzE1RXVyUFJWU2tBeFI3dFhVY0lQVA?oc=5",
+       "source": "Asian Hospitality"
       },
       {
-       "titre": "Messi's net worth passes €1bn as Forbes details property, hotels and club buys",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3Q1dxSTZvQ09YN05xRUNSMGxyakNHbmdNY3A5UHFLcTNSYkRuVDVMVW5GNTZyTTRiVmFyM05iaHhkNi1sTDg1M25yUlBRTjQ?oc=5",
-       "source": "懂球帝"
+       "titre": "Quel est cet hôtel de luxe que Lionel Messi a acquis dans les Pyrénées ?",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWnVibG1HcFdKcEZPOURpb1NLdmI3aXhST09RaVhaSC0zdlhJQUJLWXlIZ3VQUUxNYkZMbWU2aFRTckdsX2FBRGJocF9YOVNfaUtsTjNzZV9MM1lXSHBkamZtYWRudU14NTZPbUt3Z3VXUEV6ZTFFVE5fT1VIYUtpeWQwcXFueXhfYlN4Q1ZoeGwxNTEtdUtqUlhqUzVCcFR5cWtEN291UURwbHRubTJWazhNZWw4QURrYkRRdldPRW1HUEl5V19QRTRfc0ZKajFlV3NSUGs4YUZJZXc?oc=5",
+       "source": "Purepeople"
       }
      ]
     },
     {
-     "texte": "Le nouveau groupe hôtelier indépendant de Paris Hilton vise 12 établissements d'ici 2030 avec un modèle opérationnel piloté par l'IA et moins de 10 salariés au siège, promettant aux propriétaires jusqu'à 50 % de marge supplémentaire.",
+     "texte": "Salter Brothers vise une introduction à l'ASX en mars pour financer l'acquisition d'hôtels aux États-Unis et au Royaume-Uni, sur la base de 99 millions de dollars de revenus.",
      "articles": [
       {
-       "titre": "Paris Hilton's Big Bet on AI, Human Connection and Hotel Profitability",
-       "url": "https://www.hospitalitynet.org/opinion/4135868/paris-hiltons-big-bet-on-ai-human-connection-and-hotel-profitability",
+       "titre": "Salter Brothers eyes March ASX listing to fund US and UK hotel acquisition on $99m revenue",
+       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVDd0ckM0SldNbThkVjdOWjVBd29OaGQzeXFydkprMUF3cmxmTnVHaUxaQmVvU1FxaHJqa3p5UzZFbk04ZnU1VWl3X0hGdWlkUi1kWXRNNlYtTGJTV0xYOFdyM3JsZ0ljUXlnYjlOV3IzU25oaGtfSGsteC0wNjdqSTJMUDF0aFRlZXViSU95VFhnVjBkbVFZMXhKVmtMdjF0ZFNvUEpFVjZwTkRYblJybTYwMVllMERCV2pyR0gycmpkeHVqZnkzdjUyeVJuWXVLZGYwUmZZVzNBX0RTMUduXy12T1YtTnUxM0pIYXVIU2lxV2VxeExFQUtlb2Zwa0VfdkMzZWt4V1pJN3h3UGlhT1pPQkVralk?oc=5",
+       "source": "The Australian"
+      }
+     ]
+    },
+    {
+     "texte": "Pomolabs, société d'IDS Next, nomme à son conseil consultatif Sashikumar Sreedharan, président de l'indien Sarvam.ai et ancien de Google Cloud et Microsoft, pour accompagner son expansion dans l'IA appliquée à l'hôtellerie.",
+     "articles": [
+      {
+       "titre": "Pomolabs Welcomes Sashikumar Sreedharan as Advisory Board Member",
+       "url": "https://www.hospitalitynet.org/news/4135870/pomolabs-welcomes-sashikumar-sreedharan-as-advisory-board-member",
        "source": "Hospitality Net"
       }
      ]
     },
     {
-     "texte": "Transactions : Woodvale a acquis un hôtel à Atlanta, et le contrôleur de Host Hotels & Resorts a cédé des actions pour 393 272 dollars.",
+     "texte": "Le Queensland veut attirer davantage de voyageurs indiens et souhaite un vol direct, tandis qu'Alila Kothaifaru Maldives (Hyatt) cible les familles multigénérationnelles avec des avantages pour les séjours de 7 nuits et plus.",
      "articles": [
       {
-       "titre": "Woodvale acquires Atlanta hotel",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHTnlYd1dXWjM2bTFEYzh3d2hRTU5jdUVVMWVKeDZ0eTVvYWNKRlg5WXkwcWRmLVh4c0FnOEhaWi1UT0F1N0JBSzhwdUpxY0lUa1pfV2lydm41YXVFeF9remt1ZzY5ZmZBUWpNYmVIQlN1YTA?oc=5",
-       "source": "Asian Hospitality"
+       "titre": "Queensland Courts India, With a Direct Flight on Its Wish List",
+       "url": "https://skift.com/2026/12/07/queensland-courts-india-with-a-direct-flight-on-its-wish-list/",
+       "source": "Skift"
       },
       {
-       "titre": "Le contrôleur de Host Hotels & Resorts cède des actions pour 393.272$",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMElVNVNqaDdSSzR0dGkxQnNUWjRVQkN6Y01SMEkzMEZSY3RlTW15U2F5YnFrSTVZVi00QU5UV3RCeWtERmwtUGJEcmUxdkZabnAxblNfbGIyRzkyV1FiQXBfN1h2bnNIUDAyaEVIV2tuVk1JemhIdm9Wd185U0NpX0NIR01YRHJCQjU1MEZYYzlKT3NkYlBHakIzRU9EcUQtQndhN0ZPZi1jcFRPbEM1VXNmeDZPSWJYZ0xiM2YtVGVBUGpBVDdZdDl3?oc=5",
-       "source": "Investing.com France"
-      }
-     ]
-    },
-    {
-     "texte": "Distribution et technologie : Capital One a racheté la start-up d'IA voyage Outfit Labs, dont l'équipe doit renforcer les recommandations personnalisées de voyages, sur fond de course aux talents de l'IA dans le secteur.",
-     "articles": [
-      {
-       "titre": "Capital One Acquired AI Travel Startup Outfit Labs: Scoop",
-       "url": "https://skift.com/2026/12/05/capital-one-acquired-ai-travel-startup-outfit-labs-scoop/",
-       "source": "Skift"
+       "titre": "Alila Kothaifaru Maldives, A Hyatt Resort, Invites Families to Stay Longer and Discover More Together",
+       "url": "https://www.hospitalitynet.org/news/4135869/alila-kothaifaru-maldives-a-hyatt-resort-invites-families-to-stay-longer-and-discover-more-together",
+       "source": "Hospitality Net"
       }
      ]
     }
