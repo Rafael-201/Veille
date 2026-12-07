@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:17:53Z",
+ "generated_at": "2026-12-07T08:17:44Z",
  "sources": [
   {
    "name": "CNBC",
@@ -9,7 +9,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 82
+   "archived": 81
   },
   {
    "name": "Bloomberg Markets",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 73
+   "archived": 72
   },
   {
    "name": "Nature",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 89
+   "archived": 90
   },
   {
    "name": "SpaceNews",
@@ -239,7 +239,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 61
+   "archived": 62
   },
   {
    "name": "Skift",
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 72
+   "archived": 71
   },
   {
    "name": "Marchés · Europe",
@@ -369,7 +369,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 74
+   "archived": 75
   },
   {
    "name": "Marchés · Moyen-Orient",
@@ -399,7 +399,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 79
+   "archived": 80
   }
  ]
 }
