@@ -118,13 +118,8 @@ button, input { font: inherit; color: inherit; }
 .dim { fill: rgba(12, 4, 18, 0.62); opacity: 0; transition: opacity 0.55s ease; pointer-events: none; }
 .zones.has-focus .dim { opacity: 1; }
 .zone { outline: none; }
-.zone path {
-  fill: transparent; pointer-events: all; cursor: pointer;
-  stroke: rgba(255, 214, 190, 0); stroke-width: 2.5; vector-effect: non-scaling-stroke;
-  transition: stroke 0.45s ease, filter 0.45s ease;
-}
-.zone.is-on path { stroke: rgba(255, 214, 190, 0.9); filter: drop-shadow(0 0 8px rgba(255, 150, 120, 0.9)) drop-shadow(0 0 24px rgba(255, 110, 140, 0.5)); }
-.zone:focus-visible path { stroke: var(--focus); }
+/* Pas de contour : la pièce se distingue seulement parce que le reste s'assombrit */
+.zone path { fill: transparent; stroke: none; pointer-events: all; cursor: pointer; }
 
 /* Interface du hall */
 .hall-top { position: absolute; top: 24px; left: 28px; right: 28px; display: flex; align-items: flex-start; justify-content: space-between; gap: var(--s4); z-index: 2; pointer-events: none; }
@@ -167,7 +162,6 @@ button, input { font: inherit; color: inherit; }
 .door:hover, .door.is-on { transform: translateY(-3px); border-color: rgba(255, 214, 190, 0.55); }
 
 .hall.is-leaving .hall-top, .hall.is-leaving .hall-date, .hall.is-leaving .hall-hint, .hall.is-leaving .doors, .hall.is-leaving .hall-label { opacity: 0; transition: opacity 0.35s ease; pointer-events: none; }
-.hall.is-leaving .zone path { stroke: transparent; filter: none; }
 .hall.is-leaving::after { opacity: 0.4; transition: opacity 1s ease; }
 
 /* Hall sur téléphone : l'image en entier, puis les portes en liste illustrée */
