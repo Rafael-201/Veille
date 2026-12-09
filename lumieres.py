@@ -1,12 +1,17 @@
-"""Calques de lumière du hall (lumiere-<pièce>.webp), à relancer si l'illustration change.
+"""Calques du hall, à relancer si l'illustration ou les zones changent :
+- lumiere-<pièce>.webp : la source éclaircie (allumée), recadrée sur la source (cadres : LIGHT_BOXES dans app.js) ;
+- eteinte-<pièce>.webp : la même source assombrie (éteinte) ;
+- ombre-<pièce>.webp : tout le hall assombri sauf la pièce survolée, bord fondu (zones lues dans index.html).
+Préparés à l'avance pour que le navigateur n'ait qu'à les faire apparaître en fondu (animation fluide).
 
 Chaque calque reprend l'illustration éclaircie, découpée au contour exact des sources de lumière
 de la pièce (lanternes, abat-jour, fioles, écrans, lune, lustre), avec un léger halo collé à la source.
 Le site affiche le calque quand la pièce est survolée ; éteint, le même contour sert à assombrir la source.
 
-Usage : python3 lumieres.py   (nécessite Pillow ; lit bibliotheque.webp, écrit lumiere-*.webp)
+Usage : python3 lumieres.py   (nécessite Pillow ; lit bibliotheque.webp et index.html)
 """
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageChops
+import json
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 SRC = "bibliotheque.webp"
 SS = 4  # suréchantillonnage pour des bords nets
@@ -85,9 +90,33 @@ def mask_for(shapes, size):
     return m.filter(ImageFilter.GaussianBlur(1.6))
 
 
+def zone_paths():
+    """Tracés des pièces cliquables, lus dans index.html (commandes M, L, C, Z absolues)."""
+    import re
+    html = open("index.html", encoding="utf-8").read()
+    out = {}
+    for z, d in re.findall(r'data-zone="(\w+)"[^>]*>\s*<path d="([^"]+)"', html):
+        tok = re.findall(r"[MLCZ]|-?\d+(?:\.\d+)?", d)
+        pts, i, cur = [], 0, (0, 0)
+        while i < len(tok):
+            c = tok[i]; i += 1
+            if c in "ML":
+                cur = (float(tok[i]), float(tok[i + 1])); i += 2; pts.append(cur)
+            elif c == "C":
+                p1 = (float(tok[i]), float(tok[i + 1])); p2 = (float(tok[i + 2]), float(tok[i + 3])); p3 = (float(tok[i + 4]), float(tok[i + 5])); i += 6
+                for k in range(1, 25):
+                    t = k / 24
+                    pts.append(tuple((1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t ** 2 * c_ + t ** 3 * e
+                                     for a, b, c_, e in zip(cur, p1, p2, p3)))
+                cur = p3
+        out[z] = pts
+    return out
+
+
 def main():
     base = Image.open(SRC).convert("RGB")
     lit = ImageEnhance.Brightness(ImageEnhance.Color(base).enhance(1.18)).enhance(1.6)
+    boxes = {}
     for room, cfg in ROOMS.items():
         core = mask_for(cfg["shapes"], base.size)
         # halo serré : la forme floutée, peinte dans la couleur de la source, sous l'objet éclairé
@@ -97,8 +126,27 @@ def main():
         obj = lit.convert("RGBA")
         obj.putalpha(core)
         layer = Image.alpha_composite(layer, obj)
+        # recadrage sur la source : de petits calques, bien plus légers à animer qu'une image entière
+        x0, y0, x1, y1 = layer.getchannel("A").point(lambda v: 255 if v > 2 else 0).getbbox()
+        x0, y0, x1, y1 = max(0, x0 - 2), max(0, y0 - 2), min(base.width, x1 + 2), min(base.height, y1 + 2)
+        boxes[room] = [x0, y0, x1 - x0, y1 - y0]
+        layer = layer.crop((x0, y0, x1, y1))
         layer.save(f"lumiere-{room}.webp", "WEBP", quality=88, method=6)
+        off = Image.new("RGBA", layer.size, (16, 5, 22, 0))
+        off.putalpha(layer.getchannel("A").point(lambda v: int(v * 0.78)))
+        off.save(f"eteinte-{room}.webp", "WEBP", quality=80, method=6)
         print(room, "ok")
+    # à recopier dans LIGHT_BOXES (app.js) si les formes changent
+    print("LIGHT_BOXES =", json.dumps(boxes))
+    W, H = base.size
+    for z, pts in zone_paths().items():
+        hole = Image.new("L", (W * SS, H * SS), 0)
+        ImageDraw.Draw(hole).polygon([(x * SS, y * SS) for x, y in pts], fill=255)
+        hole = hole.resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(30))
+        shadow = Image.new("RGBA", (W, H), (12, 4, 18, 0))
+        shadow.putalpha(hole.point(lambda v: int((255 - v) * 0.62)))
+        shadow.save(f"ombre-{z}.webp", "WEBP", quality=80, method=6)
+        print("ombre", z, "ok")
 
 
 if __name__ == "__main__":

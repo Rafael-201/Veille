@@ -611,13 +611,15 @@
   // Lumières : un calque par pièce (lumiere-<pièce>.webp, produit par lumieres.py), découpé au contour exact
   // des sources. « hall » = les lanternes centrales, seules allumées quand aucune pièce n'est survolée.
   const LIGHT_ROOMS = ["hall", "une", "finance", "science", "spatial", "hotellerie"];
+  // Cadre [x, y, largeur, hauteur] de chaque calque de lumière dans l'illustration (donné par lumieres.py)
+  const LIGHT_BOXES = {"hall": [711, 73, 302, 333], "une": [763, 576, 206, 137], "science": [283, 232, 343, 137], "finance": [120, 464, 360, 271], "spatial": [1378, 112, 108, 108], "hotellerie": [1425, 427, 176, 186]};
   const EXTRA_KICKER = { selections: "Le bureau", alire: "La pile à lire" };
   const zoneOf = (view) => (ZONES[view] ? view : "une");
 
   const scene = { view: currentView(), busy: false, lean: null, mx: 0, my: 0 };
   const sc = {
     hall: $("#hall"), room: $("#room"), stage: $("#stage"), cam: $("#cam"), zones: $("#zones"),
-    hole: $("#dim-hole"), label: $("#hall-label"), doors: $("#doors"), hero: $("#hero"), heroImg: $("#hero-img"),
+    shadows: $("#shadows"), label: $("#hall-label"), doors: $("#doors"), hero: $("#hero"), heroImg: $("#hero-img"),
   };
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const wide = matchMedia("(min-width: 720px)");
@@ -647,11 +649,33 @@
   }
 
   /* Pièce éclairée : le reste de l'image s'assombrit, le contour de la pièce s'allume. */
+  // Calques préparés à l'avance (lumieres.py) : le navigateur ne fait que des fondus, sans recalcul d'image.
   function buildLights() {
-    $("#lights").innerHTML = LIGHT_ROOMS.map((z) => `<span class="light" data-z="${z}">
-      <span class="shade" style="-webkit-mask-image:url(lumiere-${z}.webp);mask-image:url(lumiere-${z}.webp)"></span>
-      <span class="shine"><img src="lumiere-${z}.webp" width="1672" height="941" alt="" decoding="async"></span></span>`).join("");
+    $("#lights").innerHTML = LIGHT_ROOMS.map((z) => {
+      const [x, y, w, h] = LIGHT_BOXES[z];
+      const size = `width="${w}" height="${h}"`;
+      return `<span class="light" data-z="${z}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">
+        <img class="shade" src="eteinte-${z}.webp" ${size} alt="" decoding="async">
+        <span class="shine"><img src="lumiere-${z}.webp" ${size} alt="" decoding="async"></span></span>`;
+    }).join("");
+    // Ombre autour de la pièce survolée : deux calques qui se relaient (fondu enchaîné d'une pièce à l'autre)
+    sc.shadows.innerHTML = '<img alt="" width="1672" height="941"><img alt="" width="1672" height="941">';
+    sc.shadowImgs = [...sc.shadows.querySelectorAll("img")];
+    ZONE_ORDER.forEach((z) => { const im = new Image(); im.src = `ombre-${z}.webp`; if (im.decode) im.decode().catch(() => {}); });
     lightsFor(null);
+  }
+  let shadowCur = 0;
+  function shadowFor(zone) {
+    const imgs = sc.shadowImgs;
+    if (!imgs) return;
+    const cur = imgs[shadowCur];
+    if (!zone) { imgs.forEach((im) => im.classList.remove("on")); return; }
+    if (cur.classList.contains("on") && cur.dataset.z === zone) return;
+    const next = cur.classList.contains("on") ? imgs[1 - shadowCur] : cur;
+    if (next.dataset.z !== zone) { next.src = `ombre-${zone}.webp`; next.dataset.z = zone; }
+    next.classList.add("on");
+    if (next !== cur) cur.classList.remove("on");
+    shadowCur = imgs.indexOf(next);
   }
   function lightsFor(zone) {
     const want = zone || "hall";
@@ -668,7 +692,7 @@
     sc.zones.querySelectorAll(".zone").forEach((a) => a.classList.toggle("is-on", a.dataset.zone === zone));
     sc.doors.querySelectorAll(".door").forEach((d) => d.classList.toggle("is-on", d.dataset.zone === zone));
     sc.zones.classList.toggle("has-focus", !!zone);
-    if (zone) sc.hole.setAttribute("d", sc.zones.querySelector(`[data-zone="${zone}"] path`).getAttribute("d"));
+    shadowFor(zone);
     scene.lean = zone;
     moveStage();
   }
@@ -697,8 +721,7 @@
       x = r.left + r.width / 2; y = r.top + Math.min(r.height * 0.35, 160);
     }
     const lw = sc.label.offsetWidth || 320, lh = sc.label.offsetHeight || 120;
-    sc.label.style.left = `${Math.min(innerWidth - lw - 16, Math.max(16, x + 22))}px`;
-    sc.label.style.top = `${Math.min(innerHeight - lh - 16, Math.max(16, y + 18))}px`;
+    sc.label.style.translate = `${Math.min(innerWidth - lw - 16, Math.max(16, x + 22))}px ${Math.min(innerHeight - lh - 16, Math.max(16, y + 18))}px`;
     sc.label.classList.add("show");
   }
 
@@ -828,17 +851,17 @@
     const close = fit(ZONES[zone].box, W, wide.matches ? heroH() : H).css;
     settle(sc.cam, close);
     // éclairage de la pièce posé d'un coup, sans fondu, avant que le hall réapparaisse
-    sc.cam.classList.add("snap"); sc.zones.classList.add("snap");
+    sc.cam.classList.add("snap");
     light(zone);
     void sc.cam.offsetWidth;
-    sc.cam.classList.remove("snap"); sc.zones.classList.remove("snap");
+    sc.cam.classList.remove("snap");
     await done(play(sc.hall, [{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: "ease-in" }));
     sc.room.hidden = true;
     document.body.classList.add("in-hall");
     sc.hall.getAnimations().forEach((a) => a.cancel());
     sc.hall.classList.remove("is-leaving");
     const rest = restFrame().css;
-    const relight = setTimeout(() => { lightsFor(null); sc.zones.classList.remove("has-focus"); }, 380);
+    const relight = setTimeout(() => { lightsFor(null); shadowFor(null); }, 380);
     await done(play(sc.cam, [{ transform: close }, { transform: rest }], { duration: 1150, easing: "cubic-bezier(.3,0,.12,1)" }));
     clearTimeout(relight);
     settle(sc.cam, rest);

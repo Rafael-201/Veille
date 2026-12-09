@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -26,15 +26,8 @@
              decoding="async" fetchpriority="high">
         <div class="night" aria-hidden="true"></div>
         <div class="lights" id="lights" aria-hidden="true"></div>
+        <div class="shadows" id="shadows" aria-hidden="true"></div>
         <svg class="zones" id="zones" viewBox="0 0 1672 941" preserveAspectRatio="none" role="group" aria-label="Pièces de la bibliothèque">
-          <defs>
-            <mask id="dim-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1672" height="941">
-              <rect width="1672" height="941" fill="#fff"/>
-              <path id="dim-hole" d="" fill="#000" filter="url(#soft)"/>
-            </mask>
-            <filter id="soft" filterUnits="userSpaceOnUse" x="-300" y="-300" width="2272" height="1541"><feGaussianBlur stdDeviation="34"/></filter>
-          </defs>
-          <rect class="dim" width="1672" height="941" mask="url(#dim-mask)"/>
           <a class="zone" href="#une" data-zone="une" aria-label="À la une">
             <path d="M 506 655 C 506 510 686 393 908 393 C 1130 393 1310 510 1310 655 C 1310 800 1130 917 908 917 C 686 917 506 800 506 655 Z"/>
           </a>
@@ -130,6 +123,6 @@
 
   <div class="veil" id="veil" aria-hidden="true"></div>
 
-  <script src="app.js?v=14"></script>
+  <script src="app.js?v=16"></script>
 </body>
 </html>

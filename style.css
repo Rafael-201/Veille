@@ -98,18 +98,18 @@ button, input { font: inherit; color: inherit; }
 
 /* Éclairage : chaque pièce a ses lumières. Au repos, seules les lanternes centrales brillent ;
    au survol d'une pièce, ses lumières s'allument et les autres s'éteignent. */
-.night { position: absolute; inset: 0; pointer-events: none; background: rgba(10, 3, 16, 0.34); transition: background-color 0.6s ease; }
-.cam.lit .night { background: rgba(10, 3, 16, 0.16); }
+.night { position: absolute; inset: 0; pointer-events: none; background: rgba(10, 3, 16, 0.34); transition: opacity 0.6s ease; will-change: opacity; }
+.cam.lit .night { opacity: 0.47; }
 .lights { position: absolute; inset: 0; pointer-events: none; }
-.light, .light .shade, .light .shine, .light .shine img { position: absolute; left: 0; top: 0; width: 1672px; height: 941px; max-width: none; }
+.light { position: absolute; }
+.light .shade, .light .shine, .light .shine img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; max-width: none; }
 /* Allumer, éteindre : un seul fondu, au même rythme que l'assombrissement de la pièce */
-.light .shade, .light .shine { opacity: 0; transition: opacity 0.6s ease; }
+.light .shade, .light .shine { opacity: 0; transition: opacity 0.6s ease; will-change: opacity; }
 /* éteinte : le contour de la source est assombri */
-.light .shade { background: rgba(16, 5, 22, 0.78); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
 .light.off .shade { opacity: 1; }
 /* allumée : la source éclaircie, avec un halo collé à elle ; le scintillement est sur l'image, à part du fondu */
 .light.on .shine { opacity: 1; }
-.light .shine img { animation: flicker var(--f, 5s) ease-in-out infinite alternate; }
+.light.on .shine img { animation: flicker var(--f, 5s) ease-in-out infinite alternate; }
 .light[data-z="hall"] { --f: 5.5s; }
 .light[data-z="une"] { --f: 4.2s; }
 .light[data-z="science"] { --f: 3.4s; }
@@ -125,8 +125,10 @@ button, input { font: inherit; color: inherit; }
 
 /* Pièces cliquables */
 .zones { position: absolute; inset: 0; width: 1672px; height: 941px; overflow: visible; }
-.dim { fill: rgba(12, 4, 18, 0.62); opacity: 0; transition: opacity 0.6s ease; pointer-events: none; }
-.zones.has-focus .dim { opacity: 1; }
+/* Ombre du hall autour de la pièce survolée (calques ombre-<pièce>.webp) */
+.shadows { position: absolute; inset: 0; pointer-events: none; }
+.shadows img { position: absolute; left: 0; top: 0; width: 1672px; height: 941px; max-width: none; opacity: 0; transition: opacity 0.6s ease; will-change: opacity; }
+.shadows img.on { opacity: 1; }
 .zone { outline: none; }
 /* Pas de contour : la pièce se distingue seulement parce que le reste s'assombrit */
 .zone path { fill: transparent; stroke: none; pointer-events: all; cursor: pointer; }
@@ -155,7 +157,7 @@ button, input { font: inherit; color: inherit; }
 @keyframes hint { 50% { opacity: 0.45; } }
 
 .hall-label {
-  position: fixed; z-index: 3; left: 0; top: 0; max-width: 340px; padding: 14px 18px 16px; border-radius: 14px; pointer-events: none;
+  position: fixed; z-index: 3; left: 0; top: 0; will-change: translate, opacity; max-width: 340px; padding: 14px 18px 16px; border-radius: 14px; pointer-events: none;
   opacity: 0; transform: translateY(6px) scale(0.98); transition: opacity 0.3s ease, transform 0.4s var(--ease);
 }
 .hall-label.show { opacity: 1; transform: none; }
@@ -200,7 +202,7 @@ button, input { font: inherit; color: inherit; }
    La pièce (rubrique)
    ===================================================================== */
 .hero { position: relative; height: 66vh; overflow: hidden; }
-.hero-drift { position: absolute; inset: 0; transform-origin: 50% 40%; animation: drift 26s ease-in-out infinite alternate; }
+.hero-drift { position: absolute; inset: 0; transform-origin: 50% 40%; animation: drift 26s ease-in-out infinite alternate; will-change: transform; }
 .hero-img { position: absolute; left: 0; top: 0; width: 1672px; height: 941px; max-width: none; transform-origin: 0 0; }
 .hero::after {
   content: ""; position: absolute; inset: 0;
@@ -240,9 +242,7 @@ body.scrolled .room-top {
 .room.is-entering .room-head > :nth-child(3) { animation-delay: 0.16s; }
 .room.is-entering .room-head > :nth-child(4) { animation-delay: 0.22s; }
 .room.is-entering .room-body { animation: rise 1s 0.25s var(--ease) backwards; }
-.room.is-entering .hero-img { animation: settle 1.6s var(--ease); }
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
-@keyframes settle { from { filter: brightness(1.25) saturate(1.1); } }
 
 /* Le titre de page de l'ancien gabarit est remplacé par le titre de la pièce */
 .feed-col > .page-title:first-child { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -512,7 +512,7 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .light .shine img, .hall-hint, .hero-drift { animation: none !important; }
-  .room.is-entering .room-head > *, .room.is-entering .room-body, .room.is-entering .hero-img { animation: none; }
+  .room.is-entering .room-head > *, .room.is-entering .room-body { animation: none; }
   .hall-stage, .door, .back { transition: none; }
 }
 
@@ -525,4 +525,10 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
 @media (max-width: 719px) { .hall-links .home-link span { display: none; } }
 
 /* Changement d'éclairage instantané (retour d'une rubrique, hall encore invisible) */
-.cam.snap .light .shade, .cam.snap .light .shine, .cam.snap .night, .zones.snap .dim { transition: none !important; }
+.cam.snap .light .shade, .cam.snap .light .shine, .cam.snap .night, .cam.snap .shadows img { transition: none !important; }
+
+/* Hall : verre sans flou d'arrière-plan (le flou recalculé à chaque image faisait saccader le mouvement) */
+.hall .plate, .hall .hall-links a, .hall .door, .hall-label {
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  background: linear-gradient(110deg, rgba(50, 18, 56, 0.86), rgba(32, 11, 34, 0.84) 50%, rgba(96, 26, 50, 0.82));
+}
