@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:49:59Z",
+ "generated_at": "2026-12-09T10:34:12Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -55,19 +55,19 @@
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "region": "europe",
-   "last": 6198.83,
-   "change_pct": 0.4,
-   "month_pct": -1.46,
+   "last": 6188.12,
+   "change_pct": 0.23,
+   "month_pct": -1.63,
    "date": "2026-12-09",
-   "currency": null
+   "currency": "EUR"
   },
   {
    "symbol": "^FCHI",
    "name": "CAC 40",
    "region": "europe",
-   "last": 8359.13,
-   "change_pct": 0.59,
-   "month_pct": 1.53,
+   "last": 8351.8,
+   "change_pct": 0.5,
+   "month_pct": 1.44,
    "date": "2026-12-09",
    "currency": "EUR"
   },
@@ -75,9 +75,9 @@
    "symbol": "^GDAXI",
    "name": "DAX",
    "region": "europe",
-   "last": 25948.21,
-   "change_pct": 0.73,
-   "month_pct": -1.21,
+   "last": 25915.99,
+   "change_pct": 0.61,
+   "month_pct": -1.34,
    "date": "2026-12-09",
    "currency": "EUR"
   },
@@ -85,9 +85,9 @@
    "symbol": "^SSMI",
    "name": "SMI",
    "region": "europe",
-   "last": 15187.81,
-   "change_pct": 0.39,
-   "month_pct": 1.62,
+   "last": 15177.11,
+   "change_pct": 0.31,
+   "month_pct": 1.55,
    "date": "2026-12-09",
    "currency": "CHF"
   },
@@ -95,9 +95,9 @@
    "symbol": "^TASI.SR",
    "name": "Tadawul (TASI)",
    "region": "moyen-orient",
-   "last": 10116.62,
-   "change_pct": -0.65,
-   "month_pct": -0.65,
+   "last": 10110.94,
+   "change_pct": -0.7,
+   "month_pct": -0.7,
    "date": "2026-12-09",
    "currency": "SAR"
   },
@@ -135,9 +135,9 @@
    "symbol": "^J203.JO",
    "name": "JSE All Share",
    "region": "afrique",
-   "last": 110461.67,
-   "change_pct": -0.03,
-   "month_pct": -3.98,
+   "last": 110505.21,
+   "change_pct": 0.01,
+   "month_pct": -3.94,
    "date": "2026-12-09",
    "currency": "ZAR"
   },
@@ -145,9 +145,9 @@
    "symbol": "^CASE30",
    "name": "EGX 30",
    "region": "afrique",
-   "last": 50925.8,
-   "change_pct": -0.59,
-   "month_pct": -0.59,
+   "last": 50906.8,
+   "change_pct": -0.63,
+   "month_pct": -0.63,
    "date": "2026-12-09",
    "currency": "EGP"
   }
