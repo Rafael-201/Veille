@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:34:12Z",
+ "generated_at": "2026-12-09T10:40:42Z",
  "sources": [
   {
    "name": "CNBC",
@@ -166,9 +166,9 @@
    "cat": "spatial",
    "topic": null,
    "url": "https://www.nasaspaceflight.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 29
   },
   {
