@@ -858,24 +858,32 @@
   }
 
   /* ---------- Interactions du hall ---------- */
+  // Quitter une pièce ne rallume les lanternes qu'après un court délai : en passant d'une pièce
+  // à l'autre, la nouvelle pièce prend le relais sans que la lumière centrale clignote entre les deux.
+  let leaveTimer = 0;
+  const enter = (zone) => { clearTimeout(leaveTimer); if (scene.lean !== zone) light(zone); };
+  const leave = () => {
+    clearTimeout(leaveTimer);
+    leaveTimer = setTimeout(() => { if (!scene.busy) { light(null); showLabel(null); } }, 320);
+  };
   sc.zones.addEventListener("pointerover", (e) => {
     const a = e.target.closest(".zone");
-    if (a && !scene.busy) { light(a.dataset.zone); showLabel(a.dataset.zone, e.clientX, e.clientY); sc.hall.classList.add("touched"); }
+    if (a && !scene.busy) { enter(a.dataset.zone); showLabel(a.dataset.zone, e.clientX, e.clientY); sc.hall.classList.add("touched"); }
   });
   sc.zones.addEventListener("pointermove", (e) => {
     const a = e.target.closest(".zone");
     if (a && !scene.busy) showLabel(a.dataset.zone, e.clientX, e.clientY);
   });
   sc.zones.addEventListener("pointerout", (e) => {
-    if (!e.relatedTarget || !e.relatedTarget.closest || !e.relatedTarget.closest(".zone")) { if (!scene.busy) { light(null); showLabel(null); } }
+    if (!e.relatedTarget || !e.relatedTarget.closest || !e.relatedTarget.closest(".zone")) leave();
   });
   sc.zones.addEventListener("focusin", (e) => {
     const a = e.target.closest(".zone");
-    if (a) { light(a.dataset.zone); showLabel(a.dataset.zone); }
+    if (a) { enter(a.dataset.zone); showLabel(a.dataset.zone); }
   });
-  sc.zones.addEventListener("focusout", () => { if (!scene.busy) { light(null); showLabel(null); } });
-  sc.doors.addEventListener("pointerover", (e) => { const d = e.target.closest(".door"); if (d && !scene.busy && wide.matches) light(d.dataset.zone); });
-  sc.doors.addEventListener("pointerout", (e) => { if (!scene.busy && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(".door"))) light(null); });
+  sc.zones.addEventListener("focusout", leave);
+  sc.doors.addEventListener("pointerover", (e) => { const d = e.target.closest(".door"); if (d && !scene.busy && wide.matches) enter(d.dataset.zone); });
+  sc.doors.addEventListener("pointerout", (e) => { if (!(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(".door"))) leave(); });
 
   addEventListener("pointermove", (e) => {
     if (!finePointer.matches || sc.hall.hidden || scene.busy) return;
