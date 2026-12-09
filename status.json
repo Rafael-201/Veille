@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:06:09Z",
+ "generated_at": "2026-12-09T11:17:48Z",
  "sources": [
   {
    "name": "CNBC",
@@ -346,9 +346,9 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28Ibovespa+OR+Bovespa+OR+%22Mexican+peso%22+OR+%22Latin+American+stocks%22+OR+Merval+OR+%22Brazil+stocks%22%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 77
   },
   {
