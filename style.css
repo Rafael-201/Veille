@@ -96,21 +96,28 @@ button, input { font: inherit; color: inherit; }
     radial-gradient(120% 90% at 50% 50%, transparent 60%, rgba(13, 5, 16, 0.55) 100%);
 }
 
-/* Lanternes et lampes qui vivent */
-.lights { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
-.glow { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255, 196, 140, 0.55), rgba(255, 140, 110, 0.18) 45%, transparent 70%); animation: flicker 5.5s ease-in-out infinite alternate; }
-.g1 { left: 705px; top: 60px;  width: 180px; height: 180px; }
-.g2 { left: 880px; top: 150px; width: 130px; height: 130px; animation-duration: 6.8s; animation-delay: -2s; }
-.g3 { left: 735px; top: 290px; width: 110px; height: 110px; animation-duration: 4.6s; animation-delay: -1s; }
-.g4 { left: 805px; top: 540px; width: 110px; height: 110px; animation-duration: 3.9s; }
-.g5 { left: 1440px; top: 400px; width: 170px; height: 170px; animation-duration: 7.2s; animation-delay: -3s; }
-.g6 { left: 1425px; top: 540px; width: 90px; height: 90px; animation-duration: 5s; animation-delay: -.5s; }
-.g7 { left: 385px; top: 280px; width: 80px; height: 80px; background: radial-gradient(circle, rgba(255, 120, 90, 0.55), transparent 70%); animation-duration: 3.4s; }
+/* Éclairage : chaque pièce a ses lumières. Au repos, seules les lanternes centrales brillent ;
+   au survol d'une pièce, ses lumières s'allument et les autres s'éteignent. */
+.night { position: absolute; inset: 0; pointer-events: none; background: rgba(10, 3, 16, 0.34); transition: background-color 0.8s ease; }
+.cam.lit .night { background: rgba(10, 3, 16, 0.16); }
+.lights { position: absolute; inset: 0; pointer-events: none; }
+.light { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; }
+.light .shade, .light .shine { position: absolute; border-radius: 50%; transition: opacity 0.7s ease; opacity: 0; }
+.light .shade { inset: -10%; mix-blend-mode: multiply; background: radial-gradient(circle, rgba(18, 6, 22, 0.86) 0%, rgba(18, 6, 22, 0.55) 38%, transparent 70%); }
+.light .shine { inset: 0; mix-blend-mode: screen; }
+.light .shine::before {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: radial-gradient(circle, rgba(var(--c), 0.85) 0%, rgba(var(--c), 0.32) 34%, rgba(var(--c), 0.08) 55%, transparent 70%);
+  animation: flicker var(--f, 5s) ease-in-out infinite alternate; animation-delay: var(--d, 0s);
+}
+.light.on .shine { opacity: 1; }
+.light.off .shade { opacity: 1; }
+.light.on.pop .shine { transition-duration: 0.35s; }
 @keyframes flicker {
-  0% { opacity: 0.55; transform: scale(0.96); }
-  40% { opacity: 0.9; }
-  55% { opacity: 0.7; }
-  100% { opacity: 1; transform: scale(1.04); }
+  0% { opacity: 0.7; transform: scale(0.96); }
+  45% { opacity: 1; }
+  60% { opacity: 0.82; }
+  100% { opacity: 1; transform: scale(1.05); }
 }
 
 /* Pièces cliquables */
@@ -501,7 +508,7 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
 .note { font-size: 17px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .glow, .hall-hint, .hero-drift { animation: none; }
+  .light .shine::before, .hall-hint, .hero-drift { animation: none; }
   .room.is-entering .room-head > *, .room.is-entering .room-body, .room.is-entering .hero-img { animation: none; }
   .hall-stage, .door, .back { transition: none; }
 }

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -23,11 +23,8 @@
       <div class="cam" id="cam">
         <img class="cam-img" src="bibliotheque.webp" width="1672" height="941" alt=""
              decoding="async" fetchpriority="high">
-        <div class="lights" aria-hidden="true">
-          <span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span>
-          <span class="glow g4"></span><span class="glow g5"></span><span class="glow g6"></span>
-          <span class="glow g7"></span>
-        </div>
+        <div class="night" aria-hidden="true"></div>
+        <div class="lights" id="lights" aria-hidden="true"></div>
         <svg class="zones" id="zones" viewBox="0 0 1672 941" preserveAspectRatio="none" role="group" aria-label="Pièces de la bibliothèque">
           <defs>
             <mask id="dim-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1672" height="941">
@@ -132,6 +129,6 @@
 
   <div class="veil" id="veil" aria-hidden="true"></div>
 
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>
