@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:27:21Z",
+ "generated_at": "2026-12-09T11:36:54Z",
  "sources": [
   {
    "name": "CNBC",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 75
+   "archived": 76
   },
   {
    "name": "Nature",
@@ -276,9 +276,9 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Europe+OR+UK+OR+London+OR+Spain+OR+Germany+OR+Italy+OR+Portugal+OR+Greece+OR+Netherlands+OR+Switzerland%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 44
   },
   {
