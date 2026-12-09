@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:59:42Z",
+ "generated_at": "2026-12-09T11:06:09Z",
  "sources": [
   {
    "name": "CNBC",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 63
+   "archived": 64
   },
   {
    "name": "Futura",
@@ -289,7 +289,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 48
+   "archived": 47
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -346,9 +346,9 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28Ibovespa+OR+Bovespa+OR+%22Mexican+peso%22+OR+%22Latin+American+stocks%22+OR+Merval+OR+%22Brazil+stocks%22%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "count": 3,
-   "error": null,
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "archived": 77
   },
   {
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 70
+   "archived": 71
   },
   {
    "name": "Marchés · Asie-Pacifique",
