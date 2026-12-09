@@ -532,3 +532,15 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
   -webkit-backdrop-filter: none; backdrop-filter: none;
   background: linear-gradient(110deg, rgba(50, 18, 56, 0.86), rgba(32, 11, 34, 0.84) 50%, rgba(96, 26, 50, 0.82));
 }
+
+/* Aperçu de la rubrique au survol : sans cadre, un voile léger qui se fond dans le décor */
+.hall .hall-label {
+  border: 0; box-shadow: none; border-radius: 0;
+  padding: 26px 40px 30px;
+  background: radial-gradient(farthest-side at 45% 50%, rgba(18, 6, 22, 0.52) 0%, rgba(18, 6, 22, 0.34) 50%, rgba(18, 6, 22, 0.12) 80%, rgba(18, 6, 22, 0) 100%);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  text-shadow: 0 1px 14px rgba(10, 3, 14, 0.9), 0 0 2px rgba(10, 3, 14, 0.6);
+}
+.hall .hl-kicker { color: rgba(255, 200, 150, 0.9); }
+.hall .hl-title { font-weight: 400; color: rgba(252, 240, 234, 0.96); }
+.hall .hl-lede { color: rgba(236, 214, 216, 0.82); font-weight: 300; }
