@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -59,6 +59,7 @@
     <header class="hall-top">
       <div class="plate"><h1 id="hall-title">La Veille</h1></div>
       <nav class="hall-links" aria-label="Autres pages">
+        <a class="home-link" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20h-5v-5H9v5H4Z"/></svg><span>Centre de contrôle</span></a>
         <a href="#selections">Mes sélections</a>
         <a href="#alire">À lire <span class="hall-count" id="hall-saved"></span></a>
       </nav>
@@ -86,6 +87,7 @@
         <a class="back" href="#hall" id="back"><span aria-hidden="true">←</span> La bibliothèque</a>
         <nav class="tabs" aria-label="Rubriques"><div class="tabs-inner" id="tabs"></div></nav>
         <button type="button" class="ghost-btn" id="mark-seen" hidden>Marquer comme vu</button>
+        <a class="ghost-btn home-link" href="/" title="Retour au Centre de contrôle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20h-5v-5H9v5H4Z"/></svg><span>Centre de contrôle</span></a>
       </div>
     </header>
 

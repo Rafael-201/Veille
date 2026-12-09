@@ -505,3 +505,11 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
   .room.is-entering .room-head > *, .room.is-entering .room-body, .room.is-entering .hero-img { animation: none; }
   .hall-stage, .door, .back { transition: none; }
 }
+
+/* Retour au Centre de contrôle (l'accueil du hub) */
+.home-link { gap: 7px; text-decoration: none; }
+.home-link svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; flex: none; }
+.room-top .home-link { padding: 0 14px; font-size: 13.5px; color: var(--ink-2); transition: color 0.25s, border-color 0.25s; }
+.room-top .home-link:hover { color: var(--ink); }
+@media (max-width: 1080px) { .room-top .home-link span { display: none; } .room-top .home-link { width: 36px; padding: 0; } }
+@media (max-width: 719px) { .hall-links .home-link span { display: none; } }
