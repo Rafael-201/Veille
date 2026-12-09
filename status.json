@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:36:54Z",
+ "generated_at": "2026-12-09T13:50:35Z",
  "sources": [
   {
    "name": "CNBC",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 76
+   "archived": 75
   },
   {
    "name": "Nature",
@@ -109,7 +109,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 66
+   "archived": 67
   },
   {
    "name": "ScienceDaily",
@@ -189,7 +189,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 86
+   "archived": 88
   },
   {
    "name": "ESA",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 44
+   "archived": 45
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -289,7 +289,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 47
+   "archived": 48
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 71
+   "archived": 72
   },
   {
    "name": "Marchés · Asie-Pacifique",

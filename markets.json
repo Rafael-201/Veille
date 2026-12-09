@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:36:55Z",
+ "generated_at": "2026-12-09T13:50:35Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -35,10 +35,10 @@
    "symbol": "^BVSP",
    "name": "Ibovespa",
    "region": "amerique-latine",
-   "last": 167726.0,
-   "change_pct": -0.68,
-   "month_pct": -0.46,
-   "date": "2026-12-08",
+   "last": 168251.48,
+   "change_pct": 0.31,
+   "month_pct": -2.31,
+   "date": "2026-12-09",
    "currency": "BRL"
   },
   {
@@ -47,7 +47,7 @@
    "region": "amerique-latine",
    "last": 70871.57,
    "change_pct": -0.14,
-   "month_pct": -0.73,
+   "month_pct": -1.37,
    "date": "2026-12-08",
    "currency": "MXN"
   },
@@ -55,9 +55,9 @@
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "region": "europe",
-   "last": 6187.6,
-   "change_pct": 0.22,
-   "month_pct": -1.64,
+   "last": 6182.55,
+   "change_pct": 0.14,
+   "month_pct": -1.72,
    "date": "2026-12-09",
    "currency": null
   },
@@ -65,9 +65,9 @@
    "symbol": "^FCHI",
    "name": "CAC 40",
    "region": "europe",
-   "last": 8351.45,
-   "change_pct": 0.49,
-   "month_pct": 1.44,
+   "last": 8337.07,
+   "change_pct": 0.32,
+   "month_pct": 1.26,
    "date": "2026-12-09",
    "currency": "EUR"
   },
@@ -75,9 +75,9 @@
    "symbol": "^GDAXI",
    "name": "DAX",
    "region": "europe",
-   "last": 25898.58,
-   "change_pct": 0.54,
-   "month_pct": -1.4,
+   "last": 25886.71,
+   "change_pct": 0.5,
+   "month_pct": -1.45,
    "date": "2026-12-09",
    "currency": "EUR"
   },
@@ -85,9 +85,9 @@
    "symbol": "^SSMI",
    "name": "SMI",
    "region": "europe",
-   "last": 15162.01,
-   "change_pct": 0.21,
-   "month_pct": 1.44,
+   "last": 15109.1,
+   "change_pct": -0.13,
+   "month_pct": 1.09,
    "date": "2026-12-09",
    "currency": "CHF"
   },
@@ -95,9 +95,9 @@
    "symbol": "^TASI.SR",
    "name": "Tadawul (TASI)",
    "region": "moyen-orient",
-   "last": 10108.5,
-   "change_pct": -0.73,
-   "month_pct": -0.73,
+   "last": 10127.69,
+   "change_pct": -0.54,
+   "month_pct": -0.54,
    "date": "2026-12-09",
    "currency": "SAR"
   },
@@ -135,9 +135,9 @@
    "symbol": "^J203.JO",
    "name": "JSE All Share",
    "region": "afrique",
-   "last": 110335.31,
-   "change_pct": -0.14,
-   "month_pct": -4.09,
+   "last": 110841.21,
+   "change_pct": 0.31,
+   "month_pct": -3.65,
    "date": "2026-12-09",
    "currency": "ZAR"
   },
@@ -145,9 +145,9 @@
    "symbol": "^CASE30",
    "name": "EGX 30",
    "region": "afrique",
-   "last": 50749.4,
-   "change_pct": -0.94,
-   "month_pct": -0.94,
+   "last": 50947.5,
+   "change_pct": -0.55,
+   "month_pct": -0.55,
    "date": "2026-12-09",
    "currency": "EGP"
   }
