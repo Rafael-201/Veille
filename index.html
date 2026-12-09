@@ -6,68 +6,130 @@
   <title>La Veille</title>
   <meta name="description" content="Ma veille quotidienne : finance, science, spatial et hôtellerie.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f1e8d6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1b17'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23f6f3ec'%3EV%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#160a1b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23160a1b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23ffc9a8'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="bibliotheque.webp" as="image" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
-  <script>
-    try { var t = localStorage.getItem("veille.theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
 
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <div class="brand">
-        <h1 class="logo"><a href="#une">La Veille</a></h1>
-        <p class="dateline"><span id="today"></span><span class="sep" aria-hidden="true">·</span><span id="updated">Chargement…</span></p>
-      </div>
-      <div class="masthead-tools">
-        <button type="button" class="ghost-btn" id="mark-seen" hidden>Marquer comme vu</button>
-        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Changer de thème">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
-        </button>
+  <!-- ========== Le hall : l'illustration, chaque pièce mène à une rubrique ========== -->
+  <section id="hall" class="hall" aria-labelledby="hall-title">
+    <div class="hall-stage" id="stage">
+      <div class="cam" id="cam">
+        <img class="cam-img" src="bibliotheque.webp" width="1672" height="941" alt=""
+             decoding="async" fetchpriority="high">
+        <div class="lights" aria-hidden="true">
+          <span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span>
+          <span class="glow g4"></span><span class="glow g5"></span><span class="glow g6"></span>
+          <span class="glow g7"></span>
+        </div>
+        <svg class="zones" id="zones" viewBox="0 0 1672 941" preserveAspectRatio="none" role="group" aria-label="Pièces de la bibliothèque">
+          <defs>
+            <mask id="dim-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1672" height="941">
+              <rect width="1672" height="941" fill="#fff"/>
+              <path id="dim-hole" d="" fill="#000"/>
+            </mask>
+            <filter id="soft" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="18"/></filter>
+          </defs>
+          <rect class="dim" width="1672" height="941" mask="url(#dim-mask)"/>
+          <a class="zone" href="#une" data-zone="une" aria-label="À la une">
+            <path d="M 506 655 C 506 510 686 393 908 393 C 1130 393 1310 510 1310 655 C 1310 800 1130 917 908 917 C 686 917 506 800 506 655 Z"/>
+          </a>
+          <a class="zone" href="#finance" data-zone="finance" aria-label="Finance">
+            <path d="M 0 840 L 0 470 C 90 405 330 385 470 440 L 500 520 L 482 840 Z"/>
+          </a>
+          <a class="zone" href="#science" data-zone="science" aria-label="Science">
+            <path d="M 155 345 L 155 140 C 220 40 560 15 690 110 L 705 345 Z"/>
+          </a>
+          <a class="zone" href="#spatial" data-zone="spatial" aria-label="Spatial">
+            <path d="M 995 378 L 995 150 C 1080 40 1450 10 1640 110 L 1650 378 Z"/>
+          </a>
+          <a class="zone" href="#hotellerie" data-zone="hotellerie" aria-label="Hôtellerie">
+            <path d="M 1316 782 L 1302 470 C 1380 398 1560 392 1672 420 L 1672 782 Z"/>
+          </a>
+        </svg>
       </div>
     </div>
 
-    <nav class="tabs" aria-label="Rubriques">
-      <div class="wrap tabs-inner" id="tabs"></div>
-    </nav>
-  </header>
+    <header class="hall-top">
+      <div class="plate"><h1 id="hall-title">La Veille</h1></div>
+      <nav class="hall-links" aria-label="Autres pages">
+        <a href="#selections">Mes sélections</a>
+        <a href="#alire">À lire <span class="hall-count" id="hall-saved"></span></a>
+      </nav>
+    </header>
+    <p class="hall-date"><span id="hall-today"></span><span id="hall-updated"></span></p>
+    <p class="hall-hint" id="hall-hint">Entrez dans une pièce pour ouvrir sa rubrique</p>
 
-  <div class="wrap toolbar" role="search">
-    <label class="search">
-      <span class="visually-hidden">Rechercher dans les news</span>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Rechercher un sujet, une entreprise, une source…" autocomplete="off">
-    </label>
-    <fieldset class="segmented">
-      <legend class="visually-hidden">Langue des articles</legend>
-      <label><input type="radio" name="lang" value="all" checked><span>Toutes langues</span></label>
-      <label><input type="radio" name="lang" value="fr"><span>FR</span></label>
-      <label><input type="radio" name="lang" value="en"><span>EN</span></label>
-    </fieldset>
+    <div class="hall-label" id="hall-label" aria-hidden="true">
+      <p class="hl-kicker" id="hl-kicker"></p>
+      <p class="hl-title" id="hl-title"></p>
+      <p class="hl-lede" id="hl-lede"></p>
+    </div>
+
+    <nav class="doors" id="doors" aria-label="Rubriques"></nav>
+  </section>
+
+  <!-- ========== Une pièce : la rubrique ========== -->
+  <div id="room" class="room" hidden>
+    <div class="hero" id="hero" aria-hidden="true">
+      <div class="hero-drift"><img class="hero-img" id="hero-img" src="bibliotheque.webp" width="1672" height="941" alt="" decoding="async"></div>
+    </div>
+
+    <header class="room-top">
+      <div class="wrap room-top-inner">
+        <a class="back" href="#hall" id="back"><span aria-hidden="true">←</span> La bibliothèque</a>
+        <nav class="tabs" aria-label="Rubriques"><div class="tabs-inner" id="tabs"></div></nav>
+        <button type="button" class="ghost-btn" id="mark-seen" hidden>Marquer comme vu</button>
+      </div>
+    </header>
+
+    <div class="wrap room-head">
+      <p class="room-kicker" id="room-kicker"></p>
+      <h1 class="room-title" id="room-title">La Veille</h1>
+      <p class="room-lede" id="room-lede"></p>
+      <p class="dateline"><span id="today"></span><span class="sep" aria-hidden="true">·</span><span id="updated">Chargement…</span></p>
+    </div>
+
+    <div class="room-body" id="room-body">
+      <div class="wrap toolbar" role="search">
+        <label class="search">
+          <span class="visually-hidden">Rechercher dans les news</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Rechercher un sujet, une entreprise, une source…" autocomplete="off">
+        </label>
+        <fieldset class="segmented">
+          <legend class="visually-hidden">Langue des articles</legend>
+          <label><input type="radio" name="lang" value="all" checked><span>Toutes langues</span></label>
+          <label><input type="radio" name="lang" value="fr"><span>FR</span></label>
+          <label><input type="radio" name="lang" value="en"><span>EN</span></label>
+        </fieldset>
+      </div>
+
+      <main id="contenu" class="wrap" tabindex="-1">
+        <div id="view" aria-live="polite" aria-busy="true">
+          <div class="skeleton" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        </div>
+      </main>
+
+      <footer class="wrap footer">
+        <details id="sources">
+          <summary>État des sources</summary>
+          <ul id="sources-list" class="sources-list"></ul>
+        </details>
+        <p class="credits">Titres et extraits issus des flux RSS publics des éditeurs. Chaque article renvoie vers sa source.
+          Lancements : <a href="https://thespacedevs.com/llapi" target="_blank" rel="noopener">Launch Library 2</a>.</p>
+      </footer>
+    </div>
   </div>
 
-  <main id="contenu" class="wrap" tabindex="-1">
-    <div id="view" aria-live="polite" aria-busy="true">
-      <div class="skeleton" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-    </div>
-  </main>
+  <div class="veil" id="veil" aria-hidden="true"></div>
 
-  <footer class="wrap footer">
-    <details id="sources">
-      <summary>État des sources</summary>
-      <ul id="sources-list" class="sources-list"></ul>
-    </details>
-    <p class="credits">Titres et extraits issus des flux RSS publics des éditeurs. Chaque article renvoie vers sa source.
-      Lancements : <a href="https://thespacedevs.com/llapi" target="_blank" rel="noopener">Launch Library 2</a>.</p>
-  </footer>
-
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

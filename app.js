@@ -94,8 +94,9 @@
 
   function currentView() {
     const id = location.hash.replace(/^#/, "");
-    if (state.cats.some((c) => c.id === id) || EXTRA_VIEWS.some((v) => v.id === id)) return id;
-    return "une";
+    if (id === "une" || state.cats.some((c) => c.id === id) || EXTRA_VIEWS.some((v) => v.id === id)) return id;
+    if (!state.loaded && ["finance", "science", "spatial", "hotellerie"].includes(id)) return id;
+    return "hall";
   }
 
   /* ---------- Fragments ---------- */
@@ -413,6 +414,8 @@
 
   function renderHeader() {
     $("#today").textContent = fmtLongDate.format(new Date());
+    $("#hall-today").textContent = fmtLongDate.format(new Date());
+    $("#hall-updated").textContent = state.generatedAt ? ` · mis à jour ${relative(new Date(state.generatedAt))}` : "";
     if (!state.generatedAt) {
       $("#updated").textContent = state.error ? "Données indisponibles" : state.loaded ? "Première mise à jour en attente" : "Chargement…";
       return;
@@ -438,7 +441,11 @@
     if (state.error) { viewEl.innerHTML = viewError(); return; }
     if (!state.loaded) return;
     const view = currentView();
-    document.title = view === "une" ? "La Veille" : `${[...state.cats, ...EXTRA_VIEWS].find((v) => v.id === view).label} · La Veille`;
+    renderHall();
+    if (view === "hall") { document.title = "La Veille"; return; }
+    const found = [...state.cats, ...EXTRA_VIEWS].find((v) => v.id === view);
+    document.title = view === "une" || !found ? "La Veille" : `${found.label} · La Veille`;
+    renderRoomHead(view);
     viewEl.innerHTML =
       view === "une" ? viewFront()
       : view === "selections" ? viewSelections()
@@ -488,6 +495,7 @@
     const val = (r) => (r.status === "fulfilled" ? r.value : null);
     apply({ news: news.value, launches: val(launches), selections: val(selections), status: val(status), markets: val(markets), summaries: val(summaries) });
     render();
+    if (scene.view !== "hall") frameHero(scene.view);
     renderSources();
   }
 
@@ -567,22 +575,16 @@
 
   window.addEventListener("hashchange", () => {
     state.shown = PAGE;
-    render();
-    window.scrollTo(0, 0);
-    $("#contenu").focus({ preventScroll: true });
+    const view = currentView();
+    const prev = scene.view;
+    scene.view = view;
+    travel(prev, view);
   });
 
   $("#mark-seen").addEventListener("click", () => {
     state.lastVisit = sessionStart = Date.now();
     store.set("veille.lastVisit", state.lastVisit);
     render();
-  });
-
-  $("#theme-toggle").addEventListener("click", () => {
-    const root = document.documentElement;
-    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("veille.theme", root.dataset.theme); } catch (e) { /* ignore */ }
   });
 
   // « Nouveau » = paru depuis ta dernière visite
@@ -594,6 +596,294 @@
   // Les heures relatives restent justes si l'onglet reste ouvert
   setInterval(() => { if (state.loaded) renderHeader(); }, 60 * 1000);
 
+  /* ---------- Le hall : l'illustration et ses cinq pièces ----------
+     Chaque pièce de l'image ouvre une rubrique. Au clic, la « caméra » plonge dans la pièce,
+     puis la rubrique prend le relais avec le même cadrage en bandeau. Le retour fait l'inverse. */
+  const IMG_W = 1672, IMG_H = 941;
+  const ZONES = {
+    une:        { label: "À la une",   kicker: "Le salon de lecture",  box: [530, 400, 760, 500], at: [908, 400] },
+    finance:    { label: "Finance",    kicker: "La salle des marchés", box: [0, 400, 500, 440],   at: [250, 420] },
+    science:    { label: "Science",    kicker: "Le laboratoire",       box: [150, 20, 560, 330],  at: [430, 60] },
+    spatial:    { label: "Spatial",    kicker: "L’observatoire",       box: [990, 20, 660, 360],  at: [1320, 60] },
+    hotellerie: { label: "Hôtellerie", kicker: "Le grand hôtel",       box: [1290, 400, 382, 380], at: [1480, 420] },
+  };
+  const ZONE_ORDER = ["une", "finance", "science", "spatial", "hotellerie"];
+  const EXTRA_KICKER = { selections: "Le bureau", alire: "La pile à lire" };
+  const zoneOf = (view) => (ZONES[view] ? view : "une");
+
+  const scene = { view: currentView(), busy: false, lean: null, mx: 0, my: 0 };
+  const sc = {
+    hall: $("#hall"), room: $("#room"), stage: $("#stage"), cam: $("#cam"), zones: $("#zones"),
+    hole: $("#dim-hole"), label: $("#hall-label"), doors: $("#doors"), hero: $("#hero"), heroImg: $("#hero-img"),
+  };
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const wide = matchMedia("(min-width: 720px)");
+  const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
+
+  // Cadrage : place la boîte [x, y, w, h] de l'image au centre d'un cadre W × H, sans jamais laisser de vide.
+  function fit(box, W, H, max = 2.4) {
+    const [x, y, w, h] = box || [0, 0, IMG_W, IMG_H];
+    const floor = Math.max(W / IMG_W, H / IMG_H);
+    const s = Math.max(floor, Math.min(Math.max(W / w, H / h), Math.max(max, floor)));
+    const tx = Math.min(0, Math.max(W - IMG_W * s, W / 2 - (x + w / 2) * s));
+    const ty = Math.min(0, Math.max(H - IMG_H * s, H / 2 - (y + h / 2) * s));
+    return { s, tx, ty, css: `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${s.toFixed(4)})` };
+  }
+  const heroH = () => Math.round(wide.matches ? Math.min(innerHeight * 0.66, 640) : innerHeight * 0.46);
+  const stageSize = () => ({ W: sc.stage.clientWidth, H: sc.stage.clientHeight });
+  const restFrame = () => { const { W, H } = stageSize(); return fit(null, W, H); };
+
+  function frameHall() {
+    sc.cam.style.transform = restFrame().css;
+    frameDoors();
+  }
+  function frameHero(view) {
+    const H = heroH();
+    sc.hero.style.height = `${H}px`;
+    sc.heroImg.style.transform = fit(ZONES[zoneOf(view)].box, sc.hero.clientWidth || innerWidth, H).css;
+  }
+
+  /* Pièce éclairée : le reste de l'image s'assombrit, le contour de la pièce s'allume. */
+  function light(zone) {
+    sc.zones.querySelectorAll(".zone").forEach((a) => a.classList.toggle("is-on", a.dataset.zone === zone));
+    sc.doors.querySelectorAll(".door").forEach((d) => d.classList.toggle("is-on", d.dataset.zone === zone));
+    sc.zones.classList.toggle("has-focus", !!zone);
+    if (zone) sc.hole.setAttribute("d", sc.zones.querySelector(`[data-zone="${zone}"] path`).getAttribute("d"));
+    scene.lean = zone;
+    moveStage();
+  }
+
+  function zoneText(zone) {
+    const newCount = zone === "une"
+      ? state.items.filter(isNew).length
+      : state.items.filter((it) => it.cat === zone && isNew(it)).length;
+    const sum = zone !== "une" && state.summaries && state.summaries.rubriques && state.summaries.rubriques[zone];
+    const lede = zone === "une"
+      ? "L’essentiel des quatre rubriques, résumé chaque matin."
+      : (sum && sum.titre) || `Toute l’actualité ${ZONES[zone].label.toLowerCase()}.`;
+    const kicker = `${ZONES[zone].kicker}${newCount ? ` · ${newCount} nouveau${newCount > 1 ? "x" : ""}` : ""}`;
+    return { kicker, lede, newCount };
+  }
+
+  function showLabel(zone, clientX, clientY) {
+    if (!zone || !wide.matches) { sc.label.classList.remove("show"); return; }
+    const t = zoneText(zone);
+    $("#hl-kicker").textContent = t.kicker;
+    $("#hl-title").textContent = ZONES[zone].label;
+    $("#hl-lede").textContent = t.lede;
+    let x = clientX, y = clientY;
+    if (x == null) { // clavier : sous le haut de la pièce
+      const r = sc.zones.querySelector(`[data-zone="${zone}"]`).getBoundingClientRect();
+      x = r.left + r.width / 2; y = r.top + Math.min(r.height * 0.35, 160);
+    }
+    const lw = sc.label.offsetWidth || 320, lh = sc.label.offsetHeight || 120;
+    sc.label.style.left = `${Math.min(innerWidth - lw - 16, Math.max(16, x + 22))}px`;
+    sc.label.style.top = `${Math.min(innerHeight - lh - 16, Math.max(16, y + 18))}px`;
+    sc.label.classList.add("show");
+  }
+
+  // Parallaxe douce et léger mouvement de caméra vers la pièce survolée
+  function moveStage() {
+    if (reduced.matches || scene.busy) return;
+    let tx = scene.mx * -14, ty = scene.my * -9, s = 1;
+    if (scene.lean && wide.matches) {
+      const [x, y, w, h] = ZONES[scene.lean].box;
+      const f = restFrame();
+      const { W, H } = stageSize();
+      const cx = f.tx + (x + w / 2) * f.s, cy = f.ty + (y + h / 2) * f.s;
+      tx += (W / 2 - cx) * 0.04; ty += (H / 2 - cy) * 0.04; s = 1.025;
+    }
+    sc.stage.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) scale(${s})`;
+  }
+
+  /* Portes : raccourcis sous l'image (liste illustrée sur téléphone). */
+  function renderHall() {
+    if (!sc.doors.childElementCount) {
+      sc.doors.innerHTML = ZONE_ORDER.map((z) => `<a class="door" href="#${z}" data-zone="${z}">
+        <span class="door-thumb" aria-hidden="true"><img src="bibliotheque.webp" alt="" width="1672" height="941" decoding="async"></span>
+        <span class="door-text"><span class="door-kicker">${esc(ZONES[z].kicker)}</span><span class="door-name">${esc(ZONES[z].label)}</span></span>
+        <span class="door-count" hidden></span></a>`).join("");
+      frameDoors();
+    }
+    sc.doors.querySelectorAll(".door").forEach((d) => {
+      const n = zoneText(d.dataset.zone).newCount;
+      const c = d.querySelector(".door-count");
+      c.hidden = !n; c.textContent = n || "";
+      c.setAttribute("aria-label", `${n} nouveaux`);
+    });
+    const saved = $("#hall-saved");
+    saved.textContent = state.saved.length || "";
+  }
+  function frameDoors() {
+    sc.doors.querySelectorAll(".door").forEach((d) => {
+      const box = d.querySelector(".door-thumb");
+      if (!box.clientWidth) return;
+      d.querySelector("img").style.transform = fit(ZONES[d.dataset.zone].box, box.clientWidth, box.clientHeight).css;
+    });
+  }
+
+  function renderRoomHead(view) {
+    const z = ZONES[view];
+    const found = [...state.cats, ...EXTRA_VIEWS].find((v) => v.id === view);
+    $("#room").dataset.cat = view;
+    $("#room-kicker").textContent = z ? z.kicker : EXTRA_KICKER[view] || "";
+    $("#room-title").textContent = state.q ? "Résultats" : z ? z.label : found ? found.label : "La Veille";
+    let lede = "";
+    if (state.q) lede = "";
+    else if (view === "une") lede = "L’essentiel de chaque rubrique, résumé chaque matin à partir des articles du jour.";
+    else if (z) lede = zoneText(view).lede;
+    else if (view === "selections") lede = "Les articles que j’ai choisis et commentés.";
+    else if (view === "alire") lede = "Les articles gardés pour plus tard, dans ce navigateur.";
+    $("#room-lede").textContent = lede;
+  }
+
+  /* ---------- Scènes et transitions ---------- */
+  function setScene(view) {
+    const inHall = view === "hall";
+    sc.hall.hidden = !inHall;
+    sc.room.hidden = inHall;
+    document.body.classList.toggle("in-hall", inHall);
+    sc.hall.classList.remove("is-leaving");
+    if (inHall) { frameHall(); light(null); }
+    else frameHero(view);
+    window.scrollTo(0, 0);
+  }
+
+  const play = (node, frames, opts) => node.animate(frames, { fill: "forwards", ...opts });
+  const done = (a) => a.finished.catch(() => {});
+  function settle(node, css) { node.style.transform = css; node.getAnimations().forEach((a) => a.cancel()); }
+
+  async function travel(prev, view) {
+    if (prev === view) { render(); return; }
+    const toHall = view === "hall", fromHall = prev === "hall";
+    if (reduced.matches || scene.busy || !state.loaded) {
+      render(); setScene(view);
+      if (!toHall) $("#contenu").focus({ preventScroll: true });
+      return;
+    }
+    scene.busy = true;
+    try {
+      if (fromHall && !toHall) await zoomIn(view);
+      else if (!fromHall && toHall) await zoomOut(prev);
+      else await pan(prev, view);
+    } finally { scene.busy = false; }
+  }
+
+  // Hall → pièce : la caméra plonge dans la pièce, puis la rubrique apparaît avec le même cadrage.
+  async function zoomIn(view) {
+    const zone = zoneOf(view);
+    light(zone);
+    sc.label.classList.remove("show");
+    sc.hall.classList.add("is-leaving");
+    sc.stage.style.transform = "none";
+    const { W, H } = stageSize();
+    const from = sc.cam.style.transform || restFrame().css;
+    const to = fit(ZONES[zone].box, W, wide.matches ? heroH() : H).css;
+    await done(play(sc.cam, [{ transform: from }, { transform: to }], { duration: 1300, easing: "cubic-bezier(.72,0,.16,1)" }));
+
+    render();
+    sc.room.hidden = false;
+    document.body.classList.remove("in-hall");
+    frameHero(view);
+    window.scrollTo(0, 0);
+    sc.room.classList.add("is-entering");
+    await done(play(sc.hall, [{ opacity: 1 }, { opacity: 0 }], { duration: 520, easing: "ease-out" }));
+    sc.hall.hidden = true;
+    sc.hall.getAnimations().forEach((a) => a.cancel());
+    settle(sc.cam, restFrame().css);
+    sc.hall.classList.remove("is-leaving");
+    light(null);
+    $("#contenu").focus({ preventScroll: true });
+    setTimeout(() => sc.room.classList.remove("is-entering"), 1200);
+  }
+
+  // Pièce → hall : on retrouve la pièce en gros plan, puis la caméra recule.
+  async function zoomOut(prev) {
+    const zone = zoneOf(prev);
+    window.scrollTo(0, 0);
+    sc.hall.hidden = false;
+    sc.hall.classList.add("is-leaving");
+    sc.stage.style.transform = "none";
+    const { W, H } = stageSize();
+    const close = fit(ZONES[zone].box, W, wide.matches ? heroH() : H).css;
+    settle(sc.cam, close);
+    light(zone);
+    await done(play(sc.hall, [{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: "ease-in" }));
+    sc.room.hidden = true;
+    document.body.classList.add("in-hall");
+    sc.hall.getAnimations().forEach((a) => a.cancel());
+    sc.hall.classList.remove("is-leaving");
+    const rest = restFrame().css;
+    await done(play(sc.cam, [{ transform: close }, { transform: rest }], { duration: 1150, easing: "cubic-bezier(.3,0,.12,1)" }));
+    settle(sc.cam, rest);
+    light(null);
+    render();
+    frameDoors();
+  }
+
+  // Pièce → pièce : panoramique d'une pièce à l'autre dans le bandeau.
+  async function pan(prev, view) {
+    const W = sc.hero.clientWidth || innerWidth, H = heroH();
+    const a = fit(ZONES[zoneOf(prev)].box, W, H).css, b = fit(ZONES[zoneOf(view)].box, W, H).css;
+    window.scrollTo({ top: 0, behavior: "instant" });
+    const body = $("#room-body"), head = $(".room-head");
+    await Promise.all([body, head].map((n) => done(play(n, [{ opacity: 1 }, { opacity: 0 }], { duration: 160 }))));
+    render();
+    const moves = [done(play(sc.heroImg, [{ transform: a }, { transform: b }], { duration: 950, easing: "cubic-bezier(.65,0,.2,1)" }))];
+    [head, body].forEach((n, i) => moves.push(done(play(n, [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 600, delay: 260 + i * 90, easing: "cubic-bezier(.2,.8,.2,1)" }))));
+    await Promise.all(moves);
+    settle(sc.heroImg, b);
+    [head, body].forEach((n) => n.getAnimations().forEach((x) => x.cancel()));
+    $("#contenu").focus({ preventScroll: true });
+  }
+
+  /* ---------- Interactions du hall ---------- */
+  sc.zones.addEventListener("pointerover", (e) => {
+    const a = e.target.closest(".zone");
+    if (a && !scene.busy) { light(a.dataset.zone); showLabel(a.dataset.zone, e.clientX, e.clientY); sc.hall.classList.add("touched"); }
+  });
+  sc.zones.addEventListener("pointermove", (e) => {
+    const a = e.target.closest(".zone");
+    if (a && !scene.busy) showLabel(a.dataset.zone, e.clientX, e.clientY);
+  });
+  sc.zones.addEventListener("pointerout", (e) => {
+    if (!e.relatedTarget || !e.relatedTarget.closest || !e.relatedTarget.closest(".zone")) { if (!scene.busy) { light(null); showLabel(null); } }
+  });
+  sc.zones.addEventListener("focusin", (e) => {
+    const a = e.target.closest(".zone");
+    if (a) { light(a.dataset.zone); showLabel(a.dataset.zone); }
+  });
+  sc.zones.addEventListener("focusout", () => { if (!scene.busy) { light(null); showLabel(null); } });
+  sc.doors.addEventListener("pointerover", (e) => { const d = e.target.closest(".door"); if (d && !scene.busy && wide.matches) light(d.dataset.zone); });
+  sc.doors.addEventListener("pointerout", (e) => { if (!scene.busy && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(".door"))) light(null); });
+
+  addEventListener("pointermove", (e) => {
+    if (!finePointer.matches || sc.hall.hidden || scene.busy) return;
+    scene.mx = e.clientX / innerWidth - 0.5;
+    scene.my = e.clientY / innerHeight - 0.5;
+    moveStage();
+  }, { passive: true });
+
+  let resizeTimer;
+  addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      if (scene.busy) return;
+      if (!sc.hall.hidden) frameHall();
+      if (!sc.room.hidden) frameHero(scene.view);
+    }, 120);
+  });
+
+  // Bandeau de pièce : la barre du haut prend un fond une fois qu'on a défilé
+  addEventListener("scroll", () => { document.body.classList.toggle("scrolled", scrollY > heroH() - 120); }, { passive: true });
+
+  // Arrivée dans le hall : la caméra se pose doucement
+  if (currentView() === "hall" && !reduced.matches) {
+    sc.stage.animate([{ transform: "scale(1.07)", filter: "brightness(.35) blur(2px)" }, { transform: "scale(1)", filter: "none" }],
+      { duration: 2200, easing: "cubic-bezier(.2,.7,.1,1)" });
+  }
+
   render();
+  setScene(scene.view);
   load();
 })();

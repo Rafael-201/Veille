@@ -47,6 +47,14 @@ Ensuite, tout se fait seul chaque matin. Pour forcer une mise à jour en journé
 - Le classement par région est automatique, à partir des lieux cités dans le titre. Il peut parfois se tromper, par exemple pour un hôtel londonien racheté par un fonds de Dubaï.
 - Pour modifier les recherches, les régions ou les indices : `sources.json`, sections `topics`, `regions` et `indices`.
 
+## Le hall
+
+La page d'accueil est une illustration de bibliothèque de nuit. Chaque pièce ouvre une rubrique :
+le salon de lecture (À la une), la salle des marchés (Finance), le laboratoire (Science),
+l'observatoire (Spatial) et le grand hôtel (Hôtellerie). Au survol la pièce s'éclaire ; au clic la caméra
+plonge dedans et la rubrique s'ouvre. « La bibliothèque » en haut à gauche ramène au hall.
+Les zones cliquables et leurs cadrages sont dans `index.html` (tracés SVG) et en tête du module « Le hall » de `app.js`.
+
 ## Résumé « L'essentiel »
 
 Sur la page « À la une », chaque rubrique est résumée en 4 ou 5 points, avec les liens vers les articles. Ce résumé remplace la liste d'articles sur cette page ; les articles complets restent dans chaque rubrique.
@@ -98,7 +106,7 @@ Tout se trouve dans `sources.json`, une rubrique par bloc. Pour ajouter un flux,
 ## Bon à savoir
 
 - **« Nouveau »** marque les articles parus depuis ta dernière visite. **Marquer comme vu** remet ce compteur à zéro.
-- **À lire** et le thème clair/sombre sont enregistrés **dans ton navigateur** : ils ne se synchronisent pas entre ton téléphone et ton ordinateur.
+- **À lire** est enregistré **dans ton navigateur** : ils ne se synchronisent pas entre ton téléphone et ton ordinateur.
 - Le dépôt est public, donc tes sélections le sont aussi. Le site demande aux moteurs de recherche de ne pas l'indexer, mais toute personne qui a le lien peut le voir.
 - GitHub met parfois jusqu'à une heure de retard sur l'horaire prévu. Si les news ne bougent plus du tout, va dans **Actions** : GitHub désactive les tâches planifiées des dépôts sans activité pendant 60 jours, et il suffit alors de cliquer sur **Enable workflow**.
 - Si l'étape « Enregistrer les données » échoue avec une erreur de permission : **Settings → Actions → General → Workflow permissions → Read and write permissions**.
@@ -108,7 +116,8 @@ Tout se trouve dans `sources.json`, une rubrique par bloc. Pour ajouter un flux,
 Tous les fichiers sont à la racine du dépôt :
 
 ```
-index.html             la page
+index.html             la page (le hall illustré, puis chaque rubrique)
+bibliotheque.webp      l'illustration du hall : chaque pièce ouvre une rubrique
 style.css              le style (couleurs, typographie)
 app.js                 l'affichage, la recherche, les filtres
 sources.json           la liste des flux RSS
