@@ -608,30 +608,9 @@
     hotellerie: { label: "Hôtellerie", kicker: "Le grand hôtel",       box: [1290, 400, 382, 380], at: [1480, 420] },
   };
   const ZONE_ORDER = ["une", "finance", "science", "spatial", "hotellerie"];
-  // Lumières de l'illustration : pièce, position (x, y), rayon, couleur « r, g, b », durée du scintillement.
-  // « hall » = les lanternes centrales, seules allumées quand aucune pièce n'est survolée.
-  const LIGHTS = [
-    { z: "hall", x: 796, y: 160, r: 105, c: "255, 196, 135", f: 5.5 },
-    { z: "hall", x: 945, y: 220, r: 78,  c: "255, 196, 135", f: 6.8 },
-    { z: "hall", x: 789, y: 352, r: 64,  c: "255, 196, 135", f: 4.6 },
-    { z: "une", x: 858, y: 588, r: 62,  c: "255, 210, 150", f: 3.9 },
-    { z: "une", x: 880, y: 680, r: 150, c: "255, 170, 120", f: 6.2 },
-    { z: "une", x: 1060, y: 600, r: 90, c: "255, 200, 160", f: 7.4 },
-    { z: "science", x: 420, y: 318, r: 52, c: "255, 92, 80", f: 3.2 },
-    { z: "science", x: 582, y: 328, r: 44, c: "255, 130, 90", f: 4.1 },
-    { z: "science", x: 318, y: 300, r: 34, c: "255, 110, 140", f: 2.8 },
-    { z: "science", x: 470, y: 230, r: 110, c: "255, 120, 160", f: 6.5 },
-    { z: "finance", x: 180, y: 680, r: 62, c: "255, 140, 190", f: 2.6 },
-    { z: "finance", x: 285, y: 676, r: 62, c: "255, 150, 200", f: 3.3 },
-    { z: "finance", x: 384, y: 684, r: 62, c: "255, 140, 190", f: 2.9 },
-    { z: "finance", x: 300, y: 560, r: 150, c: "255, 90, 150", f: 7.0 },
-    { z: "spatial", x: 1428, y: 158, r: 70, c: "235, 220, 255", f: 6.0 },
-    { z: "spatial", x: 1540, y: 290, r: 150, c: "200, 170, 255", f: 8.0 },
-    { z: "spatial", x: 1255, y: 230, r: 50, c: "255, 200, 230", f: 4.4 },
-    { z: "hotellerie", x: 1520, y: 470, r: 100, c: "255, 190, 130", f: 5.2 },
-    { z: "hotellerie", x: 1470, y: 578, r: 52, c: "255, 200, 140", f: 3.7 },
-    { z: "hotellerie", x: 1520, y: 760, r: 120, c: "255, 120, 90", f: 6.8 },
-  ];
+  // Lumières : un calque par pièce (lumiere-<pièce>.webp, produit par lumieres.py), découpé au contour exact
+  // des sources. « hall » = les lanternes centrales, seules allumées quand aucune pièce n'est survolée.
+  const LIGHT_ROOMS = ["hall", "une", "finance", "science", "spatial", "hotellerie"];
   const EXTRA_KICKER = { selections: "Le bureau", alire: "La pile à lire" };
   const zoneOf = (view) => (ZONES[view] ? view : "une");
 
@@ -669,8 +648,9 @@
 
   /* Pièce éclairée : le reste de l'image s'assombrit, le contour de la pièce s'allume. */
   function buildLights() {
-    const box = $("#lights");
-    box.innerHTML = LIGHTS.map((l, i) => `<span class="light" data-z="${l.z}" style="left:${l.x}px;top:${l.y}px;width:${l.r * 2}px;height:${l.r * 2}px;--c:${l.c};--f:${l.f}s;--d:${(-i * 0.7).toFixed(1)}s"><span class="shade"></span><span class="shine"></span></span>`).join("");
+    $("#lights").innerHTML = LIGHT_ROOMS.map((z) => `<span class="light" data-z="${z}">
+      <span class="shade" style="-webkit-mask-image:url(lumiere-${z}.webp);mask-image:url(lumiere-${z}.webp)"></span>
+      <img class="shine" src="lumiere-${z}.webp" width="1672" height="941" alt="" decoding="async"></span>`).join("");
     lightsFor(null);
   }
   function lightsFor(zone) {

@@ -101,23 +101,24 @@ button, input { font: inherit; color: inherit; }
 .night { position: absolute; inset: 0; pointer-events: none; background: rgba(10, 3, 16, 0.34); transition: background-color 0.8s ease; }
 .cam.lit .night { background: rgba(10, 3, 16, 0.16); }
 .lights { position: absolute; inset: 0; pointer-events: none; }
-.light { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; }
-.light .shade, .light .shine { position: absolute; border-radius: 50%; transition: opacity 0.7s ease; opacity: 0; }
-.light .shade { inset: -10%; mix-blend-mode: multiply; background: radial-gradient(circle, rgba(18, 6, 22, 0.86) 0%, rgba(18, 6, 22, 0.55) 38%, transparent 70%); }
-.light .shine { inset: 0; mix-blend-mode: screen; }
-.light .shine::before {
-  content: ""; position: absolute; inset: 0; border-radius: 50%;
-  background: radial-gradient(circle, rgba(var(--c), 0.85) 0%, rgba(var(--c), 0.32) 34%, rgba(var(--c), 0.08) 55%, transparent 70%);
-  animation: flicker var(--f, 5s) ease-in-out infinite alternate; animation-delay: var(--d, 0s);
-}
-.light.on .shine { opacity: 1; }
+.light, .light .shade, .light .shine { position: absolute; left: 0; top: 0; width: 1672px; height: 941px; max-width: none; }
+.light .shade, .light .shine { opacity: 0; transition: opacity 0.75s ease; }
+/* éteinte : le contour de la source est assombri */
+.light .shade { background: rgba(16, 5, 22, 0.78); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
 .light.off .shade { opacity: 1; }
-.light.on.pop .shine { transition-duration: 0.35s; }
+/* allumée : la source éclaircie, avec un halo collé à elle */
+.light.on .shine { opacity: 1; animation: flicker var(--f, 5s) ease-in-out infinite alternate; }
+.light[data-z="hall"] { --f: 5.5s; }
+.light[data-z="une"] { --f: 4.2s; }
+.light[data-z="science"] { --f: 3.4s; }
+.light[data-z="finance"] { --f: 2.6s; }
+.light[data-z="hotellerie"] { --f: 6.4s; }
+.light[data-z="spatial"] .shine { animation: none; }
 @keyframes flicker {
-  0% { opacity: 0.7; transform: scale(0.96); }
-  45% { opacity: 1; }
-  60% { opacity: 0.82; }
-  100% { opacity: 1; transform: scale(1.05); }
+  0% { opacity: 0.86; }
+  40% { opacity: 1; }
+  55% { opacity: 0.93; }
+  100% { opacity: 1; }
 }
 
 /* Pièces cliquables */
@@ -508,7 +509,7 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
 .note { font-size: 17px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .light .shine::before, .hall-hint, .hero-drift { animation: none; }
+  .light .shine, .hall-hint, .hero-drift { animation: none !important; }
   .room.is-entering .room-head > *, .room.is-entering .room-body, .room.is-entering .hero-img { animation: none; }
   .hall-stage, .door, .back { transition: none; }
 }

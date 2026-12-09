@@ -47,7 +47,7 @@ jobs:
       - name: Préparer le site
         run: |
           mkdir -p _site
-          cp index.html style.css app.js bibliotheque.webp news.json status.json launches.json selections.json _site/
+          cp index.html style.css app.js bibliotheque.webp lumiere-*.webp news.json status.json launches.json selections.json _site/
           cp markets.json summaries.json _site/ 2>/dev/null || true
 
       - uses: actions/configure-pages@v5
