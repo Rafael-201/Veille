@@ -658,24 +658,12 @@
         <img class="shade" src="eteinte-${z}.webp" ${size} alt="" decoding="async">
         <span class="shine"><img src="lumiere-${z}.webp" ${size} alt="" decoding="async"></span></span>`;
     }).join("");
-    // Ombre autour de la pièce survolée : deux calques qui se relaient (fondu enchaîné d'une pièce à l'autre)
-    sc.shadows.innerHTML = '<img alt="" width="1672" height="941"><img alt="" width="1672" height="941">';
-    sc.shadowImgs = [...sc.shadows.querySelectorAll("img")];
-    ZONE_ORDER.forEach((z) => { const im = new Image(); im.src = `ombre-${z}.webp`; if (im.decode) im.decode().catch(() => {}); });
+    // Ombre autour de chaque pièce : un calque par pièce, qui apparaît ou disparaît en fondu
+    sc.shadows.innerHTML = ZONE_ORDER.map((z) => `<img data-z="${z}" src="ombre-${z}.webp" width="1672" height="941" alt="" decoding="async">`).join("");
     lightsFor(null);
   }
-  let shadowCur = 0;
   function shadowFor(zone) {
-    const imgs = sc.shadowImgs;
-    if (!imgs) return;
-    const cur = imgs[shadowCur];
-    if (!zone) { imgs.forEach((im) => im.classList.remove("on")); return; }
-    if (cur.classList.contains("on") && cur.dataset.z === zone) return;
-    const next = cur.classList.contains("on") ? imgs[1 - shadowCur] : cur;
-    if (next.dataset.z !== zone) { next.src = `ombre-${zone}.webp`; next.dataset.z = zone; }
-    next.classList.add("on");
-    if (next !== cur) cur.classList.remove("on");
-    shadowCur = imgs.indexOf(next);
+    sc.shadows.querySelectorAll("img").forEach((im) => im.classList.toggle("on", im.dataset.z === zone));
   }
   function lightsFor(zone) {
     const want = zone || "hall";
@@ -688,6 +676,11 @@
   }
 
   function light(zone) {
+    const prev = scene.lean;
+    if (prev && zone && prev !== zone && !reduced.matches && !sc.cam.classList.contains("snap")) {
+      const night = sc.cam.querySelector(".night");
+      night.animate([{ opacity: 0.47 }, { opacity: 0.97, offset: 0.5 }, { opacity: 0.47 }], { duration: 600, easing: "ease-in-out" });
+    }
     lightsFor(zone);
     sc.zones.querySelectorAll(".zone").forEach((a) => a.classList.toggle("is-on", a.dataset.zone === zone));
     sc.doors.querySelectorAll(".door").forEach((d) => d.classList.toggle("is-on", d.dataset.zone === zone));
@@ -890,7 +883,12 @@
   // Quitter une pièce ne rallume les lanternes qu'après un court délai : en passant d'une pièce
   // à l'autre, la nouvelle pièce prend le relais sans que la lumière centrale clignote entre les deux.
   let leaveTimer = 0;
-  const enter = (zone) => { clearTimeout(leaveTimer); if (scene.lean !== zone) light(zone); };
+  const enter = (zone) => {
+    clearTimeout(leaveTimer);
+    if (scene.lean === zone) return;
+    if (!scene.lean) { light(zone); return; }  // depuis la vue d'ensemble : réponse immédiate
+    leaveTimer = setTimeout(() => { if (!scene.busy) light(zone); }, 120);
+  };
   const leave = () => {
     clearTimeout(leaveTimer);
     leaveTimer = setTimeout(() => { if (!scene.busy) { light(null); showLabel(null); } }, 320);
