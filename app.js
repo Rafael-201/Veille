@@ -650,7 +650,7 @@
   function buildLights() {
     $("#lights").innerHTML = LIGHT_ROOMS.map((z) => `<span class="light" data-z="${z}">
       <span class="shade" style="-webkit-mask-image:url(lumiere-${z}.webp);mask-image:url(lumiere-${z}.webp)"></span>
-      <img class="shine" src="lumiere-${z}.webp" width="1672" height="941" alt="" decoding="async"></span>`).join("");
+      <span class="shine"><img src="lumiere-${z}.webp" width="1672" height="941" alt="" decoding="async"></span></span>`).join("");
     lightsFor(null);
   }
   function lightsFor(zone) {
@@ -827,14 +827,20 @@
     const { W, H } = stageSize();
     const close = fit(ZONES[zone].box, W, wide.matches ? heroH() : H).css;
     settle(sc.cam, close);
+    // éclairage de la pièce posé d'un coup, sans fondu, avant que le hall réapparaisse
+    sc.cam.classList.add("snap"); sc.zones.classList.add("snap");
     light(zone);
+    void sc.cam.offsetWidth;
+    sc.cam.classList.remove("snap"); sc.zones.classList.remove("snap");
     await done(play(sc.hall, [{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: "ease-in" }));
     sc.room.hidden = true;
     document.body.classList.add("in-hall");
     sc.hall.getAnimations().forEach((a) => a.cancel());
     sc.hall.classList.remove("is-leaving");
     const rest = restFrame().css;
+    const relight = setTimeout(() => { lightsFor(null); sc.zones.classList.remove("has-focus"); }, 380);
     await done(play(sc.cam, [{ transform: close }, { transform: rest }], { duration: 1150, easing: "cubic-bezier(.3,0,.12,1)" }));
+    clearTimeout(relight);
     settle(sc.cam, rest);
     light(null);
     render();

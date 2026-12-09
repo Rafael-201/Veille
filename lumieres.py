@@ -50,7 +50,7 @@ ROOMS = {
     },
     "spatial": {  # la lune
         "glow": (232, 214, 255), "halo": 10, "halo_alpha": 0.5,
-        "shapes": [(("ellipse", 1433, 166, 27, 38, 20), 1.0)],
+        "shapes": [(("ellipse", 1432, 166, 33, 33, 0), 1.0)],  # lune redessinée ronde (rayon 33)
     },
     "hotellerie": {  # lustre et lampe de la réception
         "glow": (255, 182, 122), "halo": 10, "halo_alpha": 0.42,

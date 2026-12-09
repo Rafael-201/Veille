@@ -98,22 +98,24 @@ button, input { font: inherit; color: inherit; }
 
 /* Éclairage : chaque pièce a ses lumières. Au repos, seules les lanternes centrales brillent ;
    au survol d'une pièce, ses lumières s'allument et les autres s'éteignent. */
-.night { position: absolute; inset: 0; pointer-events: none; background: rgba(10, 3, 16, 0.34); transition: background-color 0.8s ease; }
+.night { position: absolute; inset: 0; pointer-events: none; background: rgba(10, 3, 16, 0.34); transition: background-color 0.6s ease; }
 .cam.lit .night { background: rgba(10, 3, 16, 0.16); }
 .lights { position: absolute; inset: 0; pointer-events: none; }
-.light, .light .shade, .light .shine { position: absolute; left: 0; top: 0; width: 1672px; height: 941px; max-width: none; }
-.light .shade, .light .shine { opacity: 0; transition: opacity 0.75s ease; }
+.light, .light .shade, .light .shine, .light .shine img { position: absolute; left: 0; top: 0; width: 1672px; height: 941px; max-width: none; }
+/* Allumer, éteindre : un seul fondu, au même rythme que l'assombrissement de la pièce */
+.light .shade, .light .shine { opacity: 0; transition: opacity 0.6s ease; }
 /* éteinte : le contour de la source est assombri */
 .light .shade { background: rgba(16, 5, 22, 0.78); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
 .light.off .shade { opacity: 1; }
-/* allumée : la source éclaircie, avec un halo collé à elle */
-.light.on .shine { opacity: 1; animation: flicker var(--f, 5s) ease-in-out infinite alternate; }
+/* allumée : la source éclaircie, avec un halo collé à elle ; le scintillement est sur l'image, à part du fondu */
+.light.on .shine { opacity: 1; }
+.light .shine img { animation: flicker var(--f, 5s) ease-in-out infinite alternate; }
 .light[data-z="hall"] { --f: 5.5s; }
 .light[data-z="une"] { --f: 4.2s; }
 .light[data-z="science"] { --f: 3.4s; }
 .light[data-z="finance"] { --f: 2.6s; }
 .light[data-z="hotellerie"] { --f: 6.4s; }
-.light[data-z="spatial"] .shine { animation: none; }
+.light[data-z="spatial"] .shine img { animation: none; }
 @keyframes flicker {
   0% { opacity: 0.86; }
   40% { opacity: 1; }
@@ -123,7 +125,7 @@ button, input { font: inherit; color: inherit; }
 
 /* Pièces cliquables */
 .zones { position: absolute; inset: 0; width: 1672px; height: 941px; overflow: visible; }
-.dim { fill: rgba(12, 4, 18, 0.62); opacity: 0; transition: opacity 0.55s ease; pointer-events: none; }
+.dim { fill: rgba(12, 4, 18, 0.62); opacity: 0; transition: opacity 0.6s ease; pointer-events: none; }
 .zones.has-focus .dim { opacity: 1; }
 .zone { outline: none; }
 /* Pas de contour : la pièce se distingue seulement parce que le reste s'assombrit */
@@ -509,7 +511,7 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
 .note { font-size: 17px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .light .shine, .hall-hint, .hero-drift { animation: none !important; }
+  .light .shine img, .hall-hint, .hero-drift { animation: none !important; }
   .room.is-entering .room-head > *, .room.is-entering .room-body, .room.is-entering .hero-img { animation: none; }
   .hall-stage, .door, .back { transition: none; }
 }
@@ -521,3 +523,6 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
 .room-top .home-link:hover { color: var(--ink); }
 @media (max-width: 1080px) { .room-top .home-link span { display: none; } .room-top .home-link { width: 36px; padding: 0; } }
 @media (max-width: 719px) { .hall-links .home-link span { display: none; } }
+
+/* Changement d'éclairage instantané (retour d'une rubrique, hall encore invisible) */
+.cam.snap .light .shade, .cam.snap .light .shine, .cam.snap .night, .zones.snap .dim { transition: none !important; }
