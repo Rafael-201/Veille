@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-09T13:50:35Z",
+ "generated_at": "2026-12-10T06:16:12Z",
  "launches": [
   {
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-09T23:25:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "name": "Long March 4B | Yaogan 56-22 to 27",
+   "net": "2026-12-09T23:27:00Z",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "mission_type": "Unknown",
+   "mission_type": "Government/Top Secret",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
   },
   {
@@ -36,9 +36,9 @@
   },
   {
    "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-11T06:00:00Z",
-   "status": "TBC",
-   "status_label": "To Be Confirmed",
+   "net": "2026-12-11T13:15:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
    "provider": "Rocket Lab",
    "pad": "Unknown Pad",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -68,6 +68,17 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
   },
   {
+   "name": "HASTE | Blizzard",
+   "net": "2026-12-14T17:30:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "Rocket Lab",
+   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+   "location": "Wallops Flight Facility, Virginia, USA",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+  },
+  {
    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
    "net": "2026-12-16T02:35:00Z",
    "status": "TBC",
@@ -77,17 +88,6 @@
    "location": "Vandenberg SFB, CA, USA",
    "mission_type": "Government/Top Secret",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
-  },
-  {
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-18T00:36:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
-   "provider": "Arianespace",
-   "pad": "Ariane Launch Area 4",
-   "location": "Guiana Space Centre, French Guiana",
-   "mission_type": "Earth Science",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg"
   }
  ]
 }
