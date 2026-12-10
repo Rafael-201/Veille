@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:17:58Z",
+ "generated_at": "2026-12-10T14:29:54Z",
  "launches": [
   {
    "name": "Long March 4B | Yaogan 56-22 to 27",
@@ -13,17 +13,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
   },
   {
-   "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T14:00:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
-  },
-  {
    "name": "Long March 4B | Unknown Payload",
    "net": "2026-12-11T03:10:00Z",
    "status": "Go",
@@ -35,6 +24,17 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
   },
   {
+   "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+   "net": "2026-12-11T06:00:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "Russian Space Forces",
+   "pad": "35/1",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg"
+  },
+  {
    "name": "Electron | BlackSky Gen-3 6",
    "net": "2026-12-11T13:15:00Z",
    "status": "Go",
@@ -44,6 +44,17 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "mission_type": "Earth Science",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "net": "2026-12-11T14:00:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -77,17 +88,6 @@
    "location": "Wallops Flight Facility, Virginia, USA",
    "mission_type": "Government/Top Secret",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
-  },
-  {
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-   "net": "2026-12-16T02:35:00Z",
-   "status": "TBC",
-   "status_label": "To Be Confirmed",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
   }
  ]
 }
