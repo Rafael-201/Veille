@@ -1,216 +1,211 @@
 {
- "generated_at": "2026-12-10T06:17:38Z",
+ "generated_at": "2026-12-11T06:17:56Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "L'IA porte les résultats des fabricants de puces tandis que les marchés attendent une Fed jugée plus restrictive",
+   "titre": "Les doutes sur l'IA et le relèvement des taux de la Fed font chuter les marchés, de l'Asie à l'Europe.",
    "points": [
     {
-     "texte": "Broadcom a dépassé les attentes et relevé ses perspectives, avec des ventes de puces IA en hausse de 245 %. TSMC publie des ventes de novembre en forte progression grâce à la demande de puces IA, et Nvidia a enfin déposé son rapport 10-Q retardé, en réduisant le salaire de Jensen Huang à 1 dollar et en avertissant d'une volatilité du titre et de possibles poursuites.",
+     "texte": "Le dossier IA se dégonfle : les bourses asiatiques plongent, entraînées par la Corée du Sud et Taïwan, très exposées aux semi-conducteurs, l'ASX 200 australien perd 200 points et les contrats sur le Nasdaq 100 reculent, pénalisés par les difficultés de trésorerie de Nscale.",
      "articles": [
       {
-       "titre": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+       "titre": "AI Selloff Sends Asian Stocks Tumbling",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-sends-asian-stocks-tumbling-video",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Chip-heavy South Korea, Taiwan markets drag emerging Asian stocks lower",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejE5R25NOFFHaHc0VVM3NHJRQndnUDRCLU9OQ0hLVTA0c044d01OMFQ0b2ZET3RRMXVod3UyOHdjT0hXVFItRy13bTBmR2dmUE9ONUQ2Q2h3dEVCZmlscGVvX0NhNWJwd2tzYzl2RDVoY3VONHU0bFdORGM5WVF2Xy13MW1tLXk5VVNBbUFoZ1liN0cxc1k0dW1mMzRXVEd2NGphZlozNktfbWtXcDJyVWtZYlI5bGFLYW1uZlY3Nmc?oc=5",
+       "source": "marketscreener.com"
+      },
+      {
+       "titre": "Evening Wrap: ASX 200 dumps 200 points as AI trade unravels – critical minerals, tech and defence stocks smashed",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTNGYlR0cjZIVUZKaENNQkJWeThsS1lmNXVZNFViaDd3V21LQ0MtRHNDWlh4Z04tMHVWRHczd2paNlV0Z1VUNFlwZU5XaVM0WHJYN2dYbkZscTNjY0FoZFBmTDNLaGRUU3FkZ0RBZzZ6bHp6MnJ1Tko5R3VPZnBGdDBtMldNTUpRejl4cVVOcHI0NUZLUnlMMmlWMnBJVjZsMEFDajhlREsxNUljUnNmTldR?oc=5",
+       "source": "Market Index"
+      },
+      {
+       "titre": "Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlJQSXFjVnBBS0xOVV82UlpnSV9Hdy1kLTJrS2VLdXV6OHVra2wxTUMzdzJESlozTkxPM1VKVEh5dmxUeXJnVjFpZHZLdEhWNUc1R0FOckFsLURCNlEwNEdPZzFQWFJrWVJZSGF0OTh3Q2JCQk1PSEcxNlp3cTF1ajFKaExZSzY2eHZTQk9MeHl4YzFuUzBYLVROOTZvTVhUbGVDNF9sSlZYNk5ySEJNUUtnWQ?oc=5",
+       "source": "Bloomberg.com"
+      }
+     ]
+    },
+    {
+     "texte": "Aux États-Unis, l'inflation reste à 3,7 % sur un an en novembre malgré une légère baisse mensuelle des prix ; ce chiffre ne suffit pas à rassurer après la hausse des taux de la Fed, et les actions européennes et le CAC 40 prolongent leur repli.",
+     "articles": [
+      {
+       "titre": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "European shares extend losses as U.S. CPI fails to blunt hawkish Fed",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzVIVFpiYk5oRm9vQlI5b2RTcFZ2NEI4eG1UbWVRU0trUGFITnppMzB2WkJTQXFwdktpbnY0c25ZelhOMmRDc3BXTnE4S3Rya0RvZzJtUUVEckt5TkxyWk5nc3JFTElnWjB0Tk9xVWFjVVBWakRheVJrYUFEeGxpdUVzN1NIU3A1QTNYSDJRUzdvT1c4NE9VUFk1eHA2R2xNWTExemdiRmhEdXgxYzItRjFDNXUyVVR4enc?oc=5",
+       "source": "Investing.com"
+      },
+      {
+       "titre": "L'inflation américaine, conforme aux attentes, n'inverse pas la trajectoire baissière du Cac 40",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQU1ZKN3JOSlJmeTRYN2kxSk1tUXJ0TGlUbl95b2FsWUxqaTY0c2p1Zk5xSmZBejVjSHRsRXBxanEwbTJTN1lKRlMtdU0yYUpiWkxMZzNhV1dkcDV1WkFwUW5aeHdKMzNFdEwtT1hSelNESVduazJBZmFkWk1VQ1UxMUtQeElfYnE1b3VDTmN3bW9QdjhuUm9pck9qYTk0NDlCT3dTMTJfMGRyMFhDWC1jcVpqamtyYk9DNTJhUXFUZUQzcFhxWkthZkpRUlBrVGlnakFSMVE2S20wOS1JcWNGZTZEMFotZlZZUVNmaGlsWGYwRFRm?oc=5",
+       "source": "Les Echos"
+      },
+      {
+       "titre": "BlackRock’s Rieder Doesn’t See Fed Hike Creating Stress in the System",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-10/fed-hike-won-t-create-stress-in-the-system-rick-rieder-video",
+       "source": "Bloomberg Markets"
+      }
+     ]
+    },
+    {
+     "texte": "Côté résultats, Costco signe un trimestre solide et dit avoir déjà reçu 489 millions de dollars de remboursements de droits de douane, soit 90 % du total attendu ; Broadcom publie de très bons chiffres, les ventes de TSMC bondissent en novembre et Humana vise des profits supérieurs aux attentes.",
+     "articles": [
+      {
+       "titre": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+       "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
        "source": "CNBC Résultats"
+      },
+      {
+       "titre": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+       "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "titre": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+       "source": "Investor's Business Daily"
       },
       {
        "titre": "TSMC’s November sales jump as AI chip demand stays strong",
        "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+       "source": "CNBC Résultats"
+      }
+     ]
+    },
+    {
+     "texte": "Grandes opérations : le Nasdaq lancera au deuxième trimestre 2027 une plateforme d'actions tokenisées, alors que Cboe se lance aussi ; GameStop chute de 13 % après avoir proposé de plus que doubler son nombre d'actions, possiblement pour financer une offre sur eBay ; Diageo confie à Carlsberg la distribution de Guinness sur neuf marchés européens.",
+     "articles": [
+      {
+       "titre": "Nasdaq to launch tokenized stock market in 2027 Q2 amid Wall Street digital trading race",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT3hWR3N0WnBoWkFoNzA1ZmQySnNZWGIwRzlUSEJ4aWtDRW55Y1NTaHVYVlpycUJ1VldlSDFhWXNueVpUZlJrM194NmFTSGNJWnk1ZERqOGtZSTlqUnM5RE9NbHRSUnJmZVctam5ha1BWMG1lem9PLVNmaUhfUEZ0V0xLRkE1a0xaX05STFlpYjBjRERUcVdFTWFFbEVwbzN1Tm5Sb1NyZW9YclU0UE9scVFlWTJrcmQ2TnpWVUN2NmNGZTNVbTNpeERBcDV3SjdRU3c?oc=5",
+       "source": "CoinDesk"
+      },
+      {
+       "titre": "Nasdaq to launch tokenized stock venue in 2027 as Cboe joins the race",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3RtR09mQmxGTXg4emdDNU5qdGNpTzBqbU40YUp6M05aQ2premZmbk9fZUlNZVV2M1hpMFE1SFdmUzJPdjJiSDdOMWlHd0xjelBMN0xRcGc2akdOQTNtVEdQUEpBMXRfWGpobWdTOERmMExNT1RzT1Z1RlRETGZySXR4bGNCanV3aG1RcmRPNEhhc0FjRWV3SkVFUmVpOTFSZkd5V19n?oc=5",
+       "source": "Dealroom"
+      },
+      {
+       "titre": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+       "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "titre": "Diageo confie à Carlsberg la distribution exclusive de Guinness sur neuf marchés européens",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY0NqSXllTWVrUnVCOTFYT0d4WWNTSHRKOGtheHI4Z2h1V0x4WWtZTUhkSmNKclc0YnQ5LXhMMXBIUzZsWVNTRy1icHp1MW14UTJqSmNLMGVWRmRTUE5HVjNJWlRVN0hmNG16NTdORnhXTDRoNFZxYmd1Q21ZdERiRWVlY25Cbi1ra1JTR1pSaHBEU1ZsbWZpNHJpdGR3Mjl2OWdRZFN6OHMwMjFQZ2tpZEU2c1RheFJwZTA2WHFkTk5SSHJCTk5VdUFiUTd6bmRJVjF5bzdQaXVhZ21YTWtjUTFHMGs?oc=5",
+       "source": "Zonebourse Suisse"
+      }
+     ]
+    },
+    {
+     "texte": "Le pétrole recule sur l'espoir d'une désescalade du conflit avec l'Iran, la Chambre des représentants ayant avancé une résolution pour arrêter la guerre alors qu'un shutdown menace ; la Chine reprend ses achats de sorgho américain avant une rencontre attendue entre Trump et Xi au G20.",
+     "articles": [
+      {
+       "titre": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
        "source": "CNBC"
       },
       {
-       "titre": "Nvidia Files Delayed 10-Q Report, Cuts Huang’s Salary to $1",
-       "url": "https://www.bloomberg.com/news/videos/2026-12-10/the-asia-trade-12-10-2026-video",
+       "titre": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+       "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
        "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-       "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "texte": "Les valeurs technologiques américaines restent sous pression avant une Fed qui pourrait relever ses taux, sur fond d'inquiétudes persistantes autour de l'IA. Le CAC 40 progresse malgré tout, tandis que les actions des pays émergents d'Asie montent et que leurs devises reculent face au ton restrictif attendu.",
-     "articles": [
-      {
-       "titre": "La tech américaine reste sous pression avant les comptes de Nvidia et la Fed, le Cac 40, sans états d'âme, progresse",
-       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWEp2YW5RN0JCMFVtWnNNV2RQYmdtaGdWeWJ1MjFKQTI5MEh0NUdqNkFNYWt1YUcyLUEwVkc5ZXc1Rl8tYVFNUzBNQURndldZWmhsOC1oazg2VkR5Ty1fVnItVTZpemQySE9ac2FUWG9XTU1meHlvQi1PSUJSMFBlSmxtc2dDNzRCT2w2amZQS3ljZWRaM0FVWVhKTXJldXp4WjB6cVNkbURaZlRhZ0EwbEdEdHp2b29QSDNfUnJMOW52TTlGdDBxaHJ0WTF0X2JiRTlJTFNkR08zdzZBZG5ZUmlRMVJTdWpYUDZnSkt2b1hybWN3Nnkwa3BKaTlGU1JJY3pIS1A3TW5LbUFIaUk3bA?oc=5",
-       "source": "Les Echos"
-      },
-      {
-       "titre": "Tech stocks under pressure again ahead of likely interest-rate hike from the Fed",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW9tUlFvYlhFdTY4bU5abTloNkxXa0haNXI3YkszRGdiODM5aWFiOHBLSzVzemNPaG5YdVZLZzdpSHhLTzJvSHkwaVpaLTNLQUgyTnp2NEhFclZDenltTXJvcGtucm5wRVhVVDRMZXBTMGxOVl9FRkFHTDl4V0NYSmhpUG42Wnox?oc=5",
-       "source": "Yahoo! Finance Canada"
-      },
-      {
-       "titre": "Global stocks steady ahead of Fed, AI jitters persist",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
-       "source": "Yahoo Finance"
-      },
-      {
-       "titre": "Emerging Asian stocks rise, currencies dip on hawkish Fed outlook",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZRnQtWE5vVG1mSG1QWEo2UWlJMlNUQ21LUkVXY0Q4WUd1b0s0YkwxZWlFNmxFNk5wZkI4M0JQalhLcHpIWVdoVHlUaEF3QTlG?oc=5",
-       "source": "The Edge Malaysia"
-      }
-     ]
-    },
-    {
-     "texte": "La plupart des Bourses du Golfe ont reculé après une attaque des Houthis contre un site emblématique de Riyad, le Tadawul cédant 0,54 %. Aux Émirats, l'autorité des marchés a fait d'une série d'indices FTSE Russell l'indice national de référence ; au Brésil, l'Ibovespa a gagné 1,06 % dans l'attente de votes sur les taux et la fiscalité.",
-     "articles": [
-      {
-       "titre": "Mideast Stocks: Most Gulf markets fall after Houthis attack Riyadh landmark",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmloNWJmcm44bXFZQzk2OV9meTZLSE5iTWstejNQYU9TZjRaaENMSXl2Rnp1VXlxbGtIMDBuRFg5Y3RYQW1fV3N5YTdIVERBUG1SQzQzMUg1T3ZodVpDRW9FSXozckM5S1lpTlNiTVVzYWRlV0xTbjJLSTc4SVpqYTVOUXBXalhLSl9nSlZpVHFDSlJYTFRFRWtTUGJySTA4R0k3Z2FBTG1DOUVHVGdvbGFPSGY4c3M3dmdOSnBiWEg?oc=5",
-       "source": "Zawya"
-      },
-      {
-       "titre": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.54%",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTVYbEkwXzhtU0hfazZoZGlNeGFMX1RSVzNCNzQwLVZIdndveTFzQ1QyUEQ1MWxEbUVfRWFpX3BBaFNWVjYwaXdud05sNU9vZC0wdU5IcEx5NHhUY3FYVDVkTjFTOHI4ejNkT0JKYVZRcFU2M1lGSEJWcnF2d05EY2NNVEo2ek5hVGd5azQ3Q0VXelY0bUk2TnRVUjR3RzFtVGY2dWtudjQzVERoZUlhb2E2dVBoYW5DNWlBa0pFbUlSXzNVeEE?oc=5",
-       "source": "Investing.com"
-      },
-      {
-       "titre": "UAE CMA Names FTSE Russell Series as National Equity Benchmark",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDc2cXdoUzRqdElRRzBjMjZMcXlBb1hLTExPSVJSX01ZLUUzSGlCMnhuNXNQU0NHQWt4OElyS2dUSF8yS2dVcE8ycHQ3RGZEU3FwUjgzUHBJYzVCMVB2S3pCQXpTdDRoZUl1X0Q0UUd3QnJwVkVra1I5X1h1LXJ1WWJxRlQyb1ltWEtaZFIzd2ZnQTQ?oc=5",
-       "source": "Securities.io"
-      },
-      {
-       "titre": "Ibovespa Rises 1.06% as Brazil Awaits Rate and Fiscal Votes",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWdpeUdjVDFmVnctNzYwX1J3NlZFeUdFdFh1a2ltN3lkVEtsVU4zR3VrbVV4YWZKUHNoWVJsLWFHT1FHd056bzNIX2ZSQmhXMm5aZDdYRlE4R2dWc1g5bFZzcFlUOFM4eldKZFRzSFhTX0hXR1pQT2t5SUxFaTVpZU45ejVfeExoRUJWcDhJZDFBVHNKemV6UWRGczMzMTFjX2o1TFFzSGRYRGkzbVFZeTEwRzVBMmZHRzBPVE5xV1VFQlliV0hr?oc=5",
-       "source": "ad-hoc-news.de"
-      }
-     ]
-    },
-    {
-     "texte": "En Europe, la création de l'euro numérique a reçu le feu vert et Christine Lagarde veut rendre les systèmes de la BCE aussi résistants que possible aux menaces de l'IA et du quantique sur le chiffrement. En France, le gouvernement, attaché à un déficit de 5 % du PIB, cherche encore des milliards pour le budget 2027, et des syndicats d'ADP et d'Air France appellent à la grève du 17 au 26 décembre.",
-     "articles": [
-      {
-       "titre": "Feu vert à la création de l’euro numérique, une alternative européenne aux géants américains Visa et Mastercard",
-       "url": "https://www.leparisien.fr/economie/feu-vert-a-la-creation-de-leuro-numerique-une-alternative-europeenne-aux-geants-americains-visa-et-mastercard-10-12-2026-RADBWQ5NCVATJJRMQUN4K3ZGTA.php",
-       "source": "Le Parisien Économie"
-      },
-      {
-       "titre": "Christine Lagarde souhaite que la BCE rende ses systèmes \"aussi résistants que possibles aux menaces\" qui pèsent sur le chiffrement",
-       "url": "https://www.bfmtv.com/economie/entreprises/assurance-banque/christine-lagarde-souhaite-que-la-bce-rende-ses-systemes-aussi-resistants-que-possibles-aux-menaces-qui-pesent-sur-le-chiffrement_AD-202612090521.html",
-       "source": "BFM Business"
-      },
-      {
-       "titre": "Budget 2027 : entre menaces de censure et dégradation de la situation économique, le gouvernement cherche (encore) des milliards",
-       "url": "https://www.liberation.fr/economie/budget-2027-entre-menaces-de-censure-et-degradation-de-la-situation-economique-le-gouvernement-cherche-encore-des-milliards-20261209_37FRHHRXMFCUBA2J65VZ32EATM/",
-       "source": "Libération Économie"
-      },
-      {
-       "titre": "Des syndicats appellent à la grève avant les fêtes de Noël dans les aéroports de Paris et au sein de la compagnie Air France",
-       "url": "https://www.bfmtv.com/economie/entreprises/transports/des-syndicats-appellent-a-la-greve-avant-les-fetes-de-noel-dans-les-aeroports-de-paris-et-au-sein-de-la-compagnie-air-france_AD-202612090495.html",
-       "source": "BFM Business"
-      }
-     ]
-    },
-    {
-     "texte": "Côté entreprises, Lululemon abandonne la chaussure et annonce des ventes en baisse, le projet de fusion SpaceX-Tesla est abandonné faute d'accord, et l'action Petco chute après avoir constaté que l'inflation pousse les propriétaires à espacer les visites chez le vétérinaire. Safran et MBDA ont signé avec le Sud-Coréen Hanwha un protocole d'accord sur la frappe à longue portée.",
-     "articles": [
-      {
-       "titre": "Lululemon says it will exit footwear category, reports declining sales",
-       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-       "source": "CNBC Résultats"
-      },
-      {
-       "titre": "The SpaceX-Tesla Merger Is Off. Is That Good or Bad News for Tesla Investors?",
-       "url": "https://www.fool.com/investing/2026/12/09/the-spacex-tesla-merger-is-off-is-that-good-or-bad-news-for-tesla-investors/?source=iedfolrf0000001",
-       "source": "The Motley Fool"
-      },
-      {
-       "titre": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-       "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "titre": "MBDA et Safran doivent produire les futurs lance-roquettes à longue portée de la France: les deux industriels tricolores vont discuter d'\"interopérabilité\" avec le fabricant sud-coréen Hanwha",
-       "url": "https://www.bfmtv.com/economie/entreprises/defense/mbda-et-safran-vont-produire-les-futurs-lance-roquettes-a-longue-portee-de-la-france-les-deux-industriels-tricolores-vont-discuter-d-interoperabilite-avec-le-fabricant-sud-coreen-hanwha_AV-202612090487.html",
-       "source": "BFM Business"
       }
      ]
     }
    ]
   },
   "science": {
-   "titre": "L'intelligence artificielle s'invite dans la physique mathématique et l'exploration du Système solaire",
+   "titre": "L'astronomie domine, entre une collision Voie lactée–Andromède remise en question et des découvertes aux confins du système solaire.",
    "points": [
     {
-     "texte": "Deux avancées spectaculaires portées par l'IA résolvent en partie le problème du millénaire de Yang-Mills et relancent un pan dormant de la physique mathématique. Une IA a par ailleurs découvert en moins de cinq heures un monde inconnu aux confins du Système solaire.",
+     "texte": "La collision entre la Voie lactée et Andromède, attendue dans 10 milliards d'années, devient moins certaine ; des astronomes décrivent aussi la première « planète qui disparaît », une géante brûlante dont l'orbite est basculée par un voisin invisible.",
      "articles": [
       {
-       "titre": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-       "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-       "source": "Quanta Magazine"
+       "titre": "The Milky Way might not collide with the Andromeda galaxy, after all",
+       "url": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
       },
       {
-       "titre": "Une IA découvre en moins de cinq heures un monde inconnu aux confins du Système solaire",
-       "url": "https://www.futura-sciences.com/sciences/actualites/systeme-solaire-ia-decouvre-moins-cinq-heures-monde-inconnu-confins-systeme-solaire-140024/#xtor%3DRSS-8",
-       "source": "Futura"
+       "titre": "Astronomers discover the first known “disappearing planet”",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+       "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "Des simulations suggèrent que le passage d'ondes sismiques augmente la pression des fluides dans les failles, ce qui expliquerait qu'un grand séisme en déclenche d'autres à des milliers de kilomètres ; un phénomène lointain explique aussi le mystérieux tsunami qui a frappé le Japon en 1700 sans séisme ressenti. De nouvelles simulations publiées dans Nature Astronomy examinent aussi si Vénus aurait pu abriter des océans et la vie pendant des milliards d'années.",
+     "texte": "Après six mois de cartographie, le satellite IMAP de la NASA a repéré d'étranges structures filamenteuses à la limite du système solaire, tandis que la sonde Europa Clipper a photographié la Terre en infrarouge lors d'un survol qui l'accélère vers Jupiter. Les Géminides atteignent leur pic ce week-end.",
      "articles": [
       {
-       "titre": "One earthquake can trigger another thousands of miles away. Now we may know why",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+       "titre": "Astronomers have found something weird at the edge of our solar system",
+       "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      },
+      {
+       "titre": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "On cherchait à savoir depuis des décennies si Vénus aurait pu être une seconde Terre : la réponse est étonnante !",
-       "url": "https://www.futura-sciences.com/sciences/actualites/venus-on-cherchait-savoir-depuis-decennies-si-venus-aurait-pu-etre-seconde-terre-reponse-etonnante-140000/#xtor%3DRSS-8",
-       "source": "Futura"
-      },
-      {
-       "titre": "En 1700, un mystérieux tsunami frappe le Japon sans tremblement de terre ressenti : il faudra trois siècles pour l’expliquer",
-       "url": "https://www.futura-sciences.com/planete/actualites/seisme-1700-mysterieux-tsunami-frappe-japon-tremblement-terre-ressenti-il-faudra-trois-siecles-expliquer-140005/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Chez la souris, des substances libérées par les muscles pendant l'effort et transférées d'un organisme à un autre ouvrent une nouvelle piste thérapeutique contre Alzheimer. En œnologie, les asticots de mouches des fruits favorisent les levures productrices d'alcool dans le jus de raisin.",
-     "articles": [
-      {
-       "titre": "Alzheimer : ce que nos muscles libèrent dans le sang quand nous faisons du sport ouvre une nouvelle piste thérapeutique",
-       "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-ce-nos-muscles-liberent-sang-nous-faisons-sport-ouvre-nouvelle-piste-therapeutique-140020/#xtor%3DRSS-8",
-       "source": "Futura"
-      },
-      {
-       "titre": "Fruit fly maggots may be a vital part of wine-making",
-       "url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "Spectacular Geminid meteor shower will peak in intensity this weekend",
+       "url": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
       }
      ]
     },
     {
-     "texte": "Les requins-marteaux halicornes, dont la population s'est effondrée, sont encore pris par la pêche commerciale même dans les eaux protégées, selon des balises de suivi. Un serpent collecté en 1965 s'avère être une nouvelle espèce de couleuvre jarretière, et des expériences montrent que les dinosaures carnivores tranchaient la chair avec un tiers d'effort en moins en tirant leurs dents vers l'arrière.",
+     "texte": "Un épisode El Niño extrême frappe la faune du Pacifique, avec des plages couvertes de crabes morts au Costa Rica et des milliers d'otaries échouées au Pérou ; d'autres travaux montrent que les baleines à bosse utilisent leurs nageoires comme radiateurs pour éviter la surchauffe.",
      "articles": [
       {
-       "titre": "How tracking tags are helping uncover threats to endangered hammerhead sharks",
-       "url": "https://www.newscientist.com/article/2600676-tracking-sharks-in-the-galapagos-helps-uncover-threats-to-endangered-species/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "Des plages couvertes de crabes morts au Costa Rica, des milliers d’otaries échouées au Pérou : les scientifiques redoutent une crise bien plus vaste",
+       "url": "https://www.futura-sciences.com/planete/actualites/animaux-plages-couvertes-crabes-morts-costa-rica-milliers-otaries-echouees-perou-scientifiques-redoutent-crise-bien-plus-vaste-139875/#xtor%3DRSS-8",
+       "source": "Futura"
+      },
+      {
+       "titre": "Humpback whales use their huge fins as radiators to avoid overheating",
+       "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      }
+     ]
+    },
+    {
+     "texte": "En santé, une étude de long terme sur des personnes âgées associe une mortalité plus élevée aux cas où l'IMC et le tour de taille évoluent en sens opposés ; une autre explore 3 000 ans d'histoire du sommeil et ses mythes.",
+     "articles": [
+      {
+       "titre": "BMI and waist size changing in opposite directions may be a red flag",
+       "url": "https://www.newscientist.com/article/2603401-bmi-and-waist-size-changing-in-opposite-directions-may-be-a-red-flag/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
       },
       {
-       "titre": "Mysterious snake collected in 1965 turns out to be an entirely new species",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-       "source": "ScienceDaily"
-      },
-      {
-       "titre": "Meat-eating dinosaurs may have eaten very differently than we thought",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+       "titre": "Our obsession with perfect sleep may be what’s keeping us awake",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
        "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "En Arizona, des canons de bronze abandonnés par des conquistadors vers 1540 sont les plus anciennes armes à feu jamais retrouvées aux États-Unis.",
+     "texte": "Des chercheurs britanniques ont examiné au laser deux blocs de marbre du Colisée exhumés en 1813 et soupçonnent qu'ils portaient le nom d'un empereur que Rome voulait effacer ; une startup américaine conçoit avec une filiale de BMW un fauteuil roulant capable de monter les escaliers.",
      "articles": [
       {
-       "titre": "Abandonnés par des conquistadors vers 1540, ces canons de bronze sont les plus anciennes armes à feu jamais retrouvées aux États-Unis",
-       "url": "https://www.futura-sciences.com/sciences/actualites/histoire-abandonnes-conquistadors-vers-1540-ces-canons-bronze-sont-plus-anciennes-armes-feu-jamais-retrouvees-etats-unis-prf21-139725/#xtor%3DRSS-8",
+       "titre": "En 1813, deux blocs de marbre sont exhumés du Colisée : plus de 200 ans après, des chercheurs soupçonnent qu’ils portaient le nom d’un empereur que Rome voulait effacer",
+       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-1813-deux-blocs-marbre-sont-exhumes-colisee-plus-200-ans-apres-chercheurs-soupconnent-quils-portaient-nom-empereur-rome-voulait-effacer-139945/#xtor%3DRSS-8",
+       "source": "Futura"
+      },
+      {
+       "titre": "Il peut monter les escaliers, rouler à près de 40 km/h et redresser son utilisateur : voici le fauteuil roulant imaginé avec BMW",
+       "url": "https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
@@ -218,74 +213,74 @@
    ]
   },
   "spatial": {
-   "titre": "SpaceX enchaîne lancement militaire et préparatifs de Starship en Floride pendant que la base lunaire de la NASA s'internationalise",
+   "titre": "Amazon réserve au moins 70 lancements sur la future fusée Terran R de Relativity Space.",
    "points": [
     {
-     "texte": "SpaceX lance pour le National Reconnaissance Office la mission classifiée NROL-53, une Falcon 9 visant une orbite rétrograde depuis Vandenberg. L'entreprise a aussi expédié un booster Super Heavy en Floride avant le premier lancement de Starship depuis la Space Coast, visé pour janvier 2027.",
+     "texte": "Amazon a réservé au moins 70 lancements sur la Terran R, encore jamais lancée, dont 28 commandés fermement ; Relativity Space commencera à lancer des satellites Amazon Leo en 2028 et prévoit un second pas de tir à Cap Canaveral grâce à une autorisation de la Space Force.",
      "articles": [
+      {
+       "titre": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+       "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+       "source": "Spaceflight Now"
+      },
+      {
+       "titre": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+       "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+       "source": "NASASpaceflight"
+      }
+     ]
+    },
+    {
+     "texte": "SpaceX vise plus de 10 000 lancements de Starship par an d'ici 2030 et assure que cette cadence ne gênera pas le trafic aérien ; une Falcon 9 doit lancer depuis Vandenberg la mission classifiée NROL-53 pour le National Reconnaissance Office, sur une orbite rétrograde rarement utilisée.",
+     "articles": [
+      {
+       "titre": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+       "source": "Space.com"
+      },
       {
        "titre": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
        "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
        "source": "Spaceflight Now"
-      },
-      {
-       "titre": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
-       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
-       "source": "Space.com"
       }
      ]
     },
     {
-     "texte": "L'Agence spatiale italienne construira un module d'habitation pour la base lunaire de la NASA en échange de places d'astronautes, tandis que l'ESA réexamine ses engagements passés sur Gateway.",
+     "texte": "La Space Force engage une nouvelle phase de réformes visant ses règles budgétaires et d'achat, en déléguant l'autorité sur les exigences techniques et en demandant plus de flexibilité au Congrès.",
      "articles": [
       {
-       "titre": "NASA taps Italian Space Agency to build Moon Base habitat module",
-       "url": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
-       "source": "Space.com"
-      }
-     ]
-    },
-    {
-     "texte": "L'association californienne BioAstra a réservé le premier siège pour un futur vol de longue durée vers la station commerciale Starlab. AnySignal lance l'AstroModem S1, une radio reconfigurable compatible avec les communications commerciales et les formes d'onde militaires sécurisées.",
-     "articles": [
-      {
-       "titre": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-       "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-       "source": "Spaceflight Now"
-      },
-      {
-       "titre": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-       "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+       "titre": "Space Force targets budget and procurement rules in next phase of reforms",
+       "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
        "source": "SpaceNews"
       }
      ]
     },
     {
-     "texte": "Gaia a repéré des milliers d'exoplanètes potentielles, et sur Mars, Perseverance continue d'étudier les stries découvertes en mars sur de petits grains de l'affleurement « Arathusa ».",
+     "texte": "Observation de la Terre : la NASA montre les cyclones Kaani et Bertrand tournant en miroir de part et d'autre de l'équateur dans l'océan Indien, et des cartes satellitaires des nappes phréatiques révèlent que les pluies d'automne ont vite inversé la sécheresse dans une grande partie du Sud-Ouest américain.",
      "articles": [
       {
-       "titre": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-       "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+       "titre": "Twin Cyclones, Opposite Spin",
+       "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
        "source": "NASA"
       },
       {
-       "titre": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-       "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+       "titre": "A Wet Turnaround for the Four Corners",
+       "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
        "source": "NASA"
       }
      ]
     },
     {
-     "texte": "Les satellites de la NASA montrent que les pluies d'automne ont rapidement inversé la sécheresse dans une grande partie du Sud-Ouest américain, et ses chercheurs traquent dans les données des incendies plus petits et plus discrets en Amazonie.",
+     "texte": "Une galaxie lointaine a cessé de former des étoiles bien avant l'heure alors qu'elle disposait encore de matière abondante ; la NASA indique par ailleurs que plus de 1 000 bénévoles de ses projets scientifiques ont cosigné des articles de recherche.",
      "articles": [
       {
-       "titre": "A Wet Turnaround for the Four Corners",
-       "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-       "source": "NASA"
+       "titre": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
+       "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
+       "source": "Space.com"
       },
       {
-       "titre": "Hunting for Hidden Fires in the Amazon",
-       "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+       "titre": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+       "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
        "source": "NASA"
       }
      ]
@@ -293,105 +288,115 @@
    ]
   },
   "hotellerie": {
-   "titre": "Accor remanie sa direction et les grandes cessions hôtelières se multiplient, du Four Seasons aux îles grecques",
+   "titre": "Accor réorganise sa direction autour de trois directeurs généraux adjoints avant le départ de Sébastien Bazin.",
    "points": [
     {
-     "texte": "Accor promeut trois directeurs généraux adjoints : Alix Boulnois garde la distribution, les ventes, ALL Accor et l'informatique des hôtels, et Gaurav Bhushan, jusqu'ici à la tête d'Ennismore, prend la division Luxe & Lifestyle. Coline Pont, directrice du développement durable, succède à Maud Bailly à la tête de Sofitel, MGallery et Emblems.",
+     "texte": "Accor nomme Maud Bailly, Gaurav Bhushan et Alix Boulnois directeurs généraux adjoints aux côtés de Jean-Jacques Morin, ainsi qu'un nouveau directeur financier ; Alix Boulnois garde la distribution, les ventes, ALL Accor et l'informatique, Caroline Tissot ajoute la RSE aux achats, et le groupe lance un rachat d'actions de 250 M€.",
      "articles": [
+      {
+       "titre": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
+       "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/",
+       "source": "Hotel Dive"
+      },
       {
        "titre": "Alix Boulnois nommée directrice générale adjointe d'Accor, en charge du commercial, du digital et de la tech",
        "url": "https://hospitality-on.com/fr/hotellerie/alix-boulnois-nommee-directrice-generale-adjointe-daccor-en-charge-du-commercial-du",
        "source": "Hospitality ON"
       },
       {
-       "titre": "Nommé directeur général adjoint d'Accor, Gaurav Bhushan prend la tête de la division Luxe & Lifestyle",
-       "url": "https://hospitality-on.com/fr/nomination/nomme-directeur-general-adjoint-daccor-gaurav-bhushan-prend-la-tete-de-la-division-luxe",
+       "titre": "Accor étend au développement durable le périmètre de Caroline Tissot, directrice générale des achats",
+       "url": "https://hospitality-on.com/fr/hotellerie/accor-etend-au-developpement-durable-le-perimetre-de-caroline-tissot-directrice-generale",
        "source": "Hospitality ON"
       },
       {
-       "titre": "Coline Pont succède à Maud Bailly à la tête de Sofitel, MGallery & Emblems",
-       "url": "https://hospitality-on.com/fr/hotellerie/coline-pont-succede-maud-bailly-la-tete-de-sofitel-mgallery-emblems",
-       "source": "Hospitality ON"
+       "titre": "Accor lance un rachat d’actions de 250 M€ après Essendi",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wQmlUTk41TENTZXlHeENIaUdzQ1lzWVh2TDNsU2lHcGNmTDlGOWZqd0EzX0t3QUgwdUFzYUhHcVZJck5KSXNQek5fSllyTW5HeldCSS1xRVI2eUxnTHNnYnI5bHJRekpoaGtXSURkLXI4RC1rVGFVejBR?oc=5",
+       "source": "business-times.fr"
       }
      ]
     },
     {
-     "texte": "Kingdom Holding cède une participation de 470 millions de dollars dans Four Seasons au véhicule de Bill Gates, Cascade. Premia a finalisé l'acquisition de quatre hôtels à Rhodes et Kos pour 233,8 millions d'euros, un milliardaire taïwanais signe un accord hôtelier de 160 millions de dollars, et les voco et Hotel Indigo Brisbane City Centre ont été vendus.",
+     "texte": "Transactions en Europe : Catalonia Hotels rachète à Deka Immobilien les murs du Vondel Hotel à Amsterdam, Premia Real Estate finalise l'achat de trois hôtels à Rhodes et Kos pour 233,8 M€, Barceló prend les 70 % qui lui manquaient dans l'Hôtel Canfranc Estación et le groupe dijonnais Central 1928 rachète le château de Pommard.",
      "articles": [
       {
-       "titre": "Saudi Arabia’s Kingdom Holding sells Four Seasons stake to Gates vehicle for $470mn",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0dVckN0b2tmU1E1TEctWDdaNnlZRjIwQUdubHFlOS1IUXJSYTRUSjN6T0UyVDR5Q21fMDgzYmhXMGx5ZEZxOWpZQTNjSDNKMHdrUmVyU0FISGEyNWtYcWxFZlNlZ3QyRnhvTmNqaUpRTTRnUkdWYzVuSHVNZFcyUUhZWTN0UDJ3V3RVakRTWDhGUGxPcjZDYllnaXo5dXJZcEM3LXctM09rY2d0b2hR?oc=5",
-       "source": "IntelliNews"
+       "titre": "Pays-Bas | Catalonia Hotels rachète à Deka Immobilien les murs du Vondel Hotel à Amsterdam",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR25adlloQ3hDaHNLcTN2TGEyWFVOU0lfazUwbnI0ZUlEYVVtOWFsZ1ZtTnluVkc3U2xURmNQU0hrU1FDMC1Yd2l1dG5GSnhsLXRCOHluYlBKV0dqWFdrNXlIVGd6ZmFIajVKQ3FsZzJmVnRVZXYycV9KRkFRcmlQdmFOZ3E3Uk0?oc=5",
+       "source": "La Tribune de l'Hôtellerie"
       },
       {
-       "titre": "Premia: The acquisition of 4 hotels in Rhodes and Kos for 233.8 million euros has been completed.",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUm90WTBhaUlrMTFSMVQyTWk0RWp2WWZYOGtjWG1ZNFJfRGhybTdmeElNX2NPUmNFcFlZZ2FJLS10MmgwdC1ESXBEX2NCSXFxRUhFYzlROVFLRVFmczgxaFpFZ3E1SlBIdzU4SmRCSm5GSFJaLUJVUGgzendfOUZ4eTY3V2lrWEZMTlB6b1ZXVHlwakstUnZTY2d2UFVoY1JmQ3pEMFczXzB5RmxFTjVRZDBMdWR1MDlC?oc=5",
-       "source": "Δημοκρατική της Ρόδου"
+       "titre": "Premia Real Estate completes EUR 233.8 million acquisition of three hotels in Rhodes and Kos",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVm1yWG9NYmtwbGVpSjFyS1B3b3NBOFBJdXNhOFUwNEVyNHEwWWhadlBNcjVpMnltLURIUjV2MzdTQVlIeUJfUVYtOEg5blNqVWJyM0RkUGM3bjVOSVNwNU5KcEJzcmZuR1BxREotNnNnY085RUlpMnliUmxwSjZNTTZOU0s5aDF0V2UyN01VMzZiLWR1a3p2aC1BM3lFbzNiTFplOVdNOE9XOTl2VEY4TGhvWVcybGRteW9ncnpoejFhUHNrM1ZBOG1EbnNnMmN5T1pTUG9LckZTY1Ri?oc=5",
+       "source": "PropNewsTime"
       },
       {
-       "titre": "Taiwanese billionaire buys into Olympics fever with $160m hotels deal",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRVphcG5felRVODhfcXVtM1VyUjg5TGw3ekpyNjhtanlVQ084bkRNUkNFU0lUQ3RnUzVOUjFndmdiVGI5UkRtOXcybVdLU0s3Vy1fTElPd1dnaVRhM2Vfal9ycmgtTTkxN2l0dlRobENaTnFqOHdlR2RvU3BSaTZoMU9QNUo3QnBlUHBScENoM3M4ZmwxMkFaZUVwRjZSdVcyLUV0QzR4YUExa20waV9qZHc4M2lZTENoMUYxVlNsdkh4dw?oc=5",
-       "source": "AFR"
-      },
-      {
-       "titre": "voco and Hotel Indigo Brisbane City Centre sold - JLL",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2NhaHI5NjJtQm9jelBfNHNFZDFIeC0zNGJrcGp5TTRaNXBHUU1VRDZqTEQ0YlhoQ0poWFRjRnhXNFJBdW0zNWltaGxCMkg0WnpuQlVkaG8tQXA4Zk42YWVUZkJXU3ZvekcxWHhCXzItbTQxbVZCX3dFSXJGS2lTenU5cF9qdVp0VzJZd3lhOVUyOXFwLW9HRm9aRnd0SWs1ZXptSzhQamlGY2VIUGIyeVNPUzRhelFYMndNRWktYUFNdw?oc=5",
-       "source": "The Hotel Conversation"
-      }
-     ]
-    },
-    {
-     "texte": "En Europe, Catalonia Hotels & Resorts rachète pour 33 millions d'euros le bâtiment de son hôtel Vondel à Amsterdam, Leonardo Hotels reprend l'ancien Renaissance Paris La Défense et le groupe dijonnais Central 1928 rachète le château de Pommard ; Modon Holding cède par ailleurs ses actifs hôteliers de Rabat.",
-     "articles": [
-      {
-       "titre": "Catalogne Hôtels & Resorts acquiert pour 33 millions le bâtiment de son hôtel Catalonia Vondel Amsterdam",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRktsQTdQNUZhY3pkdVNBNEUyY1VxTEpVSjJKeHh4WFhPSFlvUzB6VVUxaUZ6RGtXYlZVMUpvZ0tueDJ2dHBKcjJzaEZiQi1mSHRXWEhWU2pzNTU5b2Y0RzloejFPRkJMbkFEb2NGcVU3akpwR1BPclhVaEdXYkFLRUNDRUdUNWo2emFXYkY5LWYzZzVsQkU3RDUyd1J6MC1LbXpjb3Q4MDR6dkM0TWJBOVFQdFg3NlB4M1ZKb0pTM2dES2p5Z2ZzcjZIY2hiM0FqWllpWkVhONIB3AFBVV95cUxObHdUSWpqTTladXlaUmRob3FucEIxcVBaUkdZZTZZUmN3cGo2andhUUxjUnZkaXdxa3M4RzdyZ1NGTlBsenNSU3J0elNyRzNYaFVJcUgyNDNtT2g4dXROeEIzbzdySUxfay14WGlpSjZmU2UxS3ZLWWF0VEYyQmhrUnhlWER2RlJwcW5FdTlveWxIeEFaM0VHN0dDR1VqQ1dIU0Fialo4bkF0eURQamQ5VmhhZEt3Q1pDX3lvVU12NEtWX3dhMlBlX2RlWTFaVlIzVVFSNDFNMUFmZGpl?oc=5",
+       "titre": "Barceló achète les 70 % qui lui manquaient et contrôle l’activité de l’Hôtel Canfranc Estación",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY04zdnE1UG90QVFXUFZNZ0ttSEN1UjJIUG1lT2FzdVhPTTBBUl8yYmpjMlhMNTlYUmtfUFhkYmRKWnV4SDNMRld5NWFDUl96ckdaTW9rOVdrbGRZcXpvV2lYVWVSa2drLU5oOFN5OFdtSzNFOXJicmRDNUtKa2hhMTMtZ2hRV05zOG8wUjYzRFprZVVEUHZuMFN5TFBNdk80N2Z6X2VTNy04WGJ0a3FaN2ptRlpiMG1Sd09DYld6SG1VeDdQQ2c1elN30gHPAUFVX3lxTE5vZmk3Q295czNkVXZXbDJQVXRyc1dsMklkNFlfQ0FJUERIeGQ3VzUxZHpxN1JzWGlCZ2tRREVIbl9SNHgzV2NtUW9kTEx6X0h5ckQyT3ZyRG02TVE2Qkd5ZkRRd2dxVWtXbzZIV2FfZFhKTWI3QWVVSEdtTDVxNlZwNFlSVGFKcmJBSmwxV1FqeEw0bmxXN2NuX195SFFaWlhqZ1VKNWh4eFlVSElQVUdoeU5vcWFaUVVPNFFJR1dVS083U3FkN2NjeWdPSERIVQ?oc=5",
        "source": "Demócrata"
-      },
-      {
-       "titre": "Leonardo Hotels reprend l'ancien Renaissance Paris La Défense",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVk1TVVlzYjJ2R2F1aWloOE9tUlZqaWp0ZGppdGctZ2pfRTJtNFlYTmMtREgwWHBzdVNCMGJoUktKLTFRQ05XaUpmRU5QcV9lamc4Q21vUVJTa2xNMmluVjQxMm40Ung2R2xUc0NQb3BBUDU1STBSV1MzVzlzZ1VRWXBXa3pZUHYwd0Jpb2h2cmw3MzlFU0tubmtuX01pMHRKa1MyNExJWW15UQ?oc=5",
-       "source": "L'Echo touristique"
       },
       {
        "titre": "France | Le groupe hôtelier dijonnais Central 1928 (famille Jacquier) rachète le château de Pommard",
        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQckNDVmdiWHBzOXdIbnFHTXFQeUlMb3ZQRDFPU1JaZmdqLXIyUXVzMnNBeFBQM1ltWnRRbnNVbnZUS2g5Z2JRSV85Rm5yb2RucGJ0bmVoLXJWYXI0c2J3blNxbGlaYi1TZW9jUlQ3a3JRQ3VMTzJfaDdqTUpPVzBsTw?oc=5",
        "source": "La Tribune de l'Hôtellerie"
-      },
-      {
-       "titre": "Modon Holding sells Rabat hotel assets",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc3VGN2lEeUhtVDZsZDFOamZPZXhDNS04QldUNmQxZ3QycFFJdnlNSEg5cEQxdVBDTGNnZDZ0TVM0Q09fN0Zyd2dIb3hNQWh4M0ttWXVKaXFyNllHd0V3cndCTnBzVTVlS1pfZ25xNGNqZldoSWRTRTJ5X2JsUUtQaFRqdXZpNUlqdGpRWA?oc=5",
-       "source": "africabusinessplus.com"
       }
      ]
     },
     {
-     "texte": "Dans la technologie et la distribution, Amadeus serait en négociation exclusive pour racheter IDeaS, leader du revenue management, sans confirmation officielle ni démenti. HotelRunner a obtenu le statut Seamless Experience de Booking.com, qui permet aux hôtels partenaires de gérer tarifs et réservations sans quitter sa plateforme.",
+     "texte": "Ailleurs, l'Atlantic Palace d'Agadir est cédé pour 352,5 MDH, Chatham Lodging vend son hôtel de Dedham pour 11,4 M$, Gap Hotels acquiert le DoubleTree by Hilton de Baton Rouge et Stonegate cède Be At One à Epic Hospitality Group.",
      "articles": [
       {
-       "titre": "Amadeus en négociation exclusive pour racheter IDeaS, le leader du Revenue Management",
-       "url": "https://hospitality-on.com/fr/fusionacquisition/amadeus-en-negociation-exclusive-pour-racheter-ideas-le-leader-du-revenue",
+       "titre": "Atlantic Palace d’Agadir : les héritiers de Lalla Malika ont cédé l’hôtel-casino pour 352,5 MDH",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEd1QWxJeDJBTGN2VzZBOXhSTmI0WmJhZ25EN1BCV0lkeXRfVV92SENJSDltMVR6OWhMVkZ4WENLZ2stZHpsX2lfbTB3a29wTGhxdFFjVVEyRUc2aUgxeE8wUFFkRzZ5Ri1FWm9HbWdjQUJaUHg5b05IN0NzakpYVVUxcDdSWUNyV2JqLTJ3QUpTbzhGeHhPalpLVk5EYy1jSVp0LWFMSl9Md1g3RzRTZDhGczFxUQ?oc=5",
+       "source": "Le Desk"
+      },
+      {
+       "titre": "Chatham Lodging sells Dedham hotel for $11.4M By Investing.com",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDJpODJIYk1SZExUOWFtZG9QcklVZ051ZGtGRHI2anVvOXhJNk1DX0Jkdk51cXRXaUZsaTJzSVY3UjVBdHd0VU42b3JzdjJYUG5RRkZ1MW5TMXRTY0Q5WEZiaDZsbFpRZjZGUUpBSFVGSGlWVkNxVGp1a3ZUcGh6bTZnYmNoMzhmWXYtWE9zUWh6NDcwX3l2UTBJNG4wdkNmQ0VVNEpfWQ?oc=5",
+       "source": "Investing.com India"
+      },
+      {
+       "titre": "News | Gap Hotels acquires DoubleTree by Hilton Hotel Baton Rouge",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUThMUnRVb3RoWEkwaEhueFVTN3ptRFpUTWk3b1R2NVVXTlFWWEJROVZhaVV6MDN5MnMzQWRBZW9FM0FBa1dIZ2htLXQtRzFHSFN5RWFwMHppUjNvLVRQNmNXbXpEOU9BQUQtMmxzYXRobWdJd0x1eko3djNmaVowLTBiYmZPV1V3RWU1N1FpbWNmYzQ3enVqeE1DRlVURFd3clE?oc=5",
+       "source": "CoStar"
+      },
+      {
+       "titre": "Stonegate offloads Be At One to Epic Hospitality Group",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmFhdVZOUzI4dmRuYkFrYlZnZHZQMFdKQmY5ejhYVW5kUVBIRlJxeC1TRmtOSFNGODl1OERpNXlYcnRQZXJrTjlZSzhPbE4zdU9SZWpTUDhaSWdnMFFtN2NfcU8yR2NySkwzMkxaZGFzM0NBN2VfWDluaEhLbUt1OGlKXzdka0xzTmxPZm1CVQ?oc=5",
+       "source": "The Caterer"
+      }
+     ]
+    },
+    {
+     "texte": "Distribution et technologie : Vrbo suit Airbnb en limitant les tâches de départ et les pénalités imposées aux voyageurs, et Septeo défend une plateforme unique et souveraine regroupant gestion hôtelière et revenue management.",
+     "articles": [
+      {
+       "titre": "Vrbo Follows Airbnb With Limits on Checkout Chores and Guest Penalties",
+       "url": "https://skift.com/2026/12/10/vrbo-follows-airbnb-with-limits-on-checkout-chores-and-guest-penalties/",
+       "source": "Skift"
+      },
+      {
+       "titre": "Septeo : « Tout concentrer dans une seule plateforme, contrôlée, maîtrisée et souveraine »",
+       "url": "https://hospitality-on.com/fr/hotellerie/septeo-tout-concentrer-dans-une-seule-plateforme-controlee-maitrisee-et-souveraine",
        "source": "Hospitality ON"
-      },
-      {
-       "titre": "HotelRunner Earns Booking.com Seamless Experience Status",
-       "url": "https://www.hospitalitynet.org/news/4135943/hotelrunner-earns-bookingcom-seamless-experience-status",
-       "source": "Hospitality Net"
       }
      ]
     },
     {
-     "texte": "Selon la GBTA, le voyage d'affaires termine 2026 plus fort que prévu et devrait croître en 2027, malgré des risques extérieurs. Dans le Golfe, la plupart des hôtels d'ultra-luxe ne rentabilisent jamais leur coût de construction et servent plutôt à valoriser les résidences de marque qui les entourent.",
+     "texte": "Chiffres et tendances : selon un sondage de l'AHLA, 56 % des adultes américains voyageraient moins pendant les fêtes en cas de shutdown en décembre ; les acteurs du Golfe abordent 2027 avec optimisme après une année 2026 marquée par la guerre, et Belmond détaille son programme 2027 d'hôtels et de trains.",
      "articles": [
       {
-       "titre": "Global business travel growth expected in 2027, but ‘external risks’ remain: GBTA",
-       "url": "https://www.hoteldive.com/news/global-business-travel-growth-outlook-2027-gbta/876794/",
+       "titre": "Looming government shutdown could impact holiday travel",
+       "url": "https://www.hoteldive.com/news/government-shutdown-holiday-travel-hotel-impact/876900/",
        "source": "Hotel Dive"
       },
       {
-       "titre": "Why the Gulf Keeps Building Ultra-Luxury Hotels That Don’t Pay",
-       "url": "https://skift.com/2026/12/09/why-the-gulf-keeps-building-ultra-luxury-hotels-that-dont-pay/",
+       "titre": "Skift Global Forum East 2026: The Gulf’s Next Growth Cycle Is Taking Shape",
+       "url": "https://skift.com/2026/12/10/skift-global-forum-east-2026-the-gulfs-next-growth-cycle-is-taking-shape/",
        "source": "Skift"
+      },
+      {
+       "titre": "Belmond Unveils Its 2027 Vision for Slow Luxury, Setting the Standard for How Legends Are Reimagined",
+       "url": "https://www.hospitalitynet.org/news/4135988/belmond-unveils-its-2027-vision-for-slow-luxury-setting-the-standard-for-how-legends-are-reimagined",
+       "source": "Hospitality Net"
       }
      ]
     }
