@@ -1,26 +1,15 @@
 {
- "generated_at": "2026-12-10T14:29:54Z",
+ "generated_at": "2026-12-11T06:16:24Z",
  "launches": [
   {
-   "name": "Long March 4B | Yaogan 56-22 to 27",
-   "net": "2026-12-09T23:27:00Z",
+   "name": "Long March 4B | Gaofen 7-02",
+   "net": "2026-12-11T03:11:00Z",
    "status": "Success",
    "status_label": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
-  },
-  {
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-11T03:10:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
-   "provider": "China Aerospace Science and Technology Corporation",
    "pad": "Launch Complex 9",
    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-   "mission_type": "Unknown",
+   "mission_type": "Earth Science",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
   },
   {
@@ -35,17 +24,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg"
   },
   {
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-11T13:15:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
-   "provider": "Rocket Lab",
-   "pad": "Unknown Pad",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "mission_type": "Earth Science",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
-  },
-  {
    "name": "Falcon 9 Block 5 | NROL-53",
    "net": "2026-12-11T14:00:00Z",
    "status": "Go",
@@ -57,8 +35,19 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
   },
   {
+   "name": "Electron | BlackSky Gen-3 6",
+   "net": "2026-12-12T12:45:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "Rocket Lab",
+   "pad": "Unknown Pad",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "mission_type": "Earth Science",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+  },
+  {
    "name": "Falcon 9 Block 5 | USSF-321",
-   "net": "2026-12-13T00:20:00Z",
+   "net": "2026-12-14T00:11:00Z",
    "status": "Go",
    "status_label": "Go for Launch",
    "provider": "SpaceX",
@@ -88,6 +77,17 @@
    "location": "Wallops Flight Facility, Virginia, USA",
    "mission_type": "Government/Top Secret",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+  },
+  {
+   "name": "Kinetica 1 | Unknown Payload",
+   "net": "2026-12-15T03:15:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "CAS Space",
+   "pad": "Yellow Sea (launch location 6)",
+   "location": "Haiyang Oriental Spaceport",
+   "mission_type": "Unknown",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png"
   }
  ]
 }
