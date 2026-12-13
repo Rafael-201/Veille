@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:18:22Z",
+ "generated_at": "2026-12-13T13:29:54Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -59,7 +59,7 @@
    "change_pct": -0.74,
    "month_pct": -4.97,
    "date": "2026-12-11",
-   "currency": null
+   "currency": "EUR"
   },
   {
    "symbol": "^FCHI",
@@ -95,10 +95,10 @@
    "symbol": "^TASI.SR",
    "name": "Tadawul (TASI)",
    "region": "moyen-orient",
-   "last": 10145.93,
-   "change_pct": 0.18,
-   "month_pct": 0.18,
-   "date": "2026-12-10",
+   "last": 10110.56,
+   "change_pct": -0.35,
+   "month_pct": -0.35,
+   "date": "2026-12-13",
    "currency": "SAR"
   },
   {
@@ -145,10 +145,10 @@
    "symbol": "^CASE30",
    "name": "EGX 30",
    "region": "afrique",
-   "last": 50725.2,
-   "change_pct": -0.44,
-   "month_pct": -0.44,
-   "date": "2026-12-10",
+   "last": 50116.5,
+   "change_pct": -1.63,
+   "month_pct": -1.63,
+   "date": "2026-12-13",
    "currency": "EGP"
   }
  ]
