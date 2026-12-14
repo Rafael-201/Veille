@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:27:24Z",
+ "generated_at": "2026-12-14T07:29:09Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -95,7 +95,7 @@
    "symbol": "^TASI.SR",
    "name": "Tadawul (TASI)",
    "region": "moyen-orient",
-   "last": 10084.29,
+   "last": 10084.39,
    "change_pct": -0.26,
    "month_pct": -0.26,
    "date": "2026-12-14",
@@ -115,8 +115,8 @@
    "symbol": "^HSI",
    "name": "Hang Seng",
    "region": "asie",
-   "last": 22356.51,
-   "change_pct": 0.58,
+   "last": 22357.59,
+   "change_pct": 0.59,
    "month_pct": -5.42,
    "date": "2026-12-14",
    "currency": "HKD"
@@ -135,9 +135,9 @@
    "symbol": "^J203.JO",
    "name": "JSE All Share",
    "region": "afrique",
-   "last": 109330.19,
-   "change_pct": 0.59,
-   "month_pct": -2.72,
+   "last": 109382.0,
+   "change_pct": 0.64,
+   "month_pct": -2.67,
    "date": "2026-12-14",
    "currency": "ZAR"
   },

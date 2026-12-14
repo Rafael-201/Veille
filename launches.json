@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:27:24Z",
+ "generated_at": "2026-12-14T07:29:08Z",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -15,8 +15,8 @@
   {
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "net": "2026-12-14T07:25:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "status": "In Flight",
+   "status_label": "Launch in Flight",
    "provider": "China Aerospace Science and Technology Corporation",
    "pad": "Commercial LC-2",
    "location": "Wenchang Space Launch Site, People's Republic of China",
