@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:29:08Z",
+ "generated_at": "2026-12-14T14:10:56Z",
  "sources": [
   {
    "name": "CNBC",
@@ -29,7 +29,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 64
+   "archived": 67
   },
   {
    "name": "Les Echos",
@@ -39,7 +39,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 43
+   "archived": 41
   },
   {
    "name": "BFM Business",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 75
+   "archived": 76
   },
   {
    "name": "Nature",
@@ -109,7 +109,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 62
+   "archived": 65
   },
   {
    "name": "ScienceDaily",
@@ -119,7 +119,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 75
+   "archived": 78
   },
   {
    "name": "Quanta Magazine",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 59
+   "archived": 61
   },
   {
    "name": "Futura",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 88
+   "archived": 90
   },
   {
    "name": "SpaceNews",
@@ -166,9 +166,9 @@
    "cat": "spatial",
    "topic": null,
    "url": "https://www.nasaspaceflight.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 28
   },
   {
@@ -189,7 +189,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 88
+   "archived": 89
   },
   {
    "name": "ESA",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 62
+   "archived": 64
   },
   {
    "name": "Hotel Dive",
@@ -239,7 +239,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 61
+   "archived": 64
   },
   {
    "name": "Skift",
@@ -249,7 +249,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 60
+   "archived": 61
   },
   {
    "name": "Transactions · Amérique du Nord",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 51
+   "archived": 50
   },
   {
    "name": "Transactions · Amérique latine",
@@ -267,7 +267,7 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Mexico+OR+Brazil+OR+Caribbean+OR+%22Latin+America%22+OR+Colombia+OR+Chile+OR+Argentina+OR+Peru+OR+%22Costa+Rica%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null,
    "archived": 25
   },
@@ -289,7 +289,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 52
+   "archived": 53
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -299,16 +299,16 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 32
+   "archived": 31
   },
   {
    "name": "Transactions · Asie-Pacifique",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Japan+OR+China+OR+Singapore+OR+India+OR+Thailand+OR+Australia+OR+Vietnam+OR+Indonesia+OR+Bali+OR+Maldives+OR+%22Hong+Kong%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "archived": 0
   },
   {
@@ -319,7 +319,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 31
+   "archived": 32
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -329,7 +329,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 17
+   "archived": 18
   },
   {
    "name": "Marchés · Amérique du Nord",
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 73
+   "archived": 74
   },
   {
    "name": "Marchés · Europe",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 86
+   "archived": 84
   },
   {
    "name": "Marchés · Europe (FR)",

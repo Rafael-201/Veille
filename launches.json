@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:29:08Z",
+ "generated_at": "2026-12-14T14:10:57Z",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -13,10 +13,10 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
   },
   {
-   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "name": "Long March 12 | SatNet LEO Group 31",
    "net": "2026-12-14T07:25:00Z",
-   "status": "In Flight",
-   "status_label": "Launch in Flight",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "pad": "Commercial LC-2",
    "location": "Wenchang Space Launch Site, People's Republic of China",
@@ -24,10 +24,10 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
   },
   {
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-14T12:15:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+   "net": "2026-12-14T12:34:00Z",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "Rocket Lab",
    "pad": "Unknown Pad",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -79,15 +79,15 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg"
   },
   {
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T08:53:00Z",
+   "name": "Long March 6A | Unknown Payload",
+   "net": "2026-12-18T17:10:00Z",
    "status": "Go",
    "status_label": "Go for Launch",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "mission_type": "Communications",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Launch Complex 9A",
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "mission_type": "Unknown",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg"
   }
  ]
 }
