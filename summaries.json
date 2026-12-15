@@ -1,201 +1,211 @@
 {
- "generated_at": "2026-12-14T07:28:45Z",
+ "generated_at": "2026-12-15T06:17:34Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Semaine des banques centrales : les marchés mondiaux prudents après une tempête sur les actions, le crédit et les matières premières",
+   "titre": "Rechute des marchés asiatiques : le Kospi plonge de plus de 4 %, entre craintes de hausse des taux de la Fed et doutes sur l'IA",
    "points": [
     {
-     "texte": "Les banques centrales dominent l'agenda : la hausse d'un quart de point des taux de la BCE jeudi semble acquise pour finir 2026, la Banque d'Angleterre doit aussi se prononcer, et le président de la Fed Kevin Warsh promet de « garantir la stabilité des prix ». Le CAC 40, en recul de 1,4 %, aborde la semaine sous le signe de la prudence.",
+     "texte": "Les bourses asiatiques reculent mardi, sous l'effet des craintes de hausse des taux de la Fed et de la nervosité autour de l'IA. À Séoul, le Kospi perd 4,38 % et passe sous les 5 000 points, sur fond de ventes des investisseurs étrangers. Lundi, les bourses européennes avaient terminé sans direction claire.",
      "articles": [
       {
-       "titre": "La BCE s'apprête à finir 2026 sur une hausse de taux",
-       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/la-bce-sapprete-a-finir-2026-sur-une-hausse-de-taux-2267663",
-       "source": "Les Echos"
+       "titre": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
+       "source": "WSJ"
       },
       {
-       "titre": "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW5tYjNyRURDM1pTSzl1S09pSGlvc1hkRlNBbGRFV1RMZFdWbGFtUnphM3hXN2t5S012RHhZemRtNHhLZ2RkbWlzT1J0NHlHUVBGOFhoREN6NHQxbUtwWHViT200WFBZcE5yZEJrVEJTZHA5MUpxaHIzbUQ4eGJQNXJnalJNUFREQl9UQmM0LUFsZFdPbDluTkZoOXE1VjA?oc=5",
-       "source": "Yahoo Finance"
+       "titre": "KOSPI Falls 4.38% Below 5,000 as Foreigners Sell",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTNFeHpmdGdaYzB2eWRuc2xHM1lYWENPTDRGaXhtY0dEOHp6NXVHZ0pqTVNCRW02WU92Qm91M3hFd3QtaElMcGJlamgydmRRY0lmNU5heFRUVWhxY1lXbWxnSTB5RnRYZklKU1RkblJoOFloSzVxR3NwZ1FPaUo2SC1TcjRHMjNydXdZMnZR?oc=5",
+       "source": "조선일보"
       },
       {
-       "titre": "Kevin Warsh Just Said the Fed \"Will Deliver Price Stability\" -- That Could Be Bad News for Wall Street",
-       "url": "https://www.fool.com/investing/2026/12/14/kevin-warsh-just-said-the-fed-will-deliver-price-stability-that-could-be-bad-news-for-wall-street/?source=iedfolrf0000001",
-       "source": "The Motley Fool"
-      },
-      {
-       "titre": "CAC 40 : recul de 1,4 %, trois banques centrales à surveiller",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2U1UzNPLTZnaUR0WjVTaFk0SjJramxFUFl2bms4b0MwV1RIdUFaRnY3anE3NTlZN0lyOWNqdUpvZEVlNTJVaWZHOVA4VnhEWWc0U3RDVWNSR0lRbHIxSGtneHZwZFNtZEU3M0J1M3FWQXZ4THdvcGJQeGRqdHFqLTUzMUxyaXV4cmUxUzlFRHFKQXZfTVAyMjhMWXRva3l6ei1Cc3dlUTctS2RnN2dwUFQzcWUta0lLeGc?oc=5",
-       "source": "https://www.leconseilpatrimoine.fr/"
+       "titre": "Les Bourses européennes terminent sans direction claire",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPemJNYVdQbTdkZ0FsZEh2Vk9hQXdHTjk3OUZlTHdORVRqeUJDVExudmp5WERxUHRST2NYSXJoYllLWjN4bnhvU3Jqd3o5TTROSXV4MDNQUVR5TFh2OXBScUVvb3QyOUhBYm1CdWowLXJFal94VXVqRUxLTWttOTRtaWp5VWxvZTFWTUduYzhZNm56WU00T3NYcjZLb21vb1UtZ0JCVGQwU0hUVV9PMWowWUlDYlZBR2FaUXlnWktmbWM4T0llWERrVU1NSHk0c1doQjY0enM4WFVLeFNuZ0J0S1JmYVU3aTk1UEdYTXVvRzN3cm8?oc=5",
+       "source": "Bourse Direct"
       }
      ]
     },
     {
-     "texte": "Les craintes sur l'économie et la politique monétaire ont secoué actions, crédit et matières premières ces dernières semaines ; le Nasdaq est en correction. Un analyste estime que Nvidia devrait abaisser sa prévision de croissance du chiffre d'affaires 2027 de 75 % à 55-60 % alors que ses pairs réduisent leurs estimations ; les résultats d'Oracle et de Micron sont attendus.",
+     "texte": "Dans la tech, Nvidia a cédé 3,1 % à 123,62 dollars, sa clôture la plus basse depuis mai 2025. Oracle a dépassé les attentes avec un chiffre d'affaires cloud en hausse de 80 %, sans pour autant convaincre les investisseurs.",
      "articles": [
       {
-       "titre": "Actions, crédit, matières premières… Cette tempête qui balaye les marchés mondiaux",
-       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/actions-credit-matieres-premieres-cette-tempete-qui-balaye-les-marches-mondiaux-2267614",
-       "source": "Les Echos"
-      },
-      {
-       "titre": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-       "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+       "titre": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
        "source": "CNBC"
       },
       {
-       "titre": "The Nasdaq Is in Correction. Is Now the Time to Rotate to Healthcare?",
-       "url": "https://www.fool.com/investing/2026/12/13/the-nasdaq-is-in-correction-history-says-healthcare-stocks-do-this-next/?source=iedfolrf0000001",
+       "titre": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+       "source": "CNBC Résultats"
+      },
+      {
+       "titre": "Oracle Just Crushed Earnings. So Why Isn't the Stock Higher?",
+       "url": "https://www.fool.com/investing/2026/12/15/oracle-just-crushed-earnings-so-why-isn-t-the-stock-higher/?source=iedfolrf0000001",
        "source": "The Motley Fool"
-      },
-      {
-       "titre": "Morning Wrap: Oil rebounds after attacks in the Gulf; stocks recover ahead of Oracle's earnings",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM0oyOF94Ty1YLVF4QWstLTZHc3BDT2VYMkRQTENZZlFvZXk4dV9ROUZTRHZTQ09zZnppb1A1SVd0TFBCZTFzWGRqTUVFZ1cxZmx5TUJaTlR1XzJVOGR6YWI4Rl9IOE9HbU1mRm9YX3lTYTZfVFQ2Zl9ONXFldXNTdFo5aFB4NF94d1drR3Mwb0dpc2pacXpMVXdjOHp6TWVKWHlWU3B0Q0NVUnA5UGFtNGRXdk84N2NqOEJSQTdMWUcxUklqTlBzVnNwb2ZRa0R2dG5QQ0FDMHlISUtrMnZybW1QYXVSQQ?oc=5",
-       "source": "XTB.com"
       }
      ]
     },
     {
-     "texte": "En Asie et au Golfe, le rallye de fin d'année du Kospi s'essouffle malgré le rachat d'actions de SK hynix, et le Sensex indien a chuté de 700 points en début de séance. Les bourses du Golfe reculent sur fond d'hostilités entre l'Arabie saoudite et les Houthis, tandis que le pétrole rebondit après des attaques dans la région.",
+     "texte": "Côté macroéconomie, Alberto Musalem, président de la Fed de Saint-Louis, voit encore « quelques » hausses de taux pour maîtriser l'inflation. Bloomberg Economics prévoit un ralentissement de la croissance mondiale à 3,1 % en 2027, contre 3,3 % cette année. La BCE a par ailleurs dévoilé le design des futurs billets en euros.",
      "articles": [
       {
-       "titre": "Kospi's Santa rally loses steam, prompting talks of 'too late' stabilization fund",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rbWVTLUZJTTZmcHB6WkQ3ZGZ6Q0lDNGFKTUozcVl6T090ZUx6Tng4OVg3QXUzN2RLOFFIMnp6LU04N1YxLVltaEgzWmYyZTh6NFZzTHhBMA?oc=5",
-       "source": "The Korea Herald"
-      },
-      {
-       "titre": "SK hynix buyback props up Seoul stock market",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzhjVGNRano1ZjVrbGtLbjJ2TWNYMVNNdGtsOHpNRXotdm1WZXJFcHdlTXRDa05FQWV3dlpNQ3FpVmpmNlpNbjJyTkRMZ2Q3N3ZheXh5ZzNxSDBfYTZSa3pXb2VLRXJBbUhWZjJ0dEZ5dmRsWXk5MExaaVZ6YnV3OVJqc1pULUt4UDVsY1NjcWR5U3Y50gGaAUFVX3lxTFBuRUtuNlRUeXUxc1NsWDJTdWpvT0Z1amwwNUVpVUI5M2RRbS1Wbk5GaUc1clVobFRXR2FsX0l0UzNlWThzb3dOMmdQcWhzZTk5ZmtlY2FEc21QTDVZaDZlUHJqVmhVMmROcU1rMkMzWkpMMklYLW1fMFJ3Y2RhZFdnQUhvMVdjdVk4VUxfXzJkTzZMOEtzRlJ3Ync?oc=5",
-       "source": "The Korea Times"
-      },
-      {
-       "titre": "Stock markets tumble in early trade; Sensex tanks 700 points",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMDBpODQ4bzYzcldNaWRRYW1EbFdRVUk3Qy15OVJ3eThMdWZ4enpGS0hHMFR3bjB0N0t1U0M3RFRsSzBWcHM1V0ExN256QW0zSkVjc3BfZTJWaGRqV3NtZWtjdS1ndlRlX1FENllfQnh2b0VoMjAtU2Q1MkpXMUJBRllqakNQS0JjLUE3eEdQRDlJampLUTZYTlhSS0RobEhHNnluWmZTTFVub0VRN1hvbzZuc3AxUFBibng2Skd6cHpCdzZnQnF4eTZGMzlzUFF5WFBVdkhhX2NIMTRkOFZ0RFdwV0NrbVVfNlFDZVlVdk9VQdIBvAFBVV95cUxNX1h6aEd1ZllvNmxlVFBuVFY4VUlReE4wSGtGOERWc08ySlJMZGllcEtWUkpCWHI5QWFiNnBUMnNFanI2TWctNUNCZllvOGRZQ3pYZjBFNlcwam5fdlQyUmJaczF5NHNzLWFKRlBXR293OWZHcU4zUmkxZkN6Qm1GdDdXaG1JbVFPbzlUaWlBV0lOUi1wQzNHbGtGOVdLM0JXWFk5MEV5ZVg5WkowV1VINHk2YTd1cnMxNWo3Nw?oc=5",
-       "source": "ET BFSI"
-      },
-      {
-       "titre": "Gulf bourses retreat as Saudi-Houthi hostilities weigh",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4LXBPQTMxRGgtSFNRRGtVdDZHd1ZheUFoU0ZaLWtQOVBrM1BkcGh6b09mb2JrdG5TLS0wcDhNVENleVlTcmtPRk5LUmMyYmF40gFWQVVfeXFMT3k2clNyV3ZGSlVvUmowcXhxbXNWeldna2lzUlRqMXpiLUdrZHRqdEJCZEZmdGYwa2hGMUNGSjh5TEQ2d2dNQnhBVnY3bWJ5bk83R1gxdmc?oc=5",
-       "source": "Business Recorder"
-      }
-     ]
-    },
-    {
-     "texte": "Côté entreprises, BP accepte une cession de 3,6 milliards de dollars en mer du Nord, et les investisseurs attendent de voir l'usage de ses gains liés à la guerre en Iran. L'État accorde un prêt de 4 millions d'euros à la verrerie Duralex, et chez BNPP AM, Renaud Dumora succède à Marco Morelli à la présidence du conseil.",
-     "articles": [
-      {
-       "titre": "FTSE 100 Set to Open Lower as BP Agrees $3.6bn North Sea Sale",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUxSWmUxMmxQR0ExT0ZRQXNTazc5eHRyZEdZRDVVSVVYZk1yYzcyOVhvTWt1T3YtQUdRdTQ0ZkpFNWRGVzREVVRfckx1djNpZWtKZDA4T29kSkU4VDJrNlNVbW5EaVpiZG1ZTDczNzA0N0E1ZGhuMW9oN0EzUjd1MEp3N0R5eDhNa2VhOGIxYkdWdw?oc=5",
-       "source": "Share Talk"
-      },
-      {
-       "titre": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-       "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+       "titre": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+       "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
        "source": "CNBC"
       },
       {
-       "titre": "La verrerie a été sauvée mi-octobre: l'État va accorder un prêt de quatre millions d'euros à Duralex",
-       "url": "https://www.bfmtv.com/economie/entreprises/la-verrerie-a-ete-sauvee-mi-octobre-l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-duralex_AD-202612130195.html",
-       "source": "BFM Business"
+       "titre": "Eight Ways The Global Economy Could Be Upended In 2027",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-14/eight-ways-the-global-economy-could-be-upended-in-2027-video",
+       "source": "Bloomberg Markets"
       },
       {
-       "titre": "BNPP AM : Renaud Dumora succède à Marco Morelli comme président du conseil d'administration",
-       "url": "https://www.lesechos.fr/finance-marches/gestion-actifs/bnpp-am-renaud-dumora-succede-a-marco-morelli-comme-president-du-conseil-dadministration-2267677",
-       "source": "Les Echos"
+       "titre": "ECB selects design for new euro banknotes",
+       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+       "source": "BCE"
       }
      ]
     },
     {
-     "texte": "En France, le budget 2027 prévoit désormais 58 milliards d'euros d'économies au lieu de 54, l'État supportant « plus de la moitié » de l'effort supplémentaire de 4 milliards, avec quelque 4 800 postes supprimés. La tourmente sur les marchés européens de l'électricité ravive par ailleurs les craintes d'une crise énergétique hivernale.",
+     "texte": "Commerce et matières premières : Donald Trump vante un accord commercial de 500 milliards de dollars avec l'Inde, dont les détails restent rares. Le London Metal Exchange intervient pour la troisième fois face aux tensions historiques sur l'aluminium, et la ruée indienne sur les huiles alimentaires laisse des dizaines de navires bloqués dans les ports.",
      "articles": [
       {
-       "titre": "Budget 2027 : l’Etat supportera «plus de la moitié» de l’effort supplémentaire de 4 milliards d’euros, précise le ministre de l’Economie",
-       "url": "https://www.liberation.fr/economie/budget-2027-letat-supportera-plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-precise-le-ministre-de-leconomie-20261213_7A3ZN4Q5XRBLVMVK6C7RVETNDI/",
-       "source": "Libération Économie"
+       "titre": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+       "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+       "source": "CNBC"
       },
       {
-       "titre": "La tourmente sur les marchés européens de l’électricité ravive les craintes d’une crise énergétique hivernale",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaVpGUzhmMmdydi1hUTRiX01KbEVYelphVFJuVkNWQUpMUUFROVIwcG5jRGRpZnJmNHdMVjFLSWdDVUlpODNlRzkwNUJXb3R1TWJBd0hNNnFsdld3T19VTzY5ajFNVERsTWpVaGhueTJ4SE1aWDllMTNSbWJBYmZaYzNCQVNqZkRxR2xQb0RrWTVJYUk4Y3lXRU9xYjN3VWJkWjNVazRHZl9oeS10SzFKZHdaSER3S2FZQ01JVGUyV2Fpc0EtZWc5WjFrc2NRNFItb1ZReUZ0a3h0LUVmVzNyR0NYVkpnM2xqeWc?oc=5",
-       "source": "Investing.com France"
+       "titre": "LME Makes Third Intervention to Rein In Aluminum Squeeze",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks",
+       "source": "Bloomberg Markets"
+      }
+     ]
+    },
+    {
+     "texte": "Entreprises européennes : Puma chute de 10 % en Bourse après un revers en Amérique du Nord et un abaissement de ses prévisions 2026. Société Générale supprime plus de 200 postes dans ses services informatiques, et Vinci se dit prêt à aller en justice contre la taxe sur les autoroutes prévue en 2027.",
+     "articles": [
+      {
+       "titre": "Puma, faux bond",
+       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/puma-faux-bond-2267858",
+       "source": "Les Echos"
+      },
+      {
+       "titre": "Société Générale réorganise ses services informatiques et supprime plus de 200 postes",
+       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/societe-generale-reorganise-ses-services-informatiques-et-supprime-plus-de-200-postes-2267857",
+       "source": "Les Echos"
+      },
+      {
+       "titre": "Tarifs des autoroutes : Vinci se dit prêt à aller en justice contre la taxe qu’il doit payer en 2027",
+       "url": "https://www.leparisien.fr/economie/tarifs-des-autoroutes-vinci-se-dit-pret-a-aller-en-justice-contre-la-taxe-quil-doit-payer-en-2027-14-12-2026-E6PPP4DOXFAAFEHTM4GX5BJNZE.php",
+       "source": "Le Parisien Économie"
       }
      ]
     }
    ]
   },
   "science": {
-   "titre": "Les émissions fossiles reculent enfin, mais le CO2 total continue de grimper",
+   "titre": "Matière noire, amibe de l'extrême, nouveau dinosaure : plusieurs découvertes bousculent des idées établies",
    "points": [
     {
-     "texte": "Les émissions mondiales issues des combustibles fossiles devraient baisser en 2026, mais la hausse des émissions liées au changement d'usage des terres pousse le total de CO2 encore plus haut. Côté stockage d'énergie, les batteries à flux, longtemps délaissées au profit du lithium, reviennent dans les plans des réseaux électriques, au Royaume-Uni notamment.",
+     "texte": "Cosmologie : un physicien remet en cause une hypothèse vieille de plusieurs décennies sur la matière noire ; selon lui, certains modèles de trous noirs primordiaux sont plus naturels que les théories de particules les plus en vue. Grâce à Chandra et au VLT, des astronomes ont aussi confirmé l'existence d'une paire record de trous noirs supermassifs dans l'Univers primordial.",
      "articles": [
       {
-       "titre": "Global fossil fuel emissions are finally falling, but there’s a catch",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+       "titre": "One of the biggest assumptions about dark matter may be wrong",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "Could liquid flow batteries solve the energy storage crunch?",
-       "url": "https://www.newscientist.com/article/2601601-could-liquid-flow-batteries-solve-the-energy-storage-crunch/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      }
-     ]
-    },
-    {
-     "texte": "Santé : une étude chez la souris suggère que le sucralose et la stévia pourraient modifier le microbiote et l'activité des gènes jusqu'à deux générations plus tard. Le chercheur canadien Jonathan Stokes mise sur l'intelligence artificielle contre l'antibiorésistance.",
-     "articles": [
-      {
-       "titre": "Sucralose, stévia : ces édulcorants pourraient modifier le microbiote et l’activité des gènes… jusqu’à deux générations après !",
-       "url": "https://www.futura-sciences.com/sante/actualites/additif-alimentaire-sucralose-stevia-ces-edulcorants-pourraient-modifier-microbiote-activite-genes-jusqua-deux-generations-apres-140084/#xtor%3DRSS-8",
-       "source": "Futura"
-      },
-      {
-       "titre": "À 36 ans, Jonathan Stokes veut faire de l’intelligence artificielle une arme décisive contre l’une des grandes menaces sanitaires de notre siècle",
-       "url": "https://www.futura-sciences.com/sciences/actualites/batisseurs-demain-36-ans-jonathan-stokes-veut-faire-intelligence-artificielle-arme-decisive-grandes-menaces-sanitaires-notre-siecle-138488/#xtor%3DRSS-8",
+       "titre": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial !",
+       "url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-loupe-cosmique-revele-couple-record-trous-noirs-geants-univers-primordial-140159/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Biodiversité : la première nouvelle espèce de chat recensée depuis plus d'un siècle, d'abord prise pour un chat errant sur une route bolivienne, figure parmi les découvertes de 2026.",
+     "texte": "Système solaire : des simulations informatiques suggèrent qu'une planète cachée, baptisée Planet X2 et pouvant atteindre deux fois la masse de la Terre, se trouverait au-delà de Neptune. Son existence reste hypothétique.",
      "articles": [
       {
-       "titre": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
-       "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+       "source": "ScienceDaily"
+      }
+     ]
+    },
+    {
+     "texte": "Vivant et évolution : une « amibe de feu » découverte dans des sources chaudes volcaniques de Californie se reproduit à 145 °F (environ 63 °C), une température jugée jusqu'ici impossible pour des cellules complexes. En Mongolie, le nouveau dinosaure Vividavenatrix pandonyx remet en question l'évolution de la longueur des membres chez les proches parents des oiseaux.",
+     "articles": [
+      {
+       "titre": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
+       "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
       }
      ]
     },
     {
-     "texte": "Physique : deux théories quantiques non conventionnelles suggèrent que le temps lui-même pourrait être intrinsèquement incertain, avec de minuscules fluctuations auxquelles aucune horloge n'échapperait.",
+     "texte": "Santé : avec de nouveaux seuils de diagnostic, près de la moitié des filles et femmes de 12 à 49 ans aux États-Unis sont désormais considérées comme carencées en fer.",
      "articles": [
       {
-       "titre": "Time itself may have a tiny flaw that no clock can escape",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-       "source": "ScienceDaily"
+       "titre": "Iron deficiency affects nearly half of women of reproductive age in the US",
+       "url": "https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
       }
      ]
     },
     {
-     "texte": "Astronomie : le télescope spatial Roman de la NASA a capturé une vue inédite de plus de 10 millions d'étoiles dans une galaxie voisine.",
+     "texte": "Climat : le méthane est responsable d'environ un tiers du réchauffement. Des propositions soutenues par le roi Charles visent à mieux valoriser les combustibles fossiles produits sans fuites de ce gaz.",
      "articles": [
       {
-       "titre": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-       "source": "ScienceDaily"
+       "titre": "Will new incentives finally force oil and gas producers to plug methane leaks?",
+       "url": "https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
       }
      ]
     }
    ]
   },
   "spatial": {
-   "titre": "SpaceX enchaîne : lancement classifié pour la Space Force et premier booster Starship arrivé en Floride",
+   "titre": "Semaine chargée : dix lancements orbitaux au programme, et Starship pourrait revoler dès le 20 décembre",
    "points": [
     {
-     "texte": "SpaceX a lancé dimanche 13 décembre depuis Vandenberg la mission classifiée USSF-321 pour la Space Force, quatrième mission du programme SB-AMTI de suivi de cibles aériennes en mouvement.",
+     "texte": "Dix lancements orbitaux et un suborbital sont prévus la semaine du 14 décembre, avec notamment des missions pour SatNet, Starlink et Amazon Leo.",
      "articles": [
       {
-       "titre": "SpaceX launches classified Space Force mission from California (photos)",
-       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+       "titre": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+       "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+       "source": "NASASpaceflight"
+      }
+     ]
+    },
+    {
+     "texte": "SpaceX a testé l'allumage du booster Super Heavy destiné au prochain vol d'essai de Starship, possible dès le 20 décembre. Un autre booster est arrivé au Kennedy Space Center en vue du premier lancement depuis la Floride, visé début 2027.",
+     "articles": [
+      {
+       "titre": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+       "source": "Space.com"
+      },
+      {
+       "titre": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+       "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+       "source": "Spaceflight Now"
+      }
+     ]
+    },
+    {
+     "texte": "Rocket Lab a lancé lundi 14 décembre, par surprise, un satellite d'observation de la Terre pour un client confidentiel. SpaceX avait lancé la veille depuis Vandenberg la quatrième mission du programme SB-AMTI de la Space Force, destiné au suivi de cibles aériennes en mouvement.",
+     "articles": [
+      {
+       "titre": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor",
        "source": "Space.com"
       },
       {
@@ -206,51 +216,11 @@
      ]
     },
     {
-     "texte": "Le premier booster Super Heavy destiné à un lancement depuis la Floride, visé début 2027, est arrivé au Kennedy Space Center dans le nouveau bâtiment Gigabay. Le vol 16 de Starship a terminé ses essais avant vol et SpaceX vise un lancement avant la fin de l'année.",
+     "texte": "La NASA et Boeing préparent le vol sans équipage Starliner-1 vers la Station spatiale internationale, qui pourrait partir dès janvier ; les accréditations presse sont ouvertes.",
      "articles": [
       {
-       "titre": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-       "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-       "source": "Spaceflight Now"
-      },
-      {
-       "titre": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-       "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-       "source": "Spaceflight Now"
-      },
-      {
-       "titre": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-       "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-       "source": "NASASpaceflight"
-      }
-     ]
-    },
-    {
-     "texte": "Coopération : le Kazakhstan devient le 79e signataire des accords Artemis, une année record de signatures pour la NASA. En Europe, les ministres de l'ESA se réunissent mardi à Rome, avec l'idée de consacrer 10 milliards d'euros sur 10 ans aux vols habités.",
-     "articles": [
-      {
-       "titre": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-       "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-       "source": "NASA"
-      },
-      {
-       "titre": "\"Le moment est très bien choisi\": l'Europe veut financer ses vols habités vers l'espace et y consacrer 10 milliards d'euros sur 10 ans",
-       "url": "https://www.bfmtv.com/economie/entreprises/aeronautique/le-moment-est-tres-bien-choisi-l-europe-veut-financer-ses-vols-habites-vers-l-espace-et-y-consacrer-10-milliards-d-euros-sur-10-ans_AD-202612130224.html",
-       "source": "BFM Business"
-      }
-     ]
-    },
-    {
-     "texte": "Science : des simulations suggèrent que l'étoile PDS 70, à 370 années-lumière, offre un aperçu de notre système solaire en formation ; la NASA observe des températures record dans les eaux côtières californiennes, avec l'arrivée d'El Niño après une vague de chaleur marine.",
-     "articles": [
-      {
-       "titre": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
-       "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-       "source": "Space.com"
-      },
-      {
-       "titre": "Record Heat in California’s Coastal Waters",
-       "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+       "titre": "NASA Invites Media to Boeing’s Starliner Launch",
+       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
        "source": "NASA"
       }
      ]
@@ -258,44 +228,99 @@
    ]
   },
   "hotellerie": {
-   "titre": "Marriott mise sur l'IPO de Prism en Inde, Chatham cède un hôtel",
+   "titre": "Vague de transactions de Marrakech à la Californie, et Cheval Blanc s'installe en Italie",
    "points": [
     {
-     "texte": "Transactions : Chatham Lodging Trust vend son hôtel de Dedham pour 11,4 millions de dollars.",
+     "texte": "Transactions : au Maroc, ALH Hospitality acquiert un deuxième hôtel à Marrakech, un resort de 167 clés dans la Palmeraie, et prévoit sa rénovation. Aux États-Unis, une coentreprise de Marcus Hotels reprend un hôtel Marriott Autograph Collection à Palm Desert, et Driftwood acquiert un Sheraton près de l'aéroport de Houston.",
      "articles": [
       {
-       "titre": "Chatham Lodging Trust stock sells Dedham hotel for USD 11.4 million",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWw2MmRsZVRmS2ZoX0lEYlN3TEZRY2luNy1CNEY4VXc2WG1LcjI1N2l3RlUyRGk0NmlENHdyS1dmQTFYdi1FLXllaUpYZzhiOU8tM0RzdmVMc3ZYU0hwdDFiRElHYmdTcEZkdWFqaEpZdzN5ODBERmJ4by1KX3UwZHpHYTYxc1VIYVNoeG1jZXhCMXk5UVc3ZjhjUWpNSDhITWlhYl92dmFSa2c4R1NUbncxZllXN2FmT2FvWGxEczE4U1BV?oc=5",
-       "source": "ad-hoc-news.de"
+       "titre": "ALH Hospitality acquiert un resort de 167 clés dans la Palmeraie de Marrakech",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXVtMTA4TDlrWEV5NGtIVGVHeW5ua3lCUnVzV2hHRHJKNEJMeVcyYjctdzNac3hvVXZ4MEtDVzZ6Tm02UHQ1THczMzRueGx1ZHNZWEhpRGo3Y29HaDZxeFluZHgtb1NDS0JMT0dEcWh0aGNiWU5NYy1pN0c5b0pVd1VVakN0N1MxRFk1bWhqWFAwRy11bmpvX056VlVjeDJoOUZteFBiSQ?oc=5",
+       "source": "InfoMaroc"
+      },
+      {
+       "titre": "Hôtellerie: ALH Hospitality acquiert un deuxième hôtel à Marrakech et prévoit sa rénovation",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEhMOUVrWGkxLVE3WmpPQ3NZR1FCeDl2NTRyNTB2SC1aUlRtOVZlRXVpZzJLTHVScm5EclYyOEd5Nk5SUWIxYTBBaFpTLUlFdkxpU3VGZmdiOHBYSmlhTU92WWt2M3hYV2czc2tueFdpTUlzWVo2YVN0azJtUXVqelZUWWdTUFhDbWRHTjh2b3JLRmFQdEFVTS1OY2pzMGZQeGpqVmkyOTVNTHVHTWJhc1ZIVm9GcS0wSnNEREdjbw?oc=5",
+       "source": "LesEco.ma"
+      },
+      {
+       "titre": "Marcus Hotels JV acquires Marriott Autograph Collection hotel in Palm Desert",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRFBvWGk4dG8tQmVkNjB1VHROQTJkZUM0TEd0UTBqQXJqUGhNdkNqd2h6N3ktMGxVdlJFbUktcURocDhWWDBYWDNjLWNSemRqTHhMWFdCOXd3MWdhcW1WcVB2VW9ZckJCaHBWVVpnQ3ozMm9MdG5vaVZQa3NGRWQtdFhveVNiQWNPMlVaZVpWcm5uanF2a2VYWE5xMEpLQnUwMUo5N2lEdw?oc=5",
+       "source": "HOTELS Magazine"
+      },
+      {
+       "titre": "News | Driftwood Hospitality Management acquires Sheraton hotel near Houston airport",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZW1JMXdyMXpLQW5FUlNZTTh6dG5DeFRRcEJBRl9OUXJJcWI2aUJROHNseXJ1S0x4a2kyR0NXc2oweG54Z09BUUU4eEJhcGM3TENWZmc5NnJjNXJuX1hOc1M4VmZsUW5QRjRNeFBNWk91ekJoWEp2TFpQNEFmaDdZUGJQaUFCS3hzeFlvaGZvM04waE1ONll2SU9vdzNQVVFLQVA5WHkyY2xLUzlZRUJQVmpTVGZ3Sk5sRFE?oc=5",
+       "source": "CoStar"
       }
      ]
     },
     {
-     "texte": "Marriott participe à l'introduction en bourse de Prism, nouvelle étape de son avancée en Inde et dans la technologie hôtelière ; un investissement encore modeste à l'échelle du groupe, mais significatif par le type d'entreprise choisi.",
+     "texte": "Autres cessions : SkyCity Entertainment Group finalise la vente du Grand Hotel, et deux établissements changent de mains en Australie, le Queen of the West à Geelong et le Clifton Hotel dans le Victoria. Dans les Caraïbes, les propriétaires du Blue Monkey Barbados rachètent un resort à Sainte-Lucie.",
      "articles": [
       {
-       "titre": "Marriott Bids on Prism’s IPO, Its Latest Move in India and Hotel Tech",
-       "url": "https://skift.com/2026/12/13/marriott-bids-on-prisms-ipo-its-latest-move-in-india-and-hotel-tech/",
+       "titre": "Les actions néo-zélandaises terminent en hausse ; SkyCity Entertainment Group finalise la cession du Grand Hotel",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU2pmelphR245eVlUS252enhlSE9JZVJpcjUtM0E3OW1ueVBLN1FTUFJ3UGJjWXFNd0sxRGZxLXU4aXdCbFVEWjNoTm9hcklMUWRBZGNkUklmeE00M1NjQTJscUtJeUpEbkZVa3RVdzF2TEwyX0tfSlB5NkhkcHctUE5SOWdfb1VQRHJDcjJSbDNRT1hOdWM0SmZmbWVWTHVoRTc0a2labExHT0g5SlZvRUwyOFNGUE1sclJYSFlQLXBXNTFqMllnMENuc01UQ21sbUx0Z0NyYU5Qc1VxNkg0TldvT0Z1YmlZWVkwUXhOZzk?oc=5",
+       "source": "Zonebourse"
+      },
+      {
+       "titre": "Queen of the West Hotel in Geelong sold - JLL",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblk0N3YxUnVlSlVHRVhNLUx5Vjlxb3Z4cXJkdV9EakdWbUlfRFphRnNkZi1vZGRIRmdnQ2dwV2xvd3JEWjJURE1sY0VuZnNfdGxoQkZUUHhTVVJRNFhCbmhUWlUtdUU1M2p3amJxcElaZU9NbmNCSnItNlNCSXRNcGdsdUFVeVZDTmRteTVLY2NoV3piMW1fVlFVSU11VmxObURpVngyRGVhQQ?oc=5",
+       "source": "The Hotel Conversation"
+      },
+      {
+       "titre": "The landmark Clifton Hotel in Victoria sold by HTL Property",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDRGVHVWYVVRQmU0RlQ0N0h6VXNkWnpEbUVwV3pkaWh1Z1owRndpbzlLdVdXamNmVk9VQ2l5LWhhT01pWk9ENUhqYndZLW93UFMyWE5BWDlYQ3htQnJUOU5NVEt3LS1oYUVEV2ZRSHRnX1NyeEI2R3RqU0dwRF9uLWRZR25RSWpyZXAxVEt2YUpHMDBzbTM1QnFjWXBLd2NWSUViblo3QUFEYnNKLTI0Q3QwVHBpOTVzblc0RVlZaw?oc=5",
+       "source": "The Hotel Conversation"
+      },
+      {
+       "titre": "Blue Monkey Barbados Owners Acquire Saint Lucia Resort",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0SFFwV0xNSy13LWdRUHJycVpRend3dVBVVld4ZEJNNGxrcGxOdmhuX0JrekV5SVI2ZW1Rc0lMa0hWc1ZvVndqelZXV2FmQXVIRVFobEFuZVJhR3loNWxHUWRmZ1U3LWlJLVBfTWxpNmNaaGlfVVlQVzNJWF8ydw?oc=5",
+       "source": "Caribbean Journal"
+      }
+     ]
+    },
+    {
+     "texte": "Luxe : le Pitrizza, en Sardaigne, deviendra à l'été 2027 la première adresse italienne de Cheval Blanc, sans que LVMH rachète l'hôtel. Accor ouvrira au même moment à Valmorel son premier MGallery en montagne, et MGM Resorts engage 280 millions de dollars dans la rénovation de l'Aria à Las Vegas.",
+     "articles": [
+      {
+       "titre": "Cheval Blanc touche terre en Italie avec le Pitrizza, septième maison de la marque",
+       "url": "https://hospitality-on.com/fr/hotellerie/cheval-blanc-touche-terre-en-italie-avec-le-pitrizza-septieme-maison-de-la-marque",
+       "source": "Hospitality ON"
+      },
+      {
+       "titre": "MGallery prend de l'altitude à Valmorel, porté par un exploitant de cinémas",
+       "url": "https://hospitality-on.com/fr/hotellerie/mgallery-prend-de-laltitude-valmorel-porte-par-un-exploitant-de-cinemas",
+       "source": "Hospitality ON"
+      },
+      {
+       "titre": "MGM Resorts debuts $280M Aria remodel amid luxury focus in Vegas",
+       "url": "https://www.hoteldive.com/news/mgm-resorts-aria-las-vegas-remodel/877156/",
+       "source": "Hotel Dive"
+      }
+     ]
+    },
+    {
+     "texte": "Distribution : l'indien Ixigo rachète Yatra pour 150 millions de dollars, en misant sur le voyage d'affaires et l'IA. L'assistant IA Instinct intègre Booking.com et Expedia, ce qui permet de réserver un hôtel par simple message.",
+     "articles": [
+      {
+       "titre": "Ixigo to Acquire Yatra in $150 Million Deal, Betting On Corporate Travel and AI",
+       "url": "https://skift.com/2026/12/14/ixigo-to-buy-control-of-yatra-in-bid-for-indias-corporate-travel-market/",
+       "source": "Skift"
+      },
+      {
+       "titre": "Instinct Adds Booking.com and Expedia So Users Can Book Hotels by Text",
+       "url": "https://skift.com/2026/12/14/instinct-adds-booking-com-and-expedia-so-users-can-book-hotels-by-text/",
        "source": "Skift"
       }
      ]
     },
     {
-     "texte": "Croisières : les documents obligataires d'Azamara révèlent les réalités financières de son expansion des océans vers les fleuves sous contrôle d'un fonds de private equity.",
+     "texte": "Marché : à Dubaï, la haute saison ne suffit pas à sauver les exploitants de locations de vacances, qui réduisent leurs portefeuilles et baissent leurs tarifs. À Abu Dhabi, ils s'appuient sur les événements et les relocalisations d'entreprises.",
      "articles": [
       {
-       "titre": "Inside Azamara Cruises’ Costly Private Equity Journey From Oceans to Rivers",
-       "url": "https://skift.com/2026/12/13/inside-azamara-cruises-costly-private-equity-journey-from-oceans-to-rivers/",
-       "source": "Skift"
-      }
-     ]
-    },
-    {
-     "texte": "Demande : les Indonésiens n'ont jamais autant recherché la Thaïlande, mais une roupie affaiblie et une offre halal inégale freinent les réservations.",
-     "articles": [
-      {
-       "titre": "Why Indonesians Are Searching for Thailand but Not Booking",
-       "url": "https://skift.com/2026/12/13/why-indonesians-are-searching-for-thailand-but-not-booking/",
+       "titre": "UAE Holiday-Home Operators Are Taking Peak Season Day by Day",
+       "url": "https://skift.com/2026/12/15/uae-holiday-home-operators-are-taking-peak-season-day-by-day/",
        "source": "Skift"
       }
      ]
