@@ -47,13 +47,16 @@ Ensuite, tout se fait seul chaque matin. Pour forcer une mise à jour en journé
 - Le classement par région est automatique, à partir des lieux cités dans le titre. Il peut parfois se tromper, par exemple pour un hôtel londonien racheté par un fonds de Dubaï.
 - Pour modifier les recherches, les régions ou les indices : `sources.json`, sections `topics`, `regions` et `indices`.
 
-## Le hall
+## L'entrée : le panneau News
 
-La page d'accueil est une illustration de bibliothèque de nuit. Chaque pièce ouvre une rubrique :
-le salon de lecture (À la une), la salle des marchés (Finance), le laboratoire (Science),
-l'observatoire (Spatial) et le grand hôtel (Hôtellerie). Au survol la pièce s'éclaire ; au clic la caméra
-plonge dedans et la rubrique s'ouvre. « La bibliothèque » en haut à gauche ramène au hall.
-Les zones cliquables et leurs cadrages sont dans `index.html` (tracés SVG) et en tête du module « Le hall » de `app.js`.
+La Veille n'a plus de page d'accueil à elle : on y entre depuis le panneau News du Centre de contrôle
+(https://rafael-201.github.io/#panneau). Chaque case du panneau ouvre sa rubrique (`/Veille/#finance`,
+`#hotellerie`, `#spatial`, `#science`, `#une`) ; sans rubrique dans l'adresse, la page s'ouvre sur « À la une ».
+Le bandeau en haut de chaque rubrique montre sa case du panneau (`panneau.webp`, la même image que sur le hub) ;
+d'une rubrique à l'autre, la caméra glisse d'une case à l'autre. « ← News » ramène au panneau,
+« Centre de contrôle » à la pièce d'accueil du hub.
+Les cadrages des cases sont en tête du module « Le bandeau » de `app.js` (coordonnées dans l'image 3200 × 1800,
+les mêmes que les zones de la vue `panneau` dans `app/scene.json` du hub).
 
 ## Résumé « L'essentiel »
 
@@ -116,8 +119,8 @@ Tout se trouve dans `sources.json`, une rubrique par bloc. Pour ajouter un flux,
 Tous les fichiers sont à la racine du dépôt :
 
 ```
-index.html             la page (le hall illustré, puis chaque rubrique)
-bibliotheque.webp      l'illustration du hall : chaque pièce ouvre une rubrique
+index.html             la page (une rubrique, avec sa case du panneau News en bandeau)
+panneau.webp           le panneau News du Centre de contrôle (bandeau des rubriques)
 style.css              le style (couleurs, typographie)
 app.js                 l'affichage, la recherche, les filtres
 sources.json           la liste des flux RSS
