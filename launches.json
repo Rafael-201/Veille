@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-15T19:34:07Z",
+ "generated_at": "2026-12-16T06:16:24Z",
  "launches": [
   {
-   "name": "Kinetica 1 | Unknown Payload",
-   "net": "2026-12-16T03:15:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "name": "Kinetica 1 | 2 satellites",
+   "net": "2026-12-16T03:21:00Z",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "CAS Space",
    "pad": "Yellow Sea (launch location 6)",
    "location": "Haiyang Oriental Spaceport",
-   "mission_type": "Unknown",
+   "mission_type": "Earth Science",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png"
   },
   {
