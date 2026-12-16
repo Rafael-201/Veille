@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:45:11Z",
+ "generated_at": "2026-12-16T16:59:09Z",
  "launches": [
   {
    "name": "Kinetica 1 | 2 satellites",
@@ -25,7 +25,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T02:21:00Z",
+   "net": "2026-12-17T02:25:37Z",
    "status": "Go",
    "status_label": "Go for Launch",
    "provider": "SpaceX",
