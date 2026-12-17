@@ -1,341 +1,356 @@
 {
- "generated_at": "2026-12-16T06:17:25Z",
+ "generated_at": "2026-12-17T06:16:37Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Wall Street et l'Europe reculent, la Fed prévient que les taux doivent encore monter, l'Asie tente un rebond",
+   "titre": "La tech et Nvidia tirent Wall Street et l'Asie, tandis que l'Europe recule avant la décision de la Banque d'Angleterre",
    "points": [
     {
-     "texte": "Marchés : les actions américaines ont baissé mardi malgré le bond d'Oracle, après des prix à la production sous-jacents supérieurs aux attentes. En Europe, le STOXX 600 a perdu plus de 1 %, entraîné par les banques et des données économiques faibles. Les contrats à terme américains remontaient dans la nuit.",
+     "texte": "Marchés : Nvidia a entraîné Wall Street à la hausse mercredi, alors que la plupart des actions américaines baissaient. L'Asie a suivi jeudi, portée par la tech : le Kospi repasse au-dessus de 5 100 points malgré les ventes des investisseurs étrangers. En Inde, le Sensex a en revanche perdu 922 points, pénalisé par les banques et la technologie.",
      "articles": [
       {
-       "titre": "U.S. Stocks Fall Despite Oracle Rally",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
-       "source": "WSJ"
+       "titre": "Nvidia leads Wall Street higher, even as most of the US stock market falls",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmVZTjdkNEZvRTV3T01vNzJyRElISXFvYTVBNldRR1FvT3F2YUxuU1o0WmI3OXd5YWNESUVHVWVLRERkeC1TVlFXS2tsUFFaSFB6U3VpLXNZZzNPRFpJbDJfYnJtS1lYVjczVXlMTFI0LXo4d3JxcFVjazNVVWtqZzBCVnpkSlk?oc=5",
+       "source": "Yahoo! Finance Canada"
       },
       {
-       "titre": "NASDAQ Index, SP500, Dow Jones Forecasts – Stocks Retreat As Core PPI Exceeds Estimates",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYnlPRFhRV0x4d1VvUHV6UTVVaUk1RTI0blcweWxsVzNha3l6UG8ycmVBWTRfNXBvM2prY3NUc3oxQjNqYVM0Y0VJNGFTT096LXBmZ1ljU3BaUWJta2psSzdFVnRzSVRnXzZDT2hFem9lLVJDMjJNU1ZSZWNvSVd2MlFzUkYyU1A3c0dPa0dxenNzcm9xLU0yODB2OWRTUTBpMXpFWG5qMkF3YlBGeFlNTmJTWmFvZ3BqNUJwaGsxdjFMajNPTFlUNWkzck8zMTA?oc=5",
-       "source": "FXEmpire"
+       "titre": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPLTdPcUwtblNSTHJOTk5OUTdSS1c1VXd1aHdjazRRbF9UMUxoeGJmWXZtdVVIMW5kQ2ptZUVsVkwwLWFjQkpOdk1XRndic2kzcWdVV3JiaVU0VlNIUVVlYnVIbkZtYktMRE9pNmxIcHoydnNrODZ2Nm56aXVhMFVxek5zQUJwbWZiMlZHcXg2ZVpKRFhrcWJZOThvWWdaRF82cUZFRWh4SVltM1BpLVp3cUxTWENyNk5FbW83YW9xdFhnRTJTZ3F1ZVdPdGdTX1dTd0lIcWhSVUhzMFFubGRaZDFJd0NNcmFjZFVOdnRKaXI0U3N6eHBEMzNMdVRVQlQ1?oc=5",
+       "source": "Bakersfield.com"
       },
       {
-       "titre": "Europe's STOXX 600 drop over 1% on bank sector losses, weak data",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmlhYjladTFvQi1xUHZybUxxOTQzRkJYdS1DaUFfNTlGLUpSOWs2QUp2RzZBaEF5eDl6TG9qTEZNd05kRm1DdWt0bEQ0VDRkdERwNXFuNFZtbFhZdWFYMnllbGV6b0xKNlNjc3JiYno4UDdpeHZGVUp6N3pnVWtKTW90eDFzTnB3Ni1SdTY1NXlCXzZfNWVzSmZTTG5lREhiWUh5SGJuZklBWXV1bjZMaFN1eDREQQ?oc=5",
-       "source": "marketscreener.com"
-      },
-      {
-       "titre": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5",
-       "source": "Yahoo Finance"
-      }
-     ]
-    },
-    {
-     "texte": "Asie et Golfe : le Kospi rebondit mercredi après une forte baisse initiale, grâce à Samsung et SK Hynix. Taïwan se redresse aussi, les opérateurs évoquant une intervention probable du fonds de stabilisation public. Le Tadawul saoudien a encore perdu 0,86 % mardi.",
-     "articles": [
-      {
-       "titre": "Samsung, SK Hynix recover to help Kospi rebound after sharp early selloff",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFhsTkdLZHYtLWktZkdLX2Zvb0hyencxMzhIM3hYRmJLWnZMTDRNUHVRaGxYTk9jcEswQmtjVmFldFpCdDZ4VlpKcjFKOF90RWJ2YVFUUGdPbktuLWtncGRjTVZGaVNBUXVoSVc3WG5DcnNDdTNQMS1XaC1TUk16d3Q5UzhZSDY1OFRfM2xuRHNHX2c1Y1lQLVF2WEdrbER0cVlZMHNrNVNwZDRDZEtXdg?oc=5",
+       "titre": "KOSPI rebounds above 5,100, so why are foreign investors still selling?",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHhDa3BzdHFadFFBZmdHbkNCbWo0cUFtZXItNTZQejFFWDl4TmdqOHprNlJnUmZxT05qMTg2MW9ILTR3Nk52MmNKRmJPdkhNV3dORDFhc0YtTjBxbnNfaEs3NDNIOEkzbHp2SHpmYnhSM3B0RVIwWE0xcjJLZVM0YUVfbUhXTGdXOHlKc0RuMTluRWFVNE5LbUN3dlp4QzRwbzgyckF5SHVOY0k?oc=5",
        "source": "Invezz"
       },
       {
-       "titre": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
-       "source": "Bloomberg Markets"
-      },
+       "titre": "Sensex Plunges 922 Points as Banking and Technology Stocks Drag Indian Markets Lower",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0NqajN0N3pwOE56ejJqdk5UaC12Qm1OTXZjcjd2SWZYQ05wZGVDczlkSll4RXFVVG9xX19XMWJEeW03TmtPc2xlQlVFY2F2UzJDMW9keTZOWTl6c3lOdkg3Skk2VTR1TXNUWXdJT2pZUWx3ckdjeDF6ckpsVF9SUEEzMm5XMG9yOVluZEt4dmRTb1VBY05icDh1S0hXYUVxU2hJSkFZWk5Jb0YzXzlUMFlZOA?oc=5",
+       "source": "INDIA New England News"
+      }
+     ]
+    },
+    {
+     "texte": "Banques centrales : le FTSE 100 est tombé mercredi près d'un plus bas de trois semaines, avant une hausse de taux attendue de la Banque d'Angleterre. Aux États-Unis, la Fed a relevé ses taux d'un quart de point la semaine dernière, pour la deuxième fois de l'année, face à une inflation supérieure à son objectif de 2 % depuis près de six ans.",
+     "articles": [
       {
-       "titre": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.86%",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORzFXUURVMTEwVTA3Wk1jM0FORWJmOW1FTXo4SDJaM0dQajcwanlIYWZEMl8wVG12eUJ1R29mbDVuYkU0al9OMEN1X2pRdFplcWNRR2FTTXRSYXdjOXNEeVhZYTZqMXk2a0tPMWN5UDE5WlpCT2Nfejhod3NIcUxRNWg5dTB1QnhpYVprWGY1SV9mcDZ5N1ZlalNOa3RsTVRKZFFlZzlsSHdIQWVJQmg5QjRyUXNNeC1sa1lPNmJsT3lUekR6SkE?oc=5",
+       "titre": "London’s FTSE 100 slides to near 3-week low ahead expected BoE hike",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObURQVkRFbmNKZVhXZmVOWmphS25BTFBGdUw3VDdfZG1NOXd2S3I4QVhZc2VyMW1jdktZc1N3bjNJaFpzNWlIT25iQjh1blI5UzlwanVKXzdLNVpjZlFhOGRFcmwzWmFCcEozUXVOS01EQklzcm9yX2NMcURqNHZFcmVSOGs3S3JTeVhYWk1ZNnNUbC1ELVkxcUNqYWNDSGpMTjFSU3Rjd2tOYkVwTUdWbVlIT3pHUm9P?oc=5",
        "source": "Investing.com"
+      },
+      {
+       "titre": "FTSE 100 Eyes A Higher Open As BoE Decision Looms",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnZWWWhYZVc4RVZvSkxPX29VMm5Db0N6ZDY2R0JaeVRFNENLUXAtR2JiLW5wTTBKRGx1NXprUXotVEY1N19teUZvZEJ0bDdsMEs3UE9kQktXT2plVFFIdkczektxUUIyZVZwOTUwenA0ak44U0llaUZzNHZlNXZETFpUcjI?oc=5",
+       "source": "Finimize"
+      },
+      {
+       "titre": "1-2 Hikes Not Enough to Stop 'Steamroller of an Economy,' Says Win Thin",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-16/one-to-two-hikes-not-enough-says-win-thin-video",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+       "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+       "source": "MarketWatch"
       }
      ]
     },
     {
-     "texte": "Macroéconomie : John Williams, président de la Fed de New York, estime que les taux devront encore monter face à une inflation « constamment trop élevée ». JPMorgan abaisse à 7 700 points son objectif 2027 pour le S&P 500, le plus bas de Wall Street, et Bank of America appelle à prendre plus au sérieux le risque d'une récession en Chine.",
+     "texte": "Entreprises : Apple a conclu un accord de 8,5 milliards de dollars avec Micron, qui produira en Virginie de la mémoire pour ses modems cellulaires. L'action Micron a bondi, à la veille de ses résultats attendus jeudi soir. AppLovin rachète par ailleurs Criteo à 27,50 dollars par action, et UnitedHealth publie des perspectives 2027 mitigées.",
      "articles": [
       {
-       "titre": "Fed’s Williams Says More Tightening Needed to Curb ‘Too High’ Inflation",
-       "url": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmRsUURFemhwbmJpMmRxQnFrVEQwUEdEZENRYy1QZ0FIS25yZllNbXBiakhWb0g1WVItOWg0S0d3VU93OWpFRVhPZVhFaUtaQ2t6SDExemdnX255aEU0ZnUyb3ZpbzJuMEdDWXIwTTZjVnlweVhkYmFNOTU1b0xLVENxOVZSNnQ1b1VQQjB3OFdLOUJsNll0dlZMUnVGTXRXZ1JtUDVGTFJRQVUzR1lCTA?oc=5",
-       "source": "Bloomberg.com"
-      },
-      {
-       "titre": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade",
-       "source": "Bloomberg Markets"
-      }
-     ]
-    },
-    {
-     "texte": "Tech et automobile : les Vingt-Sept ont voté en faveur de la généralisation de la conduite assistée de Tesla en Europe, une décision que la Commission doit encore approuver. Mistral annonce un financement de 229 millions d'euros pour ses capacités de calcul, avec une garantie de l'État français, et Apple commence à expédier des Mac mini fabriqués à Houston.",
-     "articles": [
-      {
-       "titre": "Conduite assistée : l’UE ouvre la voie à Tesla pour déployer sa technologie en France et dans le reste de l’Europe",
-       "url": "https://www.liberation.fr/economie/transports/conduite-assistee-les-vingt-sept-ouvrent-la-voie-a-tesla-pour-deployer-sa-technologie-en-france-et-dans-le-reste-de-leurope-20261215_SY4J5GJUP5HUZKZ6JXRU7AC2E4/",
-       "source": "Libération Économie"
-      },
-      {
-       "titre": "Pour \"renforcer les capacités de calcul souveraines en Europe\", Mistral annonce un financement de 229 millions d'euros grâce à un soutien de l'État",
-       "url": "https://www.bfmtv.com/economie/entreprises/pour-renforcer-les-capacites-de-calcul-souveraines-en-europe-mistral-annonce-un-financement-de-229-millions-d-euros-grace-a-un-soutien-de-l-etat_AD-202612150822.html",
-       "source": "BFM Business"
-      },
-      {
-       "titre": "Apple starts shipping first U.S.-made Mac minis from Houston",
-       "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+       "titre": "Apple announces $8.5 billion deal with Micron for memory",
+       "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
        "source": "CNBC"
-      }
-     ]
-    },
-    {
-     "texte": "Finance et entreprises : Crédit Agricole déprécie de 372 millions d'euros Leasys, sa coentreprise de location automobile avec Stellantis. UnitedHealth publie des prévisions 2027 mitigées. Au Royaume-Uni, la Banque d'Angleterre et le régulateur des marchés dévoilent leur feuille de route sur la tokenisation, tandis que la SEC laisse WisdomTree tokeniser un ETF sur les actions américaines.",
-     "articles": [
-      {
-       "titre": "Crédit Agricole encaisse une perte de 372 millions d'euros sur Leasys, sa coentreprise avec Stellantis",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/credit-agricole-encaisse-une-perte-de-372-millions-deuros-sur-leasys-sa-coentreprise-avec-stellantis-2268072",
-       "source": "Les Echos"
       },
       {
-       "titre": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-       "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+       "titre": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+       "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
        "source": "CNBC Résultats"
       },
       {
-       "titre": "Tokenisation de la finance : la City passe à la vitesse supérieure",
-       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/tokenisation-de-la-finance-la-city-passe-a-la-vitesse-superieure-2268083",
-       "source": "Les Echos"
+       "titre": "Why Criteo Stock Jumped Today",
+       "url": "https://www.fool.com/investing/2026/12/16/why-criteo-stock-jumped-today/?source=iedfolrf0000001",
+       "source": "The Motley Fool"
       },
       {
-       "titre": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-       "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+       "titre": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+       "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+       "source": "CNBC Résultats"
+      }
+     ]
+    },
+    {
+     "texte": "Conjoncture : l'Insee constate un petit rebond de la croissance française en fin d'année, mais alerte sur une « morosité tenace » dans les prochains mois. En Allemagne, la croissance du secteur privé ralentit. À Singapour, la hausse des exportations non pétrolières a nettement freiné en novembre, sous les 51,1 % attendus et après 79,8 % en octobre.",
+     "articles": [
+      {
+       "titre": "Emploi, Céline Dion, paquebot… L’économie française en eaux troubles pour 2027",
+       "url": "https://www.liberation.fr/economie/emploi-celine-dion-paquebot-leconomie-francaise-en-eaux-troubles-pour-2027-20261216_CANPHXGJFRAZLBONF2XMFUCQYE/",
+       "source": "Libération Économie"
+      },
+      {
+       "titre": "DAX Index Slips; German Private Sector Growth Slows",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUlOSy1PWXhLVmtWcFZMYURoR0dETGctQTNwcjJDZHhMMlZncU9YMlBIdnhCM0NqNWRRdHdMaEhfM1lKWW5SV00yb0tBUzVlaTVqTVhyMldJN3NaV1JEVGhLTXdSRkNGUU0tX05Xcm1kTEp0MzA4LVZkNGRGQjZpMzl0UE1pM3U5dlhOMkZWTDE3RXdjQnRhZUx4NHpUSmJKSUs0bDZn?oc=5",
+       "source": "www.marketscreener.com"
+      },
+      {
+       "titre": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+       "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
        "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "texte": "Pétrole et assurance : l'Iran étend ses attaques contre les navires marchands au Moyen-Orient, mais les flux de pétrole restent solides. L'Opep rejette les prévisions d'un excédent mondial de brut. Selon Swiss Re, le coût des catastrophes naturelles passe sous les 100 milliards de dollars pour la première fois en sept ans, faute d'ouragans majeurs dans l'Atlantique.",
+     "articles": [
+      {
+       "titre": "Iran Broadens Tanker Attacks But Oil Flows Holding",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Catastrophes naturelles : El Niño va-t-il faire baisser la facture des assureurs ?",
+       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/catastrophes-naturelles-el-nino-va-t-il-faire-baisser-la-facture-des-assureurs-2268124",
+       "source": "Les Echos"
       }
      ]
     }
    ]
   },
   "science": {
-   "titre": "AVC, tumeurs cérébrales, Parkinson : le cerveau domine l'actualité scientifique",
+   "titre": "Un supraconducteur fonctionne à une température record, proche du point de congélation de l'eau",
    "points": [
     {
-     "texte": "AVC : un essai publié dans le New England Journal of Medicine repousse jusqu'à 72 heures une fenêtre de traitement que l'on pensait fermée après 24 heures.",
+     "texte": "Physique : un composé d'hydrogène, de lanthane et de scandium conduit parfaitement l'électricité à des températures proches du point de congélation de l'eau. C'est la température la plus élevée observée à ce jour pour un supraconducteur.",
      "articles": [
       {
-       "titre": "AVC : on pensait la fenêtre de traitement fermée après 24 heures, un essai la repousse jusqu'à 72 heures",
-       "url": "https://www.futura-sciences.com/sante/actualites/maladies-cardiovasculaires-avc-on-pensait-fenetre-traitement-fermee-apres-24-heures-essai-repousse-jusqua-72-heures-k8p9-140166/#xtor%3DRSS-8",
+       "titre": "Superconductor discovered that works at highest temperature yet",
+       "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      }
+     ]
+    },
+    {
+     "texte": "Médicaments : testé pour la première fois chez des patients gravement malades de la grippe, le Tamiflu pourrait réduire leurs chances de survie. Chez des souris obèses, une molécule naturelle a diminué l'appétit et la masse grasse sans les effets secondaires des traitements GLP-1.",
+     "articles": [
+      {
+       "titre": "Tamiflu may worsen survival among people who are critically ill with flu",
+       "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      },
+      {
+       "titre": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+       "url": "https://www.nature.com/articles/d41586-026-04072-1",
+       "source": "Nature"
+      }
+     ]
+    },
+    {
+     "texte": "Santé et éthique : une étude animale sur l'édition génétique a été rétractée. Ses auteurs n'avaient pas signalé avoir administré la thérapie à une fillette en Chine, qui est décédée. Une autre étude, menée dans 204 pays et territoires entre 1990 et 2023, montre que les lombalgies pèsent davantage sur les femmes.",
+     "articles": [
+      {
+       "titre": "Gene-editing animal study retracted following death of child",
+       "url": "https://www.nature.com/articles/d41586-026-04134-4",
+       "source": "Nature"
+      },
+      {
+       "titre": "Lombalgie : les femmes confrontées à un fardeau d’invalidité plus important, les chiffres sont alarmants",
+       "url": "https://www.futura-sciences.com/sante/actualites/mal-dos-lombalgie-femmes-confrontees-fardeau-invalidite-plus-important-chiffres-sont-alarmants-140246/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Cerveau : des scientifiques ont découvert que le cerveau pourrait posséder une défense naturelle contre des tumeurs cérébrales agressives. Une autre découverte pourrait expliquer certains symptômes méconnus de la maladie de Parkinson, au-delà des tremblements et de la rigidité.",
+     "texte": "Système solaire : une molécule susceptible d'éclairer les origines de la vie a été détectée pour la première fois sur Titan, lune de Saturne. Des indices retrouvés en Antarctique confirment aussi la tempête solaire géante survenue il y a 14 300 ans, soupçonnée depuis 2023 grâce à des arbres fossiles des Alpes françaises.",
      "articles": [
       {
-       "titre": "Scientists discover the brain’s secret weapon against cancer",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-       "source": "ScienceDaily"
+       "titre": "Titan, cette « Terre primitive au congélateur », livre un nouvel indice sur les origines de la vie",
+       "url": "https://www.futura-sciences.com/sciences/actualites/titan-titan-cette-terre-primitive-congelateur-livre-nouvel-indice-origines-vie-140252/#xtor%3DRSS-8",
+       "source": "Futura"
       },
       {
-       "titre": "Parkinson : cette découverte dans le cerveau pourrait expliquer certains symptômes méconnus et invalidants de la maladie",
-       "url": "https://www.futura-sciences.com/sante/actualites/parkinson-parkinson-cette-decouverte-cerveau-pourrait-expliquer-certains-symptomes-meconnus-invalidants-maladie-140196/#xtor%3DRSS-8",
+       "titre": "En 2023, des arbres fossiles de la Durance révèlent une tempête solaire géante : la preuve décisive vient d’être retrouvée en Antarctique",
+       "url": "https://www.futura-sciences.com/planete/actualites/terre-2023-arbres-fossiles-durance-revelent-tempete-solaire-geante-preuve-decisive-vient-etre-retrouvee-antarctique-140210/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Climat : la réduction de 80 % des émissions de soufre des navires aurait révélé davantage de réchauffement que prévu. Les modèles climatiques pourraient avoir fortement sous-estimé cet effet.",
+     "texte": "Préhistoire et Antiquité : l'analyse d'ossements trouvés en France suggère que les Néandertaliens décharnaient leurs morts, mais probablement pas pour les manger. En Chine centrale, des outils de pierre élaborés sont datés de 146 000 ans. Les rayons X et l'intelligence artificielle pourraient enfin permettre de lire les rouleaux romains ensevelis par le Vésuve.",
      "articles": [
       {
-       "titre": "Cleaning up ships’ pollution caused even more warming than we thought",
-       "url": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "Neanderthals removed the flesh of their dead – but probably not for food",
+       "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
-      }
-     ]
-    },
-    {
-     "texte": "Paléontologie : un prédateur d'un mètre de long, vieux de 415 millions d'années, est confirmé comme le plus grand scorpion connu. À Taïwan, un fragment de mâchoire fait remonter l'histoire du crocodile marin à plus de 400 000 ans.",
-     "articles": [
+      },
       {
-       "titre": "A scorpion the size of a coffee table roamed Earth before trees existed",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+       "titre": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "World’s oldest saltwater crocodile fossil found in Taiwan",
-       "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      }
-     ]
-    },
-    {
-     "texte": "Terre et vivant : des cristaux d'Australie-Occidentale suggèrent que la Terre formait déjà des continents et recyclait sa croûte il y a plus de 4 milliards d'années. Chez les rats-taupes nus, la peau assure parfois un cinquième de la respiration.",
-     "articles": [
-      {
-       "titre": "Earth’s oldest crystals are rewriting our planet’s origin story",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+       "titre": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
        "source": "ScienceDaily"
-      },
-      {
-       "titre": "Naked mole rats can breathe through their skin",
-       "url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
       }
      ]
     }
    ]
   },
   "spatial": {
-   "titre": "Le télescope spatial Roman arrive à destination et réussit à masquer la lumière d'une étoile",
+   "titre": "L'Europe reçoit le feu vert politique pour développer son propre transport d'équipages",
    "points": [
     {
-     "texte": "Le télescope Roman de la NASA a atteint sa position dans l'espace lointain, après la diffusion de ses premières images. Il a aussi démontré sa capacité à bloquer plus de 99,9999 % de la lumière d'une étoile, ce qui pourrait révéler des planètes jusqu'ici impossibles à photographier.",
+     "texte": "Vols habités : l'Agence spatiale européenne (ESA) a reçu un mandat politique pour commencer à développer un transport d'équipages indépendant, au nom de l'autonomie spatiale. Elle cherche aussi un nouvel usage pour le matériel prévu pour la station Gateway.",
      "articles": [
       {
-       "titre": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-       "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
-       "source": "Space.com"
-      },
-      {
-       "titre": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-       "source": "ScienceDaily"
+       "titre": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+       "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+       "source": "NASASpaceflight"
       }
      ]
     },
     {
-     "texte": "SpaceX prépare le lancement par une Falcon, depuis Vandenberg, de satellites de transmission de données pour la Space Force. USSF-491 est la huitième mission consacrée à l'ossature du réseau Space Data Network.",
+     "texte": "Lancements : SpaceX a programmé depuis Vandenberg la mission USSF-491, huitième mission de soutien au réseau de satellites de données de l'US Space Force. Seagate Space et LEAP ont par ailleurs signé un protocole d'accord pour développer les lancements en mer.",
      "articles": [
       {
        "titre": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
        "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
        "source": "Spaceflight Now"
-      }
-     ]
-    },
-    {
-     "texte": "Station spatiale internationale : les quatre membres d'équipage de Crew-13 déplaceront leur capsule Dragon vers un autre port d'amarrage le lundi 21 décembre, afin de libérer le port avant du module Harmony.",
-     "articles": [
-      {
-       "titre": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-       "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-       "source": "NASA"
-      }
-     ]
-    },
-    {
-     "texte": "Système solaire : au cours de ses six premiers mois, la mission IMAP de la NASA a repéré de nouvelles structures dans l'héliosphère. Sur Mars, les 25 ans de données de la sonde Odyssey, désormais hors service, pourraient aider à localiser des points chauds potentiellement habitables.",
-     "articles": [
-      {
-       "titre": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-       "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-       "source": "NASA"
       },
       {
-       "titre": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-       "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+       "titre": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+       "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+       "source": "SpaceNews"
+      }
+     ]
+    },
+    {
+     "texte": "Observation de la Terre : le satellite Terra de la NASA a livré une dernière image, celle du delta du Mississippi. Elle conclut près de 27 ans d'observation des terres, des océans et de l'atmosphère.",
+     "articles": [
+      {
+       "titre": "Terra’s Parting Shot",
+       "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+       "source": "NASA"
+      }
+     ]
+    },
+    {
+     "texte": "Recherche de vie : selon une nouvelle étude, la lumière de l'étoile TRAPPIST-1 peut imiter des signes de vie sur ses planètes et tromper les astronomes. La NASA explore une autre piste : repérer des océans lointains grâce à la lumière que reflète leur surface.",
+     "articles": [
+      {
+       "titre": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
+       "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
        "source": "Space.com"
+      },
+      {
+       "titre": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+       "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+       "source": "NASA"
       }
      ]
     }
    ]
   },
   "hotellerie": {
-   "titre": "Les transactions hôtelières se multiplient de Verbier à Sydney, et Belambra vise 400 millions d'euros de chiffre d'affaires",
+   "titre": "Les transactions dominent, avec la vente de Fletcher Hotels aux Pays-Bas et du Château Montebello au Québec",
    "points": [
     {
-     "texte": "Transactions en Europe : MAYA Private Capital Investments acquiert l'Hotel Bristol à Verbier et Optimus Alliance reprend The Pinnacle Athens. En France, Turenne Hôtellerie achète les murs et le fonds de L'Eautel Toulon Centre Port, et les Hôtels Littéraires rachètent la Truffe Noire à Brive pour y créer un hôtel dédié à Colette.",
+     "texte": "Transactions en Europe : Sunday PropTech acquiert Fletcher Hotels, premier groupe hôtelier des Pays-Bas. En Grèce, Premia Properties achète quatre hôtels pour 233,8 millions d'euros. En Suisse, MAYA rachète les murs et le fonds de l'Hotel Bristol à Verbier, et les copropriétaires du Park Hyatt Zurich refinancent l'hôtel avec l'aide d'Aareal Bank.",
      "articles": [
       {
-       "titre": "MAYA Private Capital Investments acquires Hotel Bristol in Verbier",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTI3Wm5YUnFSSlZYc0FWLTRpTTl0RzdjalFFWjliTGw1QTZaWThWb3pYTnRVOV9LUHFqaTNDM1JXYmNwcVk1X05YWjljN2FjNjZ3Z1lBaWNhSmtNTVdYOGF5SFkxd015SXk5ZFA5Y0NfNzdaV3c5OFJuVGdjNGxhdnEyU1pRd0FJMTUwVEp3?oc=5",
-       "source": "Boutique Hotel News"
+       "titre": "Sunday PropTech acquires Fletcher Hotels, the largest hotel group in the Netherlands",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZG9DNDhVU1g1dDNydGpGRXFiVmpodktsR2dMWFlmSkpRTkRaalZwQlF4RjUwLUNyV0daVGRYWm52QlFBVUw5MFI5c09RR0lGb2dzWnM3YXN2ZGt4ZWhzRFJlMTFURl9EdGFCeUpjN1FhaUxMelFpWEJvNmg0dFdOSW1lZ1pSZmE3UXlpdmdZNW5CQURSTGZmdEg0bFp5X0xqS09YaDdVZFVzUmRJdnRHTmpPemZ3dUlGLXBVME9R?oc=5",
+       "source": "Leaders League"
       },
       {
-       "titre": "Optimus Alliance acquires The Pinnacle Athens, expanding its Greek hospitality portfolio",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzZOSWhpX05wMXhlVldOZm9PcUJtTXJvRVZfQ0pheGhZTFg0QnJkWTY5YVpvaHJQcEhsUHI1STBxczRfcngtN2x1MVdDNlRkTkNUVUxsTG9XV3NBNDVhZmd0M2F5UzNvU3hLNFdFa3hwOWVCYnktVXJqWlZsSzJsZkVXWFBqZ0w2TkREampydm8zdlE?oc=5",
-       "source": "Travel Daily News International"
+       "titre": "AKL Advises Premia Properties on EUR 233.8 Million Acquisition of Four Hotels in Greece",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYTJ1MzdxM1QxekFLSmZVUkZEV2ZNQVZZNUxHSWxCam95NDc2SGZUa3hlZFp3SUs1OFdrUHdWNzAzdnZFQmx3MDBuYVlBa3c5T0x6VjFMWWhEZmM2ZjZmRTZfNi1CQ0daUmZzWTdBTndqVmRiQ3d1Wl9zMUdJWHIzaGhzTXBSVVZ1RmpONHlBTnZQWlJtbk11blZOemExYjI0RmRLUEt2RTRaeU0wd0g0dGNTLXFtVDNET2o4SnpzVlNGM3ZWWGtXc0pvdEpEZw?oc=5",
+       "source": "CEE Legal Matters"
       },
       {
-       "titre": "Turenne Hôtellerie acquiert murs et fonds de L'Eautel Toulon Centre Port",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDJDN3VnT0R1Z0cyUTdtV21ncGFUd0R5d0Y5VmFsMmt2Z2lHb3dxejZZNEZEeC1kbm0tS0NvOHQwVDJhQ09Va28tUjVFMWc0U1VDVFFzMUE4YlVqTklCRjNSa1lmelIzRWJpbWJEY0lmYXhJdW1WdTVzakdZUnlTd05IV201ekJYVUFnNWZ3cDVWVElyN0hhUVNyM0czcWlSS2hTbVBMVWp5TVVPdWtPSEpzNWZ0UQ?oc=5",
-       "source": "Hospitality ON"
+       "titre": "Hotel Bristol Verbier : MAYA rachète murs et fonds",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTW1GVVVGUVlLcVFWZmNoT3BYTURNeHZRYU4yTG9tbzUyMEs0OG13aFJJS2hZRkZnal9kdTVmQ3JDWjh2RUhrQzNsUXVIX1ZwQWxXR0owZ1RJWER2UTJUc19iWEpHa2VGS2dkRlBuVGlvaTYxbkFXVmVmbVN5LWs4eTFCX3k?oc=5",
+       "source": "La Tribune de l'Hôtellerie"
       },
       {
-       "titre": "la Truffe Noire rachetée par les Hôtels Littéraires, un hôtel dédié à Colette va voir le jour à Brive",
-       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONktvaGNVWEZ3OG1KUnVzVmp2bzlzMUdueURYUnJ1LUdnaHZReGV6VmpidEVCQzhwVXdXT2lza2RKTHNJckFXbGxSUjVvd0JiM0p2OXlYR1QzV3pPYjNqWFh6RGpDWWRxZk4yZTZ6Vi1Gd2tscF9tRzhvZjk0Q0pMMHlfQU5qR0V1M00xRG04dW56QzJUMkdrRWhJN1FGaVFnSVk1RWllaG8tdGh1VVJmTFFGVExBUmpUSnpEeFphZG9ndE01Z0w1bnpDVlVQNkxsOFZoa2VURzBOVTEzblJyNU8wc1JQZXg5M3VOTVluV1RjdHdtYjludVhTYTVkcmM1VzlXLXdGc0prcXIwd3NyTzVOeTE?oc=5",
-       "source": "La Montagne"
+       "titre": "News | Joint owners of Park Hyatt Zurich refinance Swiss hotel with help from Aareal Bank",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHJ1SUZ1V3dIa19XamtyRmMyNDRHRENRZ2UtdUVCM0tkZGRmajFvSm9LS29vWVBvQ0ZzeGg2emtFdktDVU40b0tOU2w2Z2E5OGtwUy1SbHl4Um52Sm1VWTROUE5YQ3pTemNGYTAwbFB4dWtsZDRkWjQ1YWN6SVU1S2sxX000TmV1SDVHMzd5VlloN1R6VTdlSG44M0RjcGc4NWw3c3V2QVM1eHZ5SmJMZTA0QzJ0MmRJeW5RWmRtOGM?oc=5",
+       "source": "CoStar"
       }
      ]
     },
     {
-     "texte": "Transactions hors d'Europe : la NRL achète un hôtel de l'aéroport de Sydney pour 115 millions de dollars, et SkyCity boucle la vente du Grand Hotel d'Auckland pour 124 millions de dollars américains. En Californie, Marcus Hotels & Resorts acquiert le Hotel Paseo, 150 chambres, à Palm Desert.",
+     "texte": "Transactions en Amérique du Nord et en Australie : Westmont Hospitality achète le Château Montebello pour 30,5 millions de dollars. Marcus Hotels & Resorts acquiert l'Hotel Paseo (150 chambres) à Palm Desert, en Californie. À Sydney, la NRL s'offre un hôtel d'aéroport pour 115 millions de dollars.",
      "articles": [
+      {
+       "titre": "Le Château Montebello vendu pour 30,5 millions de dollars à Westmont Hospitality",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPajJreVR2X1UtbEptSzZqaHdjVXNieGNGMWJDdzhSVXJOX2xBSzlaRndhVkRGY2xVSDBEdWxVcHduRjVfdDY1QTF0WGVaSEVZdDdTUzFQdkxhWEVHdE1tUEV1TWdmNVZHWTlaTjV6WGFKbGpxZ25BM1RFalY0T0U2NG9UT19qYjdfaVc3SE9KSGlyTTUyS256WEx5RmRsUzVxcndQRkRB?oc=5",
+       "source": "TVA Gatineau"
+      },
+      {
+       "titre": "Marcus Hotels & Resorts acquires Marriott hotel in Southern California",
+       "url": "https://www.hoteldive.com/news/marcus-hotels-resorts-acquires-hotel-paseo-california/885996/",
+       "source": "Hotel Dive"
+      },
       {
        "titre": "News | NRL buys Sydney airport hotel for $115 million in property portfolio expansion",
        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTHpnQmdCaXB3UXFzdTR3enBOS1FkdmE0OEFVa2lyQ2laTVpYd0pwUndoeUxWVmw3VVFGU3hZTFM4U1I3SGVhdG9wa0lEcmpNU240bFZIUERxSWU2V3F4akVLNXpXWXVleW9LcFJ6a01yZ21EZzE3bTdoSjdFSmVEM1NVN3dvLWJnMnBzYVZoVGJnZTZFZnFqVENOUGZRMVJOOHJ1SmplYTNJUE9ub0l3V1duX1BDX3dmazBr?oc=5",
        "source": "CoStar"
-      },
+      }
+     ]
+    },
+    {
+     "texte": "Nominations : Marriott réorganise sa direction avant le départ à la retraite de Drew Pinto, avec Naveen Manga à la technologie mondiale et Lucy Werner au commercial. Christophe Laure, directeur général de l'InterContinental Paris Le Grand, reçoit la Légion d'honneur. United confie son programme de fidélité MileagePlus à Vasu Raja, ancien d'American Airlines.",
+     "articles": [
       {
-       "titre": "SkyCity completes US$124m sale of The Grand Hotel in Auckland",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oZHRvcFpKMUF4OXRqMUQ5UkVMUVVaYXVYMVRGV1QzbG5HQjJjNDZKZEpyeU1DV0pHSGoxVmhxUmVhVGQxTjdwMkpZeXZCaDNrSlZ1VFJOcldFcC1XRVVPWDNPMkhBZHNoNkJVWV9Sc3hEX2ptOVJxU1Q1Nk9zTnc?oc=5",
-       "source": "Focus Gaming News"
-      },
-      {
-       "titre": "Marcus Hotels & Resorts acquires Marriott hotel in California",
-       "url": "https://www.hoteldive.com/news/marcus-hotels-resorts-acquires-hotel-paseo-california/885996/",
+       "titre": "Marriott taps execs to lead restructured tech, commercial operations",
+       "url": "https://www.hoteldive.com/news/marriott-restructures-technology-commercial-operations-appoints-executives/886082/",
        "source": "Hotel Dive"
-      }
-     ]
-    },
-    {
-     "texte": "Investissement et financement : Hunter Point prend 12 à 15 % de KSL, investisseur hôtelier de 26 milliards de dollars. À Abu Dhabi, un groupe de tourisme et d'hôtellerie approuve un plan de refinancement de 1,86 milliard de dirhams.",
-     "articles": [
-      {
-       "titre": "Hunter Point buys 12-15% stake in $26B hotels investor KSL",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzRQZTN6akt2Zk9EUkxzR0RyNlgzOWx6ZUNGaVNSOWZTTnQ2YlR6ZWxjbHdUV0EyQ2wwcUdCRzdKSnhjemltaU9UcXdBWE1zTm40YXYtekZvc2U4Ry1ZSUw2eXoxVlc3cmFXcHhXdkZBOXNwdThnYkdoYlloaUQzcmlMMDdpNXpsSExkWEpNTF9YTUht?oc=5",
-       "source": "Dealroom"
       },
       {
-       "titre": "Abu Dhabi tourism, hotels firm approves Dh1.86 billion refinancing plan",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFhxVVJFdzRhY0hhNHFUNlp3VUh4SzBISU5wRlVHdTMwTWFTWHVBR3l4VXZyYl90WC1CaGFyWHY5SFRRYXNjMWlKSmplOHhlbE03VUJYeGpCZXR6VUp3TjJZSUtzWmNEU2NmMVE4b0d3TE1BQUtYc1hXRkk3aUx1OW5PQzVHMnc3bkRtQTA4ekdtdDVoUE1iZWQxWkpKV0tsQWxWeFFndmw4VjTSAbMBQVVfeXFMUHlNQzIzRm1SVkNOeUVwT2otOFdlS1FsdE05S2tLc3lqS2ZtdGpFYkYyY2lMekRUVVJIMHEtNmlMbWItYjg3TlA5ZVpOUzY5LU9aRTlUc2p2c19lUkVfdWRHTGo3MGpCdWthV1ZnQmwzdjlsaC1HdU12RWcwalBzRlBnTHdrcHRycGI0NjhVWDFTdkpWYlRWZGI2MDNwU3hlc1o5T3pNaHprRTRIUEc2bkFrd00?oc=5",
-       "source": "Khaleej Times"
-      }
-     ]
-    },
-    {
-     "texte": "Stratégies : Belambra vise 400 millions d'euros de chiffre d'affaires, avec cinq nouveaux clubs et 300 millions d'euros d'investissements. Patrick Mouratoglou lance Mouratoglou Signature, une marque dédiée au tennis dans des hôtels de luxe, présente dans sept destinations.",
-     "articles": [
-      {
-       "titre": "A travers Belambra 2100, le spécialiste des hôtels-clubs vise 400 millions d'euros de chiffre d'affaires",
-       "url": "https://hospitality-on.com/fr/investisseurs/travers-belambra-2100-le-specialiste-des-hotels-clubs-vise-400-millions-deuros-de",
+       "titre": "Christophe Laure, l'homme du Grand Hôtel honoré par la Légion d'honneur",
+       "url": "https://hospitality-on.com/fr/hotellerie/christophe-laure-lhomme-du-grand-hotel-honore-par-la-legion-dhonneur",
        "source": "Hospitality ON"
       },
       {
-       "titre": "Avec Mouratoglou Signature, le tennis s'invite dans l'hôtellerie de luxe",
-       "url": "https://hospitality-on.com/fr/hotellerie/avec-mouratoglou-signature-le-tennis-sinvite-dans-lhotellerie-de-luxe",
+       "titre": "United Taps Former American Airlines Exec Vasu Raja to Run MileagePlus",
+       "url": "https://skift.com/2026/12/16/united-taps-former-american-exec-vasu-raja-to-run-mileageplus/",
+       "source": "Skift"
+      }
+     ]
+    },
+    {
+     "texte": "Demande : selon un sondage de la GBTA, les voyages d'affaires ont dépassé en 2026 les attentes exprimées en septembre, en volume comme en dépenses. Une nouvelle croissance est attendue en 2027.",
+     "articles": [
+      {
+       "titre": "Les voyages d'affaires terminent 2026 au-dessus des prévisions, une croissance attendue en 2027",
+       "url": "https://hospitality-on.com/fr/distribution/les-voyages-daffaires-terminent-2026-au-dessus-des-previsions-une-croissance-attendue",
        "source": "Hospitality ON"
       }
      ]
     },
     {
-     "texte": "Nominations et distribution : le directeur général d'Hostelworld, Gary Morrison, quitte ses fonctions alors que le bénéfice stagne au niveau de 2019. François Gaillard prendra la direction générale d'ADN Tourisme début janvier 2027. Côté technologie du voyage, Flyr, spécialiste de la vente pour compagnies aériennes, cherche un repreneur.",
+     "texte": "Développement : le Maroc ajoute des lits pour la Coupe du monde 2030, surtout dans le luxe et les grandes villes hôtes, ce qui laisse Fès et le Sahara à court de chambres de milieu de gamme. MOB Hotel ouvrira au printemps 2027 à Bordeaux, dans une ancienne halle à engrais. Hilton accélère dans le lifestyle, mais avance lentement avec NoMad.",
      "articles": [
       {
-       "titre": "Hostelworld CEO Steps Down With Profit Stuck at 2019 Level",
-       "url": "https://skift.com/2026/12/15/hostelworld-ceo-steps-down-with-profit-stuck-at-2019-level/",
+       "titre": "Morocco’s 2030 World Cup Hotel Push Is Skipping the Middle",
+       "url": "https://skift.com/2026/12/16/moroccos-2030-world-cup-hotel-push-is-skipping-the-middle/",
        "source": "Skift"
       },
       {
-       "titre": "François Gaillard mène la direction générale d'ADN Tourisme",
-       "url": "https://hospitality-on.com/fr/thematiques-touristiques/francois-gaillard-mene-la-direction-generale-dadn-tourisme",
+       "titre": "MOB Hotel remet à neuf une ancienne halle à engrais à Bordeaux",
+       "url": "https://hospitality-on.com/fr/hotellerie/mob-hotel-remet-neuf-une-ancienne-halle-engrais-bordeaux",
        "source": "Hospitality ON"
       },
       {
-       "titre": "Flyr Seeks Buyer After $500 Million Airline Tech Bet: Scoop",
-       "url": "https://skift.com/2026/12/15/flyr-seeks-buyer-after-500-million-airline-tech-bet-scoop/",
+       "titre": "Hilton Is Growing Lifestyle Fast, but Taking NoMad Slow",
+       "url": "https://skift.com/2026/12/16/hilton-is-growing-lifestyle-fast-but-taking-nomad-slow/",
        "source": "Skift"
       }
      ]
