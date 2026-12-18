@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:26:39Z",
+ "generated_at": "2026-12-18T06:17:01Z",
  "sources": [
   {
    "name": "CNBC",
@@ -39,7 +39,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 42
+   "archived": 45
   },
   {
    "name": "BFM Business",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 93
+   "archived": 91
   },
   {
    "name": "Libération Économie",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 90
+   "archived": 89
   },
   {
    "name": "SpaceNews",
@@ -209,7 +209,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 75
+   "archived": 77
   },
   {
    "name": "Hospitality ON",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 46
+   "archived": 47
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 29
+   "archived": 30
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -319,7 +319,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 36
+   "archived": 35
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 88
+   "archived": 89
   },
   {
    "name": "Marchés · Europe (FR)",
@@ -369,7 +369,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 79
+   "archived": 81
   },
   {
    "name": "Marchés · Moyen-Orient",
