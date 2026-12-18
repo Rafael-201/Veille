@@ -1,97 +1,37 @@
 {
- "generated_at": "2026-12-17T06:16:37Z",
+ "generated_at": "2026-12-18T06:16:32Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "La tech et Nvidia tirent Wall Street et l'Asie, tandis que l'Europe recule avant la décision de la Banque d'Angleterre",
+   "titre": "Les banques centrales durcissent le ton face à l'inflation : la BCE et la Banque du Japon relèvent leurs taux, pendant que Micron et Nike déçoivent la Bourse.",
    "points": [
     {
-     "texte": "Marchés : Nvidia a entraîné Wall Street à la hausse mercredi, alors que la plupart des actions américaines baissaient. L'Asie a suivi jeudi, portée par la tech : le Kospi repasse au-dessus de 5 100 points malgré les ventes des investisseurs étrangers. En Inde, le Sensex a en revanche perdu 922 points, pénalisé par les banques et la technologie.",
+     "texte": "La BCE a relevé jeudi son principal taux directeur à 2,75 %, troisième hausse de l'année, face à la persistance du choc énergétique. Elle anticipe une inflation durable, alimentée par les prix de l'énergie et les hausses salariales.",
      "articles": [
       {
-       "titre": "Nvidia leads Wall Street higher, even as most of the US stock market falls",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmVZTjdkNEZvRTV3T01vNzJyRElISXFvYTVBNldRR1FvT3F2YUxuU1o0WmI3OXd5YWNESUVHVWVLRERkeC1TVlFXS2tsUFFaSFB6U3VpLXNZZzNPRFpJbDJfYnJtS1lYVjczVXlMTFI0LXo4d3JxcFVjazNVVWtqZzBCVnpkSlk?oc=5",
-       "source": "Yahoo! Finance Canada"
+       "titre": "Inquiète de l'évolution de l'inflation, la BCE relève ses taux pour la troisième fois de l'année",
+       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/la-bce-releve-ses-taux-pour-la-troisieme-fois-de-lannee-2268460",
+       "source": "Les Echos"
       },
       {
-       "titre": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPLTdPcUwtblNSTHJOTk5OUTdSS1c1VXd1aHdjazRRbF9UMUxoeGJmWXZtdVVIMW5kQ2ptZUVsVkwwLWFjQkpOdk1XRndic2kzcWdVV3JiaVU0VlNIUVVlYnVIbkZtYktMRE9pNmxIcHoydnNrODZ2Nm56aXVhMFVxek5zQUJwbWZiMlZHcXg2ZVpKRFhrcWJZOThvWWdaRF82cUZFRWh4SVltM1BpLVp3cUxTWENyNk5FbW83YW9xdFhnRTJTZ3F1ZVdPdGdTX1dTd0lIcWhSVUhzMFFubGRaZDFJd0NNcmFjZFVOdnRKaXI0U3N6eHBEMzNMdVRVQlQ1?oc=5",
-       "source": "Bakersfield.com"
+       "titre": "La BCE surprend en anticipant une inflation persistante",
+       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/la-bce-surprend-en-anticipant-une-inflation-persistante-2268558",
+       "source": "Les Echos"
       },
       {
-       "titre": "KOSPI rebounds above 5,100, so why are foreign investors still selling?",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHhDa3BzdHFadFFBZmdHbkNCbWo0cUFtZXItNTZQejFFWDl4TmdqOHprNlJnUmZxT05qMTg2MW9ILTR3Nk52MmNKRmJPdkhNV3dORDFhc0YtTjBxbnNfaEs3NDNIOEkzbHp2SHpmYnhSM3B0RVIwWE0xcjJLZVM0YUVfbUhXTGdXOHlKc0RuMTluRWFVNE5LbUN3dlp4QzRwbzgyckF5SHVOY0k?oc=5",
-       "source": "Invezz"
-      },
-      {
-       "titre": "Sensex Plunges 922 Points as Banking and Technology Stocks Drag Indian Markets Lower",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0NqajN0N3pwOE56ejJqdk5UaC12Qm1OTXZjcjd2SWZYQ05wZGVDczlkSll4RXFVVG9xX19XMWJEeW03TmtPc2xlQlVFY2F2UzJDMW9keTZOWTl6c3lOdkg3Skk2VTR1TXNUWXdJT2pZUWx3ckdjeDF6ckpsVF9SUEEzMm5XMG9yOVluZEt4dmRTb1VBY05icDh1S0hXYUVxU2hJSkFZWk5Jb0YzXzlUMFlZOA?oc=5",
-       "source": "INDIA New England News"
+       "titre": "Monetary policy decisions",
+       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+       "source": "BCE"
       }
      ]
     },
     {
-     "texte": "Banques centrales : le FTSE 100 est tombé mercredi près d'un plus bas de trois semaines, avant une hausse de taux attendue de la Banque d'Angleterre. Aux États-Unis, la Fed a relevé ses taux d'un quart de point la semaine dernière, pour la deuxième fois de l'année, face à une inflation supérieure à son objectif de 2 % depuis près de six ans.",
+     "texte": "La Banque du Japon porte ses taux à un plus haut de 31 ans, alors que l'inflation globale grimpe à 2,5 % (contre 2,3 %). À Singapour, la croissance des exportations hors pétrole a nettement ralenti en novembre, bien en dessous des 51,1 % attendus.",
      "articles": [
       {
-       "titre": "London’s FTSE 100 slides to near 3-week low ahead expected BoE hike",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObURQVkRFbmNKZVhXZmVOWmphS25BTFBGdUw3VDdfZG1NOXd2S3I4QVhZc2VyMW1jdktZc1N3bjNJaFpzNWlIT25iQjh1blI5UzlwanVKXzdLNVpjZlFhOGRFcmwzWmFCcEozUXVOS01EQklzcm9yX2NMcURqNHZFcmVSOGs3S3JTeVhYWk1ZNnNUbC1ELVkxcUNqYWNDSGpMTjFSU3Rjd2tOYkVwTUdWbVlIT3pHUm9P?oc=5",
-       "source": "Investing.com"
-      },
-      {
-       "titre": "FTSE 100 Eyes A Higher Open As BoE Decision Looms",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnZWWWhYZVc4RVZvSkxPX29VMm5Db0N6ZDY2R0JaeVRFNENLUXAtR2JiLW5wTTBKRGx1NXprUXotVEY1N19teUZvZEJ0bDdsMEs3UE9kQktXT2plVFFIdkczektxUUIyZVZwOTUwenA0ak44U0llaUZzNHZlNXZETFpUcjI?oc=5",
-       "source": "Finimize"
-      },
-      {
-       "titre": "1-2 Hikes Not Enough to Stop 'Steamroller of an Economy,' Says Win Thin",
-       "url": "https://www.bloomberg.com/news/videos/2026-12-16/one-to-two-hikes-not-enough-says-win-thin-video",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-       "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "texte": "Entreprises : Apple a conclu un accord de 8,5 milliards de dollars avec Micron, qui produira en Virginie de la mémoire pour ses modems cellulaires. L'action Micron a bondi, à la veille de ses résultats attendus jeudi soir. AppLovin rachète par ailleurs Criteo à 27,50 dollars par action, et UnitedHealth publie des perspectives 2027 mitigées.",
-     "articles": [
-      {
-       "titre": "Apple announces $8.5 billion deal with Micron for memory",
-       "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+       "titre": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
        "source": "CNBC"
-      },
-      {
-       "titre": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-       "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
-       "source": "CNBC Résultats"
-      },
-      {
-       "titre": "Why Criteo Stock Jumped Today",
-       "url": "https://www.fool.com/investing/2026/12/16/why-criteo-stock-jumped-today/?source=iedfolrf0000001",
-       "source": "The Motley Fool"
-      },
-      {
-       "titre": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-       "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-       "source": "CNBC Résultats"
-      }
-     ]
-    },
-    {
-     "texte": "Conjoncture : l'Insee constate un petit rebond de la croissance française en fin d'année, mais alerte sur une « morosité tenace » dans les prochains mois. En Allemagne, la croissance du secteur privé ralentit. À Singapour, la hausse des exportations non pétrolières a nettement freiné en novembre, sous les 51,1 % attendus et après 79,8 % en octobre.",
-     "articles": [
-      {
-       "titre": "Emploi, Céline Dion, paquebot… L’économie française en eaux troubles pour 2027",
-       "url": "https://www.liberation.fr/economie/emploi-celine-dion-paquebot-leconomie-francaise-en-eaux-troubles-pour-2027-20261216_CANPHXGJFRAZLBONF2XMFUCQYE/",
-       "source": "Libération Économie"
-      },
-      {
-       "titre": "DAX Index Slips; German Private Sector Growth Slows",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUlOSy1PWXhLVmtWcFZMYURoR0dETGctQTNwcjJDZHhMMlZncU9YMlBIdnhCM0NqNWRRdHdMaEhfM1lKWW5SV00yb0tBUzVlaTVqTVhyMldJN3NaV1JEVGhLTXdSRkNGUU0tX05Xcm1kTEp0MzA4LVZkNGRGQjZpMzl0UE1pM3U5dlhOMkZWTDE3RXdjQnRhZUx4NHpUSmJKSUs0bDZn?oc=5",
-       "source": "www.marketscreener.com"
       },
       {
        "titre": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -101,21 +41,71 @@
      ]
     },
     {
-     "texte": "Pétrole et assurance : l'Iran étend ses attaques contre les navires marchands au Moyen-Orient, mais les flux de pétrole restent solides. L'Opep rejette les prévisions d'un excédent mondial de brut. Selon Swiss Re, le coût des catastrophes naturelles passe sous les 100 milliards de dollars pour la première fois en sept ans, faute d'ouragans majeurs dans l'Atlantique.",
+     "texte": "Micron a publié des résultats supérieurs aux attentes, avec un chiffre d'affaires plus que quadruplé grâce à la demande liée à l'IA, mais l'action a perdu plus de 6 % après la clôture. Nike a manqué les estimations de bénéfice et de chiffre d'affaires, avec des ventes en baisse sur tous ses marchés clés, notamment en Grande Chine.",
      "articles": [
+      {
+       "titre": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+       "source": "CNBC Résultats"
+      },
+      {
+       "titre": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+       "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+       "source": "CNBC Résultats"
+      },
+      {
+       "titre": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+       "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+       "source": "CNBC Résultats"
+      },
+      {
+       "titre": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+       "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "texte": "Après le net rebond de Wall Street porté par l'IA, les Bourses asiatiques progressent modestement, tandis que Paris a fini en hausse entre IA et BCE. Au Brésil, l'Ibovespa a gagné 0,87 % à 165 026 points ; en Inde, le Sensex recule de 358 points avec un Brent proche de 90 dollars.",
+     "articles": [
+      {
+       "titre": "Asian stocks post modest gains after big Wall Street jump",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd21NWHB2bXA2dk9XZzFESlY4QnNVMy1yTkdhTkR0aXItWkktUFVqS3Jha1VSN21Lc0JiSU1WS2FIakZ4QmxNbFROVVQ4aHN5T1pSMGVVMWtTUDE5N3l3T3hLSW9zMDltc1lVU05qU3NBdUhlYUFpU1U2U0xEV3ZsRjBlc2w?oc=5",
+       "source": "Financial Times"
+      },
+      {
+       "titre": "La Bourse de Paris finit en hausse, entre IA et BCE",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWkVQbVJ5SGhraTg3SGo4WVhXRUJ4UF82UzhNaU9ZQWpWRTFmN2YxWHdnZmpCOWJUT0lzMzJ1Zl83VkJZbkItVGduQ0lsVEhHd1RzbF92V3RVUGtEUVd5YkhTU3V6VWU5LWVFZm1WLVZpV0VETHdsbndVblhCMXhnNTRYZDBqR2FwSzhSQXpEVWtwNzNnUXdsak9UTUplaW5vbUJJZy1n?oc=5",
+       "source": "France 24"
+      },
+      {
+       "titre": "Bovespa Closes 0.87% Higher at 165,026 on Oil Support",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlQwTTRvQ2dPVWFUYzNFeDhQNkdXanhGRXN3SjBLZnREQW9HY3R0OG9fU0RXWWNNSHZrUUN3dDVXdTZFNGJKMEZXdkFHU3EyaFdhQTdOOVRjZFVTalh0NEIzQ3RpeFZXaFFRNWNyRFBOVHJGVzJKTlVUSy1ndThucGdWNkNBYkNPVUJBMTN0V0JFRmJZRllJNTExU1pZRFpwSE83dGNIMXVlUU5wVGxSdkJ4R0JLYXNCRzE1Ym9Rdw?oc=5",
+       "source": "AD HOC NEWS"
+      },
+      {
+       "titre": "Sensex Slides 358 Points as Brent Crude Nears $90 a Barrel, AI-Linked Shares Rebound",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5M25iZ1BXajZId0t2ZjRsdjhqWE1la2NZXzU2aTFIU0d1SW84dXZmWnA0c2RicEo2dHl1MEtvTE5WcTNpdVlsSDdXLTV3ekZBR3k2eEtPZGpqblg3bFpYR2taUDkwUzgzSWNrRmtrNkJ0LXRWeUE?oc=5",
+       "source": "BigGo Finance"
+      }
+     ]
+    },
+    {
+     "texte": "Côté géopolitique et opérations : les États-Unis ont définitivement adopté une loi interdisant les véhicules liés à la Chine pour au moins 15 ans, l'Iran étend ses attaques contre les pétroliers sans freiner les flux de pétrole, et Imperial Brands lance des enchères après avoir refusé trois offres d'Altria et de Japan Tobacco.",
+     "articles": [
+      {
+       "titre": "\"Enjeux de sécurité nationale\": les États-Unis ferment leur marché automobile aux voitures chinoises et à leurs technologies pour au moins 15 ans",
+       "url": "https://www.bfmtv.com/economie/enjeux-de-securite-nationale-les-etats-unis-ferment-leur-marche-automobile-aux-voitures-chinoises-et-a-leurs-technologies-pour-au-moins-15-ans_AD-202612180075.html",
+       "source": "BFM Business"
+      },
       {
        "titre": "Iran Broadens Tanker Attacks But Oil Flows Holding",
        "url": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
        "source": "Bloomberg Markets"
       },
       {
-       "titre": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Catastrophes naturelles : El Niño va-t-il faire baisser la facture des assureurs ?",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/catastrophes-naturelles-el-nino-va-t-il-faire-baisser-la-facture-des-assureurs-2268124",
+       "titre": "Imperial Brands, stop au mégotage",
+       "url": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/imperial-brands-stop-au-megotage-2268552",
        "source": "Les Echos"
       }
      ]
@@ -123,134 +113,119 @@
    ]
   },
   "science": {
-   "titre": "Un supraconducteur fonctionne à une température record, proche du point de congélation de l'eau",
+   "titre": "Des origines de l'univers à celles de l'humanité, la recherche fondamentale livre plusieurs découvertes marquantes.",
    "points": [
     {
-     "texte": "Physique : un composé d'hydrogène, de lanthane et de scandium conduit parfaitement l'électricité à des températures proches du point de congélation de l'eau. C'est la température la plus élevée observée à ce jour pour un supraconducteur.",
+     "texte": "Des astronomes ont découvert par hasard la galaxie la plus chimiquement primitive jamais observée, composée presque uniquement d'hydrogène et d'hélium issus du Big Bang. La NASA a par ailleurs filmé pour la première fois en 3D le vent solaire.",
      "articles": [
       {
-       "titre": "Superconductor discovered that works at highest temperature yet",
-       "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      }
-     ]
-    },
-    {
-     "texte": "Médicaments : testé pour la première fois chez des patients gravement malades de la grippe, le Tamiflu pourrait réduire leurs chances de survie. Chez des souris obèses, une molécule naturelle a diminué l'appétit et la masse grasse sans les effets secondaires des traitements GLP-1.",
-     "articles": [
-      {
-       "titre": "Tamiflu may worsen survival among people who are critically ill with flu",
-       "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      },
-      {
-       "titre": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-       "url": "https://www.nature.com/articles/d41586-026-04072-1",
-       "source": "Nature"
-      }
-     ]
-    },
-    {
-     "texte": "Santé et éthique : une étude animale sur l'édition génétique a été rétractée. Ses auteurs n'avaient pas signalé avoir administré la thérapie à une fillette en Chine, qui est décédée. Une autre étude, menée dans 204 pays et territoires entre 1990 et 2023, montre que les lombalgies pèsent davantage sur les femmes.",
-     "articles": [
-      {
-       "titre": "Gene-editing animal study retracted following death of child",
-       "url": "https://www.nature.com/articles/d41586-026-04134-4",
-       "source": "Nature"
-      },
-      {
-       "titre": "Lombalgie : les femmes confrontées à un fardeau d’invalidité plus important, les chiffres sont alarmants",
-       "url": "https://www.futura-sciences.com/sante/actualites/mal-dos-lombalgie-femmes-confrontees-fardeau-invalidite-plus-important-chiffres-sont-alarmants-140246/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Système solaire : une molécule susceptible d'éclairer les origines de la vie a été détectée pour la première fois sur Titan, lune de Saturne. Des indices retrouvés en Antarctique confirment aussi la tempête solaire géante survenue il y a 14 300 ans, soupçonnée depuis 2023 grâce à des arbres fossiles des Alpes françaises.",
-     "articles": [
-      {
-       "titre": "Titan, cette « Terre primitive au congélateur », livre un nouvel indice sur les origines de la vie",
-       "url": "https://www.futura-sciences.com/sciences/actualites/titan-titan-cette-terre-primitive-congelateur-livre-nouvel-indice-origines-vie-140252/#xtor%3DRSS-8",
-       "source": "Futura"
-      },
-      {
-       "titre": "En 2023, des arbres fossiles de la Durance révèlent une tempête solaire géante : la preuve décisive vient d’être retrouvée en Antarctique",
-       "url": "https://www.futura-sciences.com/planete/actualites/terre-2023-arbres-fossiles-durance-revelent-tempete-solaire-geante-preuve-decisive-vient-etre-retrouvee-antarctique-140210/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Préhistoire et Antiquité : l'analyse d'ossements trouvés en France suggère que les Néandertaliens décharnaient leurs morts, mais probablement pas pour les manger. En Chine centrale, des outils de pierre élaborés sont datés de 146 000 ans. Les rayons X et l'intelligence artificielle pourraient enfin permettre de lire les rouleaux romains ensevelis par le Vésuve.",
-     "articles": [
-      {
-       "titre": "Neanderthals removed the flesh of their dead – but probably not for food",
-       "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      },
-      {
-       "titre": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+       "titre": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+       "titre": "« C’est comme un oursin, avec des pointes qui partent dans toutes les directions » : la Nasa a filmé pour la première fois en 3D le vent qui s'échappe du Soleil !",
+       "url": "https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8",
+       "source": "Futura"
+      }
+     ]
+    },
+    {
+     "texte": "Des outils en pierre trouvés à Oman pourraient provenir de groupes d'Homo sapiens sortis d'Afrique il y a environ 100 000 ans, sans descendance, leur migration ayant peut-être été freinée par un climat plus sec.",
+     "articles": [
+      {
+       "titre": "Early migration out of Africa may have stalled as the climate got drier",
+       "url": "https://www.newscientist.com/article/2605121-early-migration-out-of-africa-may-have-stalled-as-the-climate-got-drier/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      }
+     ]
+    },
+    {
+     "texte": "Les génomes bien conservés d'anciens vers marins dits « vers pénis » éclairent l'évolution animale sur 540 millions d'années. En Arctique, une bactérie nouvellement identifiée combine des traits animaux et végétaux et utiliserait l'acétone pour fixer le CO2.",
+     "articles": [
+      {
+       "titre": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
        "source": "ScienceDaily"
+      },
+      {
+       "titre": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+       "source": "ScienceDaily"
+      }
+     ]
+    },
+    {
+     "texte": "Des chercheurs de Stanford ont identifié deux molécules produites par le microbiote intestinal dont le taux sanguin augmente avec l'âge et qui pourraient être impliquées dans Parkinson et Alzheimer.",
+     "articles": [
+      {
+       "titre": "Le microbiote accélère-t-il le vieillissement cérébral ? Deux molécules intestinales seraient potentiellement impliquées dans Parkinson et Alzheimer",
+       "url": "https://www.futura-sciences.com/sante/actualites/microbiotes-microbiote-accelere-t-il-vieillissement-cerebral-deux-molecules-intestinales-seraient-potentiellement-impliquees-parkinson-alzheimer-140264/#xtor%3DRSS-8",
+       "source": "Futura"
       }
      ]
     }
    ]
   },
   "spatial": {
-   "titre": "L'Europe reçoit le feu vert politique pour développer son propre transport d'équipages",
+   "titre": "Préparatifs de lanceurs en Floride et report d'Ariane 6 : une semaine chargée pour les fusées.",
    "points": [
     {
-     "texte": "Vols habités : l'Agence spatiale européenne (ESA) a reçu un mandat politique pour commencer à développer un transport d'équipages indépendant, au nom de l'autonomie spatiale. Elle cherche aussi un nouvel usage pour le matériel prévu pour la station Gateway.",
+     "texte": "SpaceX a installé le premier booster Starship destiné à un lancement depuis la Floride sur le pas de tir 39A du Kennedy Space Center, une première hors du Texas. Relativity Space franchit de son côté des étapes d'essais et de pas de tir en Floride avant les débuts de Terran R en 2027.",
      "articles": [
       {
-       "titre": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-       "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+       "titre": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+       "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+       "source": "Spaceflight Now"
+      },
+      {
+       "titre": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+       "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
        "source": "NASASpaceflight"
       }
      ]
     },
     {
-     "texte": "Lancements : SpaceX a programmé depuis Vandenberg la mission USSF-491, huitième mission de soutien au réseau de satellites de données de l'US Space Force. Seagate Space et LEAP ont par ailleurs signé un protocole d'accord pour développer les lancements en mer.",
+     "texte": "Le lancement d'Ariane 6 avec le satellite météo européen MetOp-SGB1 a été annulé à cause d'un problème au sol ; le décollage depuis Kourou est reporté à une date indéterminée.",
      "articles": [
       {
-       "titre": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-       "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+       "titre": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
+       "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
        "source": "Spaceflight Now"
       },
       {
-       "titre": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-       "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-       "source": "SpaceNews"
-      }
-     ]
-    },
-    {
-     "texte": "Observation de la Terre : le satellite Terra de la NASA a livré une dernière image, celle du delta du Mississippi. Elle conclut près de 27 ans d'observation des terres, des océans et de l'atmosphère.",
-     "articles": [
-      {
-       "titre": "Terra’s Parting Shot",
-       "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-       "source": "NASA"
-      }
-     ]
-    },
-    {
-     "texte": "Recherche de vie : selon une nouvelle étude, la lumière de l'étoile TRAPPIST-1 peut imiter des signes de vie sur ses planètes et tromper les astronomes. La NASA explore une autre piste : repérer des océans lointains grâce à la lumière que reflète leur surface.",
-     "articles": [
-      {
-       "titre": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
-       "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
-       "source": "Space.com"
+       "titre": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+       "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+       "source": "NASASpaceflight"
       },
       {
-       "titre": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-       "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+       "titre": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+       "source": "Space.com"
+      }
+     ]
+    },
+    {
+     "texte": "La NASA vise le 19 janvier pour le prochain lancement du Starliner de Boeing, une mission sans équipage vers la Station spatiale internationale.",
+     "articles": [
+      {
+       "titre": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+       "source": "Space.com"
+      }
+     ]
+    },
+    {
+     "texte": "Moog fournira les propulseurs de contrôle d'attitude de l'étage de croisière de la mission martienne SkyFall de la NASA. L'agence présentera aussi le 21 décembre sa vision du centre de contrôle de sa future base lunaire, avec Gene Kranz.",
+     "articles": [
+      {
+       "titre": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+       "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+       "source": "SpaceNews"
+      },
+      {
+       "titre": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+       "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
        "source": "NASA"
       }
      ]
@@ -258,99 +233,94 @@
    ]
   },
   "hotellerie": {
-   "titre": "Les transactions dominent, avec la vente de Fletcher Hotels aux Pays-Bas et du Château Montebello au Québec",
+   "titre": "Les transactions dominent l'hôtellerie, avec le rachat du Hyatt Regency de San Francisco pour 235 millions de dollars.",
    "points": [
     {
-     "texte": "Transactions en Europe : Sunday PropTech acquiert Fletcher Hotels, premier groupe hôtelier des Pays-Bas. En Grèce, Premia Properties achète quatre hôtels pour 233,8 millions d'euros. En Suisse, MAYA rachète les murs et le fonds de l'Hotel Bristol à Verbier, et les copropriétaires du Park Hyatt Zurich refinancent l'hôtel avec l'aide d'Aareal Bank.",
+     "texte": "Un investisseur new-yorkais rachète le Hyatt Regency pour 235 millions de dollars et devient le premier propriétaire d'hôtels de San Francisco. Aux Pays-Bas, Sunday PropTech acquiert Fletcher Hotels, premier groupe hôtelier du pays ; Ipic Properties atteint 732 chambres après le rachat de Home Suite Hotels.",
      "articles": [
+      {
+       "titre": "New York Firm Becomes San Francisco’s Largest Hotel Owner With $235 Million Hyatt Acquisition",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYjFYdU1ZeEo3aDdjRUxLcExuZndFOHNHdWs2QmJ4V2tleGlkUzVqRE9FNXp3eWVwWVNJdG15XzZJNnF5RDFLRXZMNE9KeHpuTWRmbVhpQzVpZ04tMGdfZnQ3c3YxT2FROE1EV1BndjBhQXdrb1FlRlkxRlF0dkxYMEhZblZRQkpXREhwY2tMVWl4RUlTU2VUT1dpM1pjN0puS2UtZzQ0SGIwcFI5QlVtdTkwaFlmYWtKNm13bmdCYi0?oc=5",
+       "source": "VINnews"
+      },
+      {
+       "titre": "New York investor buys Hyatt Regency to become largest owner of San Francisco hotels",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbXBBLWVib3ltUGl6M1FSSHRUR2RMMGpRLTJTeFlzcm5LVW0ydUY2aWdCT3JraWRxMXAtTWlVaUtoTmRxbWFrZnowRmpPaF93bmFtQ0EwVjJVRERzOGsxelduVEFNWlJnX19IeTNkY1hZQWtyaFhxVHVYbkVPdTl4UkhUaGtMRFA2Yjh2WERtWGZzRkNqaXh4TGZPQ04wZlR0OUxOcXJzX29VbWxCdmRTcA?oc=5",
+       "source": "The Business Journals"
+      },
       {
        "titre": "Sunday PropTech acquires Fletcher Hotels, the largest hotel group in the Netherlands",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZG9DNDhVU1g1dDNydGpGRXFiVmpodktsR2dMWFlmSkpRTkRaalZwQlF4RjUwLUNyV0daVGRYWm52QlFBVUw5MFI5c09RR0lGb2dzWnM3YXN2ZGt4ZWhzRFJlMTFURl9EdGFCeUpjN1FhaUxMelFpWEJvNmg0dFdOSW1lZ1pSZmE3UXlpdmdZNW5CQURSTGZmdEg0bFp5X0xqS09YaDdVZFVzUmRJdnRHTmpPemZ3dUlGLXBVME9R?oc=5",
        "source": "Leaders League"
       },
       {
-       "titre": "AKL Advises Premia Properties on EUR 233.8 Million Acquisition of Four Hotels in Greece",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYTJ1MzdxM1QxekFLSmZVUkZEV2ZNQVZZNUxHSWxCam95NDc2SGZUa3hlZFp3SUs1OFdrUHdWNzAzdnZFQmx3MDBuYVlBa3c5T0x6VjFMWWhEZmM2ZjZmRTZfNi1CQ0daUmZzWTdBTndqVmRiQ3d1Wl9zMUdJWHIzaGhzTXBSVVZ1RmpONHlBTnZQWlJtbk11blZOemExYjI0RmRLUEt2RTRaeU0wd0g0dGNTLXFtVDNET2o4SnpzVlNGM3ZWWGtXc0pvdEpEZw?oc=5",
-       "source": "CEE Legal Matters"
-      },
-      {
-       "titre": "Hotel Bristol Verbier : MAYA rachète murs et fonds",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTW1GVVVGUVlLcVFWZmNoT3BYTURNeHZRYU4yTG9tbzUyMEs0OG13aFJJS2hZRkZnal9kdTVmQ3JDWjh2RUhrQzNsUXVIX1ZwQWxXR0owZ1RJWER2UTJUc19iWEpHa2VGS2dkRlBuVGlvaTYxbkFXVmVmbVN5LWs4eTFCX3k?oc=5",
-       "source": "La Tribune de l'Hôtellerie"
-      },
-      {
-       "titre": "News | Joint owners of Park Hyatt Zurich refinance Swiss hotel with help from Aareal Bank",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHJ1SUZ1V3dIa19XamtyRmMyNDRHRENRZ2UtdUVCM0tkZGRmajFvSm9LS29vWVBvQ0ZzeGg2emtFdktDVU40b0tOU2w2Z2E5OGtwUy1SbHl4Um52Sm1VWTROUE5YQ3pTemNGYTAwbFB4dWtsZDRkWjQ1YWN6SVU1S2sxX000TmV1SDVHMzd5VlloN1R6VTdlSG44M0RjcGc4NWw3c3V2QVM1eHZ5SmJMZTA0QzJ0MmRJeW5RWmRtOGM?oc=5",
-       "source": "CoStar"
+       "titre": "Ipic Properties hits 732 rooms after Home Suite Hotels acquisition",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3UtbUFfbTBHSDd0M0FBVXZJeU5lQ1BsajlGbERBc0RJZXI4UE5mVzl0MzNHUEQ1UFc1U2pLZ2hmQW05azZlN1RSX0EtT3JEa3RITi0tck9ZeG5pN3Rvc2dOZ3pwWDdQQ3lIbnlpUmZ4TFEzZUkwQjdScjdrMDQ4VFJOZUtVejkzQWJ5V1VFX0F3dlQtVjZTMGhKX2VyNndrUk9UaTRn?oc=5",
+       "source": "Property Wheel"
       }
      ]
     },
     {
-     "texte": "Transactions en Amérique du Nord et en Australie : Westmont Hospitality achète le Château Montebello pour 30,5 millions de dollars. Marcus Hotels & Resorts acquiert l'Hotel Paseo (150 chambres) à Palm Desert, en Californie. À Sydney, la NRL s'offre un hôtel d'aéroport pour 115 millions de dollars.",
+     "texte": "En France et au Maroc, la Société des Hôtels Littéraires acquiert son 8e hôtel, La Truffe Noire à Brive-la-Gaillarde, l'ancien hôtel Régina de Toulouse devient des appartements de luxe après son rachat par SPJM, et ALH Hospitality rachète le Be Live Experience Marrakech Palmeraie.",
      "articles": [
       {
-       "titre": "Le Château Montebello vendu pour 30,5 millions de dollars à Westmont Hospitality",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPajJreVR2X1UtbEptSzZqaHdjVXNieGNGMWJDdzhSVXJOX2xBSzlaRndhVkRGY2xVSDBEdWxVcHduRjVfdDY1QTF0WGVaSEVZdDdTUzFQdkxhWEVHdE1tUEV1TWdmNVZHWTlaTjV6WGFKbGpxZ25BM1RFalY0T0U2NG9UT19qYjdfaVc3SE9KSGlyTTUyS256WEx5RmRsUzVxcndQRkRB?oc=5",
-       "source": "TVA Gatineau"
-      },
-      {
-       "titre": "Marcus Hotels & Resorts acquires Marriott hotel in Southern California",
-       "url": "https://www.hoteldive.com/news/marcus-hotels-resorts-acquires-hotel-paseo-california/885996/",
-       "source": "Hotel Dive"
-      },
-      {
-       "titre": "News | NRL buys Sydney airport hotel for $115 million in property portfolio expansion",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTHpnQmdCaXB3UXFzdTR3enBOS1FkdmE0OEFVa2lyQ2laTVpYd0pwUndoeUxWVmw3VVFGU3hZTFM4U1I3SGVhdG9wa0lEcmpNU240bFZIUERxSWU2V3F4akVLNXpXWXVleW9LcFJ6a01yZ21EZzE3bTdoSjdFSmVEM1NVN3dvLWJnMnBzYVZoVGJnZTZFZnFqVENOUGZRMVJOOHJ1SmplYTNJUE9ub0l3V1duX1BDX3dmazBr?oc=5",
-       "source": "CoStar"
-      }
-     ]
-    },
-    {
-     "texte": "Nominations : Marriott réorganise sa direction avant le départ à la retraite de Drew Pinto, avec Naveen Manga à la technologie mondiale et Lucy Werner au commercial. Christophe Laure, directeur général de l'InterContinental Paris Le Grand, reçoit la Légion d'honneur. United confie son programme de fidélité MileagePlus à Vasu Raja, ancien d'American Airlines.",
-     "articles": [
-      {
-       "titre": "Marriott taps execs to lead restructured tech, commercial operations",
-       "url": "https://www.hoteldive.com/news/marriott-restructures-technology-commercial-operations-appoints-executives/886082/",
-       "source": "Hotel Dive"
-      },
-      {
-       "titre": "Christophe Laure, l'homme du Grand Hôtel honoré par la Légion d'honneur",
-       "url": "https://hospitality-on.com/fr/hotellerie/christophe-laure-lhomme-du-grand-hotel-honore-par-la-legion-dhonneur",
+       "titre": "La Société des Hôtels Littéraires acquiert son 8e hôtel, La Truffe Noire à Brive-la-Gaillarde, dédié à Colette",
+       "url": "https://hospitality-on.com/fr/developpement/la-societe-des-hotels-litteraires-acquiert-son-8e-hotel-la-truffe-noire-brive-la",
        "source": "Hospitality ON"
       },
       {
-       "titre": "United Taps Former American Airlines Exec Vasu Raja to Run MileagePlus",
-       "url": "https://skift.com/2026/12/16/united-taps-former-american-exec-vasu-raja-to-run-mileageplus/",
+       "titre": "A Toulouse, l’ancien hôtel Régina face à la gare Matabiau se transforme en appartements de luxe après son rachat par le groupe SPJM de Serge Mas",
+       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMUhEUzRPMW1UcnQwOWpGWElNbUNQVlI2TVVLelRPQjlJaENCdEIwbmxyX2xjWl8yemdndkozUmJKeHpranM5Vnc4N1JMLXhmcDV1UHBuZldNaERUblNzMm95SVd5Z003dVg4RGVreEhUTi00RTJKSlpNOTA5OFBhdFEyTVY5VkFJSklZOG5fekczT01melpMTUx0U2FDQmJBTk1hME9ibUs4Q1AwYzBFdVdWbEl3TUZuVDVnVVZzejN0VlNfc0k5NEY3V3ktLXhZOVdjYVhaOTUxcmR4NVRQS1lKTkRpbzE2Yng1cUx3cDNTNmZNd0ZZWTU4RDZZLTN2OFF4UHlPVlE0RTgx?oc=5",
+       "source": "ladepeche.fr"
+      },
+      {
+       "titre": "ALH Hospitality rachète le Be Live Experience Marrakech Palmeraie",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVHQ1TXVwYmVHQjNCOFNYZ3J2NGcwUEpHd3MzaXMxdUIyQk9DYU9lZmZRRkNrb0lpTnJ0TkNqQXJsekhSV0JZSF8xUWdRU2pnSDNJOGpVb0NwOGZHUlFGRDRGbzd4UmpJaVpiX1QyQzktSEloNnB3cTlWTUt0NHlSbG5qdlB5YnNhSXhvUmJBdUJwaUdiR2dfbllkSFlLUExIZFFR?oc=5",
+       "source": "Medias24"
+      }
+     ]
+    },
+    {
+     "texte": "Marques et nominations : Best Western devient WorldHotels dès le 5 janvier 2027, Wyndham étend sa marque Dazzler Select au Canada avec huit signatures, et LivAway Suites nomme Rick Blackburn directeur commercial.",
+     "articles": [
+      {
+       "titre": "WorldHotels : « Nous sommes dans une véritable transformation »",
+       "url": "https://hospitality-on.com/fr/hotellerie/worldhotels-nous-sommes-dans-une-veritable-transformation",
+       "source": "Hospitality ON"
+      },
+      {
+       "titre": "Wyndham expands Dazzler Select soft brand to Canada",
+       "url": "https://www.hoteldive.com/news/wyndham-dazzler-select-canada-brand-expansion/886146/",
+       "source": "Hotel Dive"
+      },
+      {
+       "titre": "LivAway Suites appoints chief commercial officer",
+       "url": "https://www.hoteldive.com/news/livaway-suites-appoints-chief-commercial-officer/886142/",
+       "source": "Hotel Dive"
+      }
+     ]
+    },
+    {
+     "texte": "L'introduction en Bourse à Mumbai de Prism, maison mère d'Oyo, a été sursouscrite 1,74 fois, portée par les particuliers et les fonds souverains.",
+     "articles": [
+      {
+       "titre": "Particuliers et fonds souverains ont largement souscrit à l'introduction en bourse de Prism, maison-mère de Oyo",
+       "url": "https://hospitality-on.com/fr/investisseurs/particuliers-et-fonds-souverains-ont-largement-souscrit-lintroduction-en-bourse-de",
+       "source": "Hospitality ON"
+      }
+     ]
+    },
+    {
+     "texte": "Côté demande, les arrivées internationales aux États-Unis reculent de 7 %, et le Maroc concentre ses nouvelles capacités pour le Mondial 2030 sur le luxe et les grandes villes, au détriment du milieu de gamme.",
+     "articles": [
+      {
+       "titre": "U.S. Overseas Arrivals Drop 7%, Widening the Gap to 100 Million Visitors",
+       "url": "https://skift.com/2026/12/17/us-overseas-arrivals-drop-7-widening-the-gap-to-100-million-visitors/",
        "source": "Skift"
-      }
-     ]
-    },
-    {
-     "texte": "Demande : selon un sondage de la GBTA, les voyages d'affaires ont dépassé en 2026 les attentes exprimées en septembre, en volume comme en dépenses. Une nouvelle croissance est attendue en 2027.",
-     "articles": [
-      {
-       "titre": "Les voyages d'affaires terminent 2026 au-dessus des prévisions, une croissance attendue en 2027",
-       "url": "https://hospitality-on.com/fr/distribution/les-voyages-daffaires-terminent-2026-au-dessus-des-previsions-une-croissance-attendue",
-       "source": "Hospitality ON"
-      }
-     ]
-    },
-    {
-     "texte": "Développement : le Maroc ajoute des lits pour la Coupe du monde 2030, surtout dans le luxe et les grandes villes hôtes, ce qui laisse Fès et le Sahara à court de chambres de milieu de gamme. MOB Hotel ouvrira au printemps 2027 à Bordeaux, dans une ancienne halle à engrais. Hilton accélère dans le lifestyle, mais avance lentement avec NoMad.",
-     "articles": [
+      },
       {
        "titre": "Morocco’s 2030 World Cup Hotel Push Is Skipping the Middle",
        "url": "https://skift.com/2026/12/16/moroccos-2030-world-cup-hotel-push-is-skipping-the-middle/",
-       "source": "Skift"
-      },
-      {
-       "titre": "MOB Hotel remet à neuf une ancienne halle à engrais à Bordeaux",
-       "url": "https://hospitality-on.com/fr/hotellerie/mob-hotel-remet-neuf-une-ancienne-halle-engrais-bordeaux",
-       "source": "Hospitality ON"
-      },
-      {
-       "titre": "Hilton Is Growing Lifestyle Fast, but Taking NoMad Slow",
-       "url": "https://skift.com/2026/12/16/hilton-is-growing-lifestyle-fast-but-taking-nomad-slow/",
        "source": "Skift"
       }
      ]
