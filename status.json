@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:15:43Z",
+ "generated_at": "2026-12-19T06:16:56Z",
  "sources": [
   {
    "name": "CNBC",
@@ -9,7 +9,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 83
+   "archived": 82
   },
   {
    "name": "Bloomberg Markets",
@@ -39,7 +39,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 42
+   "archived": 41
   },
   {
    "name": "BFM Business",
@@ -49,7 +49,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 89
+   "archived": 92
   },
   {
    "name": "BCE",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 93
+   "archived": 91
   },
   {
    "name": "Libération Économie",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 65
+   "archived": 66
   },
   {
    "name": "Futura",
@@ -169,7 +169,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 29
+   "archived": 30
   },
   {
    "name": "Spaceflight Now",
@@ -206,10 +206,10 @@
    "cat": "spatial",
    "topic": null,
    "url": "https://www.nasa.gov/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 74
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 77
   },
   {
    "name": "Hospitality ON",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 30
+   "archived": 31
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -319,7 +319,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 36
+   "archived": 35
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -339,16 +339,16 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 90
+   "archived": 88
   },
   {
    "name": "Marchés · Amérique latine",
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28Ibovespa+OR+Bovespa+OR+%22Mexican+peso%22+OR+%22Latin+American+stocks%22+OR+Merval+OR+%22Brazil+stocks%22%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "count": 3,
-   "error": null,
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "archived": 74
   },
   {
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 88
+   "archived": 89
   },
   {
    "name": "Marchés · Europe (FR)",
@@ -379,16 +379,16 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 72
+   "archived": 73
   },
   {
    "name": "Marchés · Asie-Pacifique",
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28Nikkei+OR+%22Hang+Seng%22+OR+%22Asian+shares%22+OR+%22Asian+stocks%22+OR+Kospi+OR+%22Shanghai+Composite%22+OR+Sensex+OR+%22ASX+200%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "count": 3,
-   "error": null,
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "archived": 93
   },
   {
@@ -399,7 +399,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 84
+   "archived": 83
   }
  ]
 }
