@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:16:57Z",
+ "generated_at": "2026-12-20T05:04:33Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -59,7 +59,7 @@
    "change_pct": 1.15,
    "month_pct": -0.55,
    "date": "2026-12-18",
-   "currency": null
+   "currency": "EUR"
   },
   {
    "symbol": "^FCHI",
