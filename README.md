@@ -52,11 +52,10 @@ Ensuite, tout se fait seul chaque matin. Pour forcer une mise à jour en journé
 La Veille n'a plus de page d'accueil à elle : on y entre depuis le panneau News du Centre de contrôle
 (https://rafael-201.github.io/#panneau). Chaque case du panneau ouvre sa rubrique (`/Veille/#finance`,
 `#hotellerie`, `#spatial`, `#science`, `#une`) ; sans rubrique dans l'adresse, la page s'ouvre sur « À la une ».
-Le bandeau en haut de chaque rubrique montre sa case du panneau (`panneau.webp`, la même image que sur le hub) ;
-d'une rubrique à l'autre, la caméra glisse d'une case à l'autre. « ← News » ramène au panneau,
-« Centre de contrôle » à la pièce d'accueil du hub.
-Les cadrages des cases sont en tête du module « Le bandeau » de `app.js` (coordonnées dans l'image 3200 × 1800,
-les mêmes que les zones de la vue `panneau` dans `app/scene.json` du hub).
+En haut de chaque rubrique, sa bannière (`banniere-<rubrique>.webp`, format 3:1) s'affiche en entier sous la barre ;
+Mes sélections et À lire reprennent celle d'À la une. D'une rubrique à l'autre, la nouvelle bannière se pose en fondu.
+« ← News » ramène au panneau, « Centre de contrôle » à la pièce d'accueil du hub.
+Pour changer une bannière : remplacer le fichier du même nom (même format 3:1, idéalement 2172 × 724 px ou plus).
 
 ## Résumé « L'essentiel »
 
@@ -119,8 +118,8 @@ Tout se trouve dans `sources.json`, une rubrique par bloc. Pour ajouter un flux,
 Tous les fichiers sont à la racine du dépôt :
 
 ```
-index.html             la page (une rubrique, avec sa case du panneau News en bandeau)
-panneau.webp           le panneau News du Centre de contrôle (bandeau des rubriques)
+index.html             la page (une rubrique, avec sa bannière en haut)
+banniere-*.webp        les bannières des rubriques (une, finance, science, spatial, hotellerie)
 style.css              le style (couleurs, typographie)
 app.js                 l'affichage, la recherche, les filtres
 sources.json           la liste des flux RSS

@@ -79,16 +79,19 @@ button, input { font: inherit; color: inherit; }
 }
 
 /* =====================================================================
-   La rubrique (bandeau : sa case du panneau News)
+   La rubrique (bandeau : sa bannière)
    ===================================================================== */
-.hero { position: relative; height: 66vh; overflow: hidden; }
-.hero-drift { position: absolute; inset: 0; transform-origin: 50% 40%; animation: drift 26s ease-in-out infinite alternate; will-change: transform; }
-.hero-img { position: absolute; left: 0; top: 0; width: 3200px; height: 1800px; max-width: none; transform-origin: 0 0; }
+.hero { position: relative; height: 66vh; overflow: hidden; --bar: 64px; --bh: 33vw; }
+.hero-drift { position: absolute; inset: 0; transform-origin: 50% 30%; animation: drift 26s ease-in-out infinite alternate; will-change: transform; }
+/* La bannière de la rubrique, entière sous la barre du haut (format 3:1) */
+.hero-img { position: absolute; left: 0; top: var(--bar); width: 100%; height: var(--bh); max-width: none; object-fit: cover; object-position: 50% 0; }
+@media (max-width: 719px) { .hero-img { object-position: 12% 50%; } }
 .hero::after {
-  content: ""; position: absolute; inset: 0;
+  content: ""; position: absolute; inset: 0; pointer-events: none;
   background:
-    linear-gradient(180deg, rgba(21, 10, 25, 0.55) 0%, rgba(21, 10, 25, 0) 26%, rgba(21, 10, 25, 0.15) 55%, var(--paper) 100%),
-    radial-gradient(120% 100% at 50% 40%, transparent 55%, rgba(21, 10, 25, 0.6) 100%);
+    linear-gradient(180deg, var(--paper) 0, var(--paper) calc(var(--bar) - 14px), rgba(21, 10, 25, 0) calc(var(--bar) + 26px),
+      rgba(21, 10, 25, 0) calc(var(--bar) + var(--bh) * 0.5), rgba(21, 10, 25, 0.55) calc(var(--bar) + var(--bh) * 0.78), var(--paper) calc(var(--bar) + var(--bh) + 12px)),
+    linear-gradient(90deg, rgba(21, 10, 25, 0.35), transparent 12%, transparent 88%, rgba(21, 10, 25, 0.35));
 }
 @keyframes drift { to { transform: scale(1.045) translate(-0.6%, 0.4%); } }
 

@@ -593,50 +593,41 @@
   // Les heures relatives restent justes si l'onglet reste ouvert
   setInterval(() => { if (state.loaded) renderHeader(); }, 60 * 1000);
 
-  /* ---------- Le bandeau : la case de la rubrique sur le panneau News ----------
+  /* ---------- Le bandeau : la bannière de la rubrique ----------
      La Veille s'ouvre depuis le panneau News du Centre de contrôle (rafael-201.github.io/#panneau).
-     Le bandeau de chaque rubrique montre sa case du panneau ; d'une rubrique à l'autre, la caméra glisse
-     d'une case à l'autre. « ← News » ramène au panneau. */
-  const IMG_W = 3200, IMG_H = 1800;
+     Chaque rubrique a sa bannière (banniere-<rubrique>.webp, 3:1), montrée en entier sous la barre du haut ;
+     d'une rubrique à l'autre, la nouvelle bannière se pose en fondu. « ← News » ramène au panneau. */
+  const BANNER_RATIO = 2172 / 724;
   const ZONES = {
-    une:        { label: "À la une",   kicker: "News",            box: [900, 820, 1430, 500] },
-    finance:    { label: "Finance",    kicker: "News · Finance",  box: [880, 190, 840, 400] },
-    science:    { label: "Science",    kicker: "News · Science",  box: [1620, 640, 700, 380] },
-    spatial:    { label: "Spatial",    kicker: "News · Spatial",  box: [880, 590, 780, 400] },
-    hotellerie: { label: "Hôtellerie", kicker: "News · Hôtellerie", box: [1700, 190, 620, 420] },
+    une:        { label: "À la une",   kicker: "News" },
+    finance:    { label: "Finance",    kicker: "News · Finance" },
+    science:    { label: "Science",    kicker: "News · Science" },
+    spatial:    { label: "Spatial",    kicker: "News · Spatial" },
+    hotellerie: { label: "Hôtellerie", kicker: "News · Hôtellerie" },
   };
   const EXTRA_KICKER = { selections: "News · Mes sélections", alire: "News · À lire" };
   const zoneOf = (view) => (ZONES[view] ? view : "une");
+  const bannerOf = (view) => `banniere-${zoneOf(view)}.webp`;
 
   const scene = { view: currentView(), busy: false };
   const sc = { hero: $("#hero"), heroImg: $("#hero-img"), veil: $("#veil") };
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const wide = matchMedia("(min-width: 720px)");
 
-  // Cadrage : place la boîte [x, y, w, h] du panneau au centre du bandeau, sans jamais laisser de vide.
-  function fit(box, W, H, max = 2.2) {
-    const [x, y, w, h] = box || [0, 0, IMG_W, IMG_H];
-    const floor = Math.max(W / IMG_W, H / IMG_H);
-    const s = Math.max(floor, Math.min(Math.max(W / w, H / h), Math.max(max, floor)));
-    const tx = Math.min(0, Math.max(W - IMG_W * s, W / 2 - (x + w / 2) * s));
-    const ty = Math.min(0, Math.max(H - IMG_H * s, H / 2 - (y + h / 2) * s));
-    return { s, tx, ty, css: `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${s.toFixed(4)})` };
+  // Hauteurs : la barre du haut, puis la bannière entière (largeur / 3), puis un peu de fond où le titre se pose.
+  const BAR = 64, TAIL = 110;
+  function bannerH() {
+    const W = sc.hero.clientWidth || innerWidth;
+    return Math.round(wide.matches ? Math.min(W / BANNER_RATIO, innerHeight * 0.58) : Math.max(W / BANNER_RATIO, 150));
   }
-  const heroH = () => Math.round(wide.matches ? Math.min(innerHeight * 0.66, 640) : innerHeight * 0.46);
-  // Toute la case, titre au néon compris, tient dans le bandeau sous la barre du haut ;
-  // le titre de la rubrique vient se poser sur le bas de la case, dans le dégradé.
-  function heroFrame(view, W, H) {
-    const top = wide.matches ? 58 : 64, band = H - top;
-    const [x, y, w, h] = ZONES[zoneOf(view)].box;
-    const s = Math.max(W / IMG_W, H / IMG_H, Math.min(W / w, band / h));
-    const tx = Math.min(0, Math.max(W - IMG_W * s, W / 2 - (x + w / 2) * s));
-    const ty = Math.min(0, Math.max(H - IMG_H * s, top + band / 2 - (y + h / 2) * s));
-    return { s, tx, ty, css: `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${s.toFixed(4)})` };
-  }
+  const heroH = () => BAR + bannerH() + TAIL;
   function frameHero(view) {
-    const H = heroH();
-    sc.hero.style.height = `${H}px`;
-    sc.heroImg.style.transform = heroFrame(view, sc.hero.clientWidth || innerWidth, H).css;
+    const bh = bannerH();
+    sc.hero.style.height = `${BAR + bh + TAIL}px`;
+    sc.hero.style.setProperty("--bar", `${BAR}px`);
+    sc.hero.style.setProperty("--bh", `${bh}px`);
+    const src = bannerOf(view);
+    if (sc.heroImg.getAttribute("src") !== src) sc.heroImg.src = src;
   }
 
   function zoneText(zone) {
@@ -667,7 +658,6 @@
 
   const play = (node, frames, opts) => node.animate(frames, { fill: "forwards", ...opts });
   const done = (a) => a.finished.catch(() => {});
-  function settle(node, css) { node.style.transform = css; node.getAnimations().forEach((a) => a.cancel()); }
 
   async function travel(prev, view) {
     if (prev === view) { render(); return; }
@@ -680,18 +670,25 @@
     try { await pan(prev, view); } finally { scene.busy = false; }
   }
 
-  // D'une rubrique à l'autre : la caméra glisse d'une case du panneau à l'autre dans le bandeau.
+  // D'une rubrique à l'autre : la nouvelle bannière se pose en fondu sur l'ancienne, avec un léger recul.
   async function pan(prev, view) {
-    const W = sc.hero.clientWidth || innerWidth, H = heroH();
-    const a = heroFrame(prev, W, H).css, b = heroFrame(view, W, H).css;
     window.scrollTo({ top: 0, behavior: "instant" });
     const body = $("#room-body"), head = $(".room-head");
-    await Promise.all([body, head].map((n) => done(play(n, [{ opacity: 1 }, { opacity: 0 }], { duration: 160 }))));
+    const next = sc.heroImg.cloneNode();
+    next.removeAttribute("id");
+    next.src = bannerOf(view);
+    const ready = next.decode ? next.decode().catch(() => {}) : Promise.resolve();
+    await Promise.all([ready, ...[body, head].map((n) => done(play(n, [{ opacity: 1 }, { opacity: 0 }], { duration: 160 })))]);
     render();
-    const moves = [done(play(sc.heroImg, [{ transform: a }, { transform: b }], { duration: 950, easing: "cubic-bezier(.65,0,.2,1)" }))];
+    const moves = [];
+    if (zoneOf(prev) !== zoneOf(view)) {
+      sc.heroImg.after(next);
+      moves.push(done(play(next, [{ opacity: 0, transform: "scale(1.06)" }, { opacity: 1, transform: "none" }], { duration: 800, easing: "cubic-bezier(.3,0,.15,1)" })));
+    }
     [head, body].forEach((n, i) => moves.push(done(play(n, [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 600, delay: 260 + i * 90, easing: "cubic-bezier(.2,.8,.2,1)" }))));
     await Promise.all(moves);
-    settle(sc.heroImg, b);
+    if (next.isConnected) { sc.heroImg.src = next.src; await (sc.heroImg.decode ? sc.heroImg.decode().catch(() => {}) : null); next.remove(); }
+    frameHero(view);
     [head, body].forEach((n) => n.getAnimations().forEach((x) => x.cancel()));
     $("#contenu").focus({ preventScroll: true });
   }
@@ -731,4 +728,6 @@
   setScene(scene.view);
   arrive();
   load();
+  // Les autres bannières se chargent en fond, pour des fondus sans attente
+  setTimeout(() => Object.keys(ZONES).forEach((z) => { const im = new Image(); im.src = bannerOf(z); }), 1500);
 })();
