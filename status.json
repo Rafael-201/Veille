@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:04:32Z",
+ "generated_at": "2026-12-20T06:16:47Z",
  "sources": [
   {
    "name": "CNBC",
@@ -49,7 +49,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 89
+   "archived": 88
   },
   {
    "name": "BCE",
@@ -79,7 +79,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 93
+   "archived": 91
   },
   {
    "name": "Le Parisien Économie",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 93
+   "archived": 90
   },
   {
    "name": "Libération Économie",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 89
+   "archived": 90
   },
   {
    "name": "SpaceNews",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 54
+   "archived": 53
   },
   {
    "name": "Transactions · Amérique latine",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 89
+   "archived": 88
   },
   {
    "name": "Marchés · Amérique latine",
