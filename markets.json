@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:31:25Z",
+ "generated_at": "2026-12-21T12:35:17Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -55,19 +55,19 @@
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "region": "europe",
-   "last": 6165.3,
-   "change_pct": 0.73,
-   "month_pct": 3.76,
+   "last": 6167.32,
+   "change_pct": 0.76,
+   "month_pct": 3.79,
    "date": "2026-12-21",
-   "currency": null
+   "currency": "EUR"
   },
   {
    "symbol": "^FCHI",
    "name": "CAC 40",
    "region": "europe",
-   "last": 8217.28,
-   "change_pct": 0.77,
-   "month_pct": 3.65,
+   "last": 8220.69,
+   "change_pct": 0.81,
+   "month_pct": 3.7,
    "date": "2026-12-21",
    "currency": "EUR"
   },
@@ -75,9 +75,9 @@
    "symbol": "^GDAXI",
    "name": "DAX",
    "region": "europe",
-   "last": 25751.67,
-   "change_pct": 1.13,
-   "month_pct": 3.83,
+   "last": 25764.12,
+   "change_pct": 1.18,
+   "month_pct": 3.88,
    "date": "2026-12-21",
    "currency": "EUR"
   },
@@ -85,9 +85,9 @@
    "symbol": "^SSMI",
    "name": "SMI",
    "region": "europe",
-   "last": 14808.03,
-   "change_pct": -0.02,
-   "month_pct": 1.62,
+   "last": 14811.45,
+   "change_pct": 0.01,
+   "month_pct": 1.64,
    "date": "2026-12-21",
    "currency": "CHF"
   },
@@ -135,9 +135,9 @@
    "symbol": "^J203.JO",
    "name": "JSE All Share",
    "region": "afrique",
-   "last": 109457.11,
-   "change_pct": 1.12,
-   "month_pct": 4.6,
+   "last": 109439.11,
+   "change_pct": 1.11,
+   "month_pct": 4.59,
    "date": "2026-12-21",
    "currency": "ZAR"
   },
