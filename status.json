@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:01:29Z",
+ "generated_at": "2026-12-21T11:02:19Z",
  "sources": [
   {
    "name": "CNBC",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 4
+   "archived": 6
   },
   {
    "name": "CNBC Résultats",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 10
   },
   {
    "name": "Nature",
@@ -109,7 +109,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 4
+   "archived": 5
   },
   {
    "name": "ScienceDaily",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 9
   },
   {
    "name": "Futura",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 6
   },
   {
    "name": "Hotel Dive",
@@ -249,16 +249,16 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 6
   },
   {
    "name": "Transactions · Amérique du Nord",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28US+OR+%22New+York%22+OR+Florida+OR+California+OR+Texas+OR+Canada%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 8
   },
   {
@@ -269,7 +269,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 2
   },
   {
    "name": "Transactions · Europe",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 7
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 2
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -316,10 +316,10 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Africa+OR+Morocco+OR+Egypt+OR+Kenya+OR+Nigeria+OR+Tanzania+OR+Mauritius+OR+%22South+Africa%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 1
+   "ok": true,
+   "count": 2,
+   "error": null,
+   "archived": 3
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -336,9 +336,9 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22Wall+Street%22+OR+%22S%26P+500%22+OR+Nasdaq+OR+%22Dow+Jones%22+OR+TSX%29+stocks+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 9
   },
   {
@@ -346,9 +346,9 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28Ibovespa+OR+Bovespa+OR+%22Mexican+peso%22+OR+%22Latin+American+stocks%22+OR+Merval+OR+%22Brazil+stocks%22%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 12
   },
   {
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 10
   },
   {
    "name": "Marchés · Asie-Pacifique",
