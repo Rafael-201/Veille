@@ -32,6 +32,8 @@ jobs:
           python fetch_feeds.py
 
       - name: Chiffres de la page Finance
+        timeout-minutes: 8
+        continue-on-error: true
         run: |
           python fetch_finance.py || echo "Finance - échec, on garde les chiffres d'hier."
 

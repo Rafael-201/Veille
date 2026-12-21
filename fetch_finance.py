@@ -34,6 +34,8 @@ TODAY = datetime.now(timezone.utc).date()
 START_5Y = TODAY - timedelta(days=5 * 366)
 SPARK_DAILY, SPARK_MONTHLY = 66, 24          # ~3 mois de séances, 2 ans de mois
 MOVER_MIN, MOVERS_MAX = 2.2, 6               # seuil : 2,2 fois la variation habituelle
+STARTED = time.monotonic()
+BUDGET = 330                                 # secondes : au-delà, on garde les valeurs d'hier pour ce qui reste
 
 Series = list  # [(date ISO, float)], trié
 
@@ -42,16 +44,18 @@ def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
-def fetch(url: str, *, tries: int = 3, timeout: int = 40, pause: float = 4) -> str:
+def fetch(url: str, *, tries: int = 2, timeout: int = 25, pause: float = 3) -> str:
     last = None
     for k in range(tries):
+        if time.monotonic() - STARTED > BUDGET:
+            raise RuntimeError("temps écoulé, valeur d'hier conservée")
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             last = e
-            if e.code not in (403, 429, 500, 502, 503, 504):
+            if e.code not in (429, 500, 502, 503, 504):
                 break
         except Exception as e:  # réseau, délai dépassé
             last = e
@@ -93,7 +97,7 @@ def src_yahoo(symbol: str, rng: str = "5y") -> tuple[Series, dict]:
 
 
 def src_fred(sid: str) -> Series:
-    text = fetch(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={START_5Y.isoformat()}", tries=4, pause=6)
+    text = fetch(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={START_5Y.isoformat()}", tries=2, pause=5)
     rows = list(csv.reader(io.StringIO(text)))
     return clean((r[0], num(r[1])) for r in rows[1:] if len(r) >= 2)
 
@@ -314,13 +318,18 @@ def main() -> int:
     others = [x for x in items if x not in fred_like]
     results: dict[str, tuple] = {}
 
+    durees = {}
+
     def run(pair):
         g, it = pair
+        t0 = time.monotonic()
         try:
             s, extra = load_series(it)
             return it["id"], (s, extra, None)
         except Exception as exc:
             return it["id"], (None, None, str(exc)[:200])
+        finally:
+            durees[it["id"]] = round(time.monotonic() - t0, 1)
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         for k, v in pool.map(run, others):
@@ -394,7 +403,8 @@ def main() -> int:
             break
 
     stamp = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-    OUT.write_text(json.dumps({"generated_at": stamp, "groupes": groupes, "mouvements": mouvements, "erreurs": erreurs},
+    OUT.write_text(json.dumps({"generated_at": stamp, "groupes": groupes, "mouvements": mouvements, "erreurs": erreurs,
+                                "durees": durees, "duree_totale": round(time.monotonic() - STARTED)},
                               ensure_ascii=False, indent=1), encoding="utf-8")
     HISTO.write_text(json.dumps({"generated_at": stamp, "series": histo}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log(f"finance.json : {sum(len(g['items']) for g in groupes)} chiffres, {len(mouvements)} mouvements, {len(erreurs)} erreurs")
