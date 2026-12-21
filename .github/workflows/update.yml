@@ -32,7 +32,8 @@ jobs:
           python fetch_feeds.py
 
       - name: Chiffres de la page Finance
-        run: python fetch_finance.py || echo "Finance : échec, on garde les chiffres d'hier."
+        run: |
+          python fetch_finance.py || echo "Finance - échec, on garde les chiffres d'hier."
 
       - name: Enregistrer les données
         run: |
