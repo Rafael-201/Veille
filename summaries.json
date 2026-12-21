@@ -1,97 +1,87 @@
 {
- "generated_at": "2026-12-20T06:16:23Z",
+ "generated_at": "2026-12-21T06:16:18Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Wall Street confirme son rebond porté par les semi-conducteurs, tandis que l'inquiétude autour de l'IA pèse sur l'Asie et le crédit.",
+   "titre": "Les Bourses d'Asie et du Golfe prolongent leur rebond, tandis que Washington durcit le ton sur les puces d'IA et que les taux longs américains restent proches de 5 %.",
    "points": [
     {
-     "texte": "Aux États-Unis, la reprise de Wall Street prend de l'ampleur après une semaine passée de la déroute au rebond. La hausse du S&P 500 reste toutefois concentrée sur les fabricants de puces alors que la majorité des titres reculent, et Nvidia, pilier du secteur de l'IA, cote 141 dollars, 40 % sous son record.",
+     "texte": "Les actions asiatiques commencent la semaine en hausse, mais les opérateurs restent prudents face à Nvidia et à l'inflation. L'indice australien S&P/ASX 200 a clôturé en progression de 0,99 %. Dans le Golfe, la plupart des places ont terminé dimanche dans le vert, et la Bourse saoudienne a gagné 1,3 %, portée par les grandes banques.",
      "articles": [
       {
-       "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control?",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0xWUWFuQnVVb0gtU3hDRW5WdldSSGQ2T1YwdE9IcW1fcUxVVEJLWGhIRzdMb3NxUUIxbUltdkVOUnR0YUhJTENIWGVLZmIwcW9Ib0dyM1dhVFB0Y1Y0SEJmRi10YnpZS21jNjE1U01NWGVacEpkMWZ6M2VnM3NEQmpLcHhvTmRsRlhyNWViNlJaMU9VYlRZS2x2eUpBR2hFX1ppZ2N2ZVAxT0NNZnBYc0NfZlA0WDVRR0E2Y19nTEQtNnU3ejdPTGk2X1poeFRSX3p3dmFmaTY?oc=5",
-       "source": "Forex.com"
+       "titre": "Shares climb in Asia, traders wary on Nvidia, inflation",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+       "source": "Reuters"
       },
       {
-       "titre": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-       "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-       "source": "CNBC Résultats"
+       "titre": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmRNVHkyZkQ5T1E3VWI4VzB2M2ZFRG85ZFBkdU5WR1dISlA2c1huU3RMTEJ6MjVKOUVsOWpUR1pObXp0dzVmaHBOZGk0NFhSWEtLMzNZaWRmMnlkeG9JUENNbG16Rjlqd3U0aVFmMjF4R0N6NEROV2VHYlQtb3FMSmo0RjNSNnBkaE8yMXNERnM2U1ZSTkV3cnlTWXZ2b1dsa3RCMVFpNE5QY1J0N2dDeTk2MGlxQQ?oc=5",
+       "source": "Investing.com"
       },
       {
-       "titre": "Can the S&P 500 rally while most stocks fall? The math behind a chip-led surge",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5",
-       "source": "CEO Economy"
+       "titre": "Most Gulf stocks close higher, Saudi shares extend rebound",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOV90NFBfMTIzak9XcGJnLVREaXgwUXNWajhVZTBRbGVzMmhMcGQ3cml1S1M4VmdEblVnckVhOTRBRENWZVdMRVlsb0JERHVKMkZ1UGxYbUpwUFNocFVGcTRldnM4aWx1Z3lpVUJZQkVLVl9DWEI5S2E5SkxkWVRfWkRZWHZUd3pxRVJ6R2JVb01HSmFUNXdsNENVVWFNMDhWY0Y4UUVoOFRKemthcy1abw?oc=5",
+       "source": "Reuters"
       },
       {
-       "titre": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
-       "url": "https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/?source=iedfolrf0000001",
-       "source": "The Motley Fool"
+       "titre": "Saudi stocks rise 1.3% as major banks extend Thursday’s rebound",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2pMeVFKOF9TdmpuNG5NWTBBd2Q2S3lpRnozaHd2NmQ0Q3puUThJOTZTaVlob3dOLXVKSWZpdnNUa3NmUTIwZV9iOHFOencyU1pLbWVBcUJqbGRJVWFfdlJQdnk3VkdXRFJKU1RFUzFYNlZzUVlkcmkxZjY1NlZmZ3Npaw?oc=5",
+       "source": "https://houseofsaud.com/"
       }
      ]
     },
     {
-     "texte": "À Paris, le CAC 40 a repassé la barre des 8 000 points malgré la déroute d'Alstom. Sur la semaine, Stellantis décroche tandis qu'Aubay bondit de 41 %.",
+     "texte": "Le Sénat américain a approuvé des projets de loi renforçant le contrôle des exportations de puces d'IA, sur fond de scandale autour de Nvidia ; ils passent maintenant à la Chambre des représentants. À Singapour, Megaspeed, client de Nvidia, pourrait faire l'objet de nouvelles mesures, quelques jours après l'inscription de sa filiale indonésienne sur la liste noire américaine.",
      "articles": [
       {
-       "titre": "Le CAC 40 repasse la barre des 8 000 points malgré la déroute d'Alstom",
-       "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZEVyUFczNHJZckJGX2ZVQVZGLUdSTmVJM0djYWdPR1lTRXl6c0Q4aFVaRm5Sc3Q3RS1laEV2TktyRERRWUszMk52Q0tmdU9mWGZFSXZUSkt3U0QtR3RnRmF3OFRVc3c2WFFNRjB5c2tzTENqaEdfMVVKOGlhdDVZUFU1N0FCZ29aWFRFWG1oNi10b2EweFRqelBwbDM2VGZabl9PZVhhWFhFSmZWZ21nc1JHd0xtbjJyYlhmM2pvVkF4VUNDZ0FKcUlwNlR5MmRhR0ZhZXpxQW9zWFFreHMwX3dYSFpGNXpkRlYzZGdVWkFPdG1ENDUzOXNjbDJIeEV0QUJBb0w0SnBzeHJaSUlWbXJGOWdqUjFVbU9WaGtsN3lsblZfeGZnY1JlTQ?oc=5",
-       "source": "Bourse Direct"
+       "titre": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+       "source": "CNBC"
       },
       {
-       "titre": "CAC40 : Stellantis décroche, Aubay bondit de 41 % sur la semaine",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUd0WDVrQ1V5RndDZ01NQmlqLWVuVHNmdWd2eGxSeHRpUTltSWU4QlVldzkwWkZnUW4tdVIycEYxczJqSmc0dkZTc3VPdG5XUzZwYXZfYWFpSmVEaFZKUXA2clpFem5XOXpDUjdxa0lVNjJ6N19jNnZXSWo3RGpBWDlJakF3eVZGZFV6U1I3NnVoRnRiT21UMHJ3ZkRxMFZqdmItQlhIV0U4c1RhVDN0QV9JOG5ZRTQ?oc=5",
-       "source": "Le Revenu"
+       "titre": "Nvidia customer Megaspeed could face further action in Singapore",
+       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+       "source": "CNBC"
       }
      ]
     },
     {
-     "texte": "En Asie, le KOSPI a reconquis les 5 100 points, avec les exportations sud-coréennes et l'inflation américaine en ligne de mire, mais les grandes capitalisations ont reculé sur des craintes liées à l'IA pendant que les valeurs financières, énergétiques et navales moyennes gagnaient 2 à 3 %. À Hong Kong, le boom des introductions en Bourse s'essouffle avec 600 dossiers en attente, et en Inde le Nifty et le Sensex finissent la semaine en baisse.",
+     "texte": "Sur le marché obligataire, les investisseurs attendent les chiffres américains de l'inflation et de l'emploi publiés en janvier pour savoir si les taux à 10 ans restent ancrés autour de 5 %, non loin de leurs plus hauts de plusieurs décennies. L'inflation PCE est le test de la semaine. La Banque d'Angleterre, elle, a laissé son taux inchangé jeudi.",
      "articles": [
       {
-       "titre": "KOSPI Reclaims 5,100: Will a 'Santa Claus Rally' Follow? South Korean Exports and U.S. Inflation in Focus [Weekly Stock Market Outlook]",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kTG4tRmhLaWQ4Y1JWUXlZNloyWlQ4VWVuRGljdFJ0SUFuZmNzcURaT3JBbVR1ajFzcVROUC1lWGt1M0JQOVlEckJQVm5aVFc3dHU1cGZtZFM?oc=5",
-       "source": "파이낸셜뉴스"
-      },
-      {
-       "titre": "South Korea's KOSPI Large Caps Slide on AI Jitters, but Financial, Power and Shipbuilding Mid- and Small-Caps Rally 2-3%",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03NUdobWtWUnk2b21keUNFVVJ1eXRxVFJQT0ZJN014VWNPZmgtM0gyUTJqY04zNnJDQ1JpWmYzWDh3MEM1dnBDNnBsUjU1YkdBS1ZwdXdtanloTkNlUVFxQTZMQ0w1VXk5T0JUWTd5Sy1iMS0xd3c?oc=5",
-       "source": "BigGo Finance"
-      },
-      {
-       "titre": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+       "titre": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
        "source": "Bloomberg Markets"
       },
       {
-       "titre": "Nifty and Sensex End Week Lower Despite Friday Rebound",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTMzZWYybHNVU2dTZ1FkcXBvLU5OZUhEaXFXanBVVF9Mdm5tMS1rWVNRcUczS1BnckxkZ2JCblB5cHBXSU5YdGhYc0JVSWZ2VFVEUjl1UEFZeHp0NzdFQzlyUjRfSHVibWNTV19ucHBoRjhVc2pxeWF1aEc2dUFTRU9jTlpsSTQ?oc=5",
-       "source": "Goa Chronicle"
+       "titre": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+       "source": "FXEmpire"
+      },
+      {
+       "titre": "Politique monétaire : la Banque d'Angleterre appuie sur le bouton pause",
+       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/politique-monetaire-la-banque-dangleterre-appuie-sur-le-bouton-pause-2268462",
+       "source": "Les Echos"
       }
      ]
     },
     {
-     "texte": "Sur le marché du crédit, les hedge funds pèsent davantage dans l'achat d'obligations d'entreprises de qualité, Wall Street s'appuyant sur eux pour absorber une vague sans précédent de dette liée à l'IA. Un grand projet de centre de données a par ailleurs été suspendu faute de financement. Côté monétaire, Banxico a maintenu son taux à 6,25 % et le dollar repasse au-dessus de 20 pesos.",
+     "texte": "Le secrétaire d'État américain Marco Rubio confirme que les États-Unis ne sont pas près de résoudre la guerre avec l'Iran, alors que les attaques se poursuivent à Ormuz. Les perturbations des livraisons du Moyen-Orient ont fait bondir cette année les importations chinoises d'éthane américain, ce qui accroît la dépendance de Pékin envers Washington.",
      "articles": [
       {
-       "titre": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+       "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
        "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "A Major Data Center Project Was Paused Over Financing. Here's the Industrial Stock With the Most Backlog at Risk -- and the 1 With the Least.",
-       "url": "https://www.fool.com/investing/2026/12/19/a-major-data-center-project-was-paused-over-financing-heres-the-industrial-stock-with-the-most-backlog-at-risk-and-the-1-with-the-least/?source=iedfolrf0000001",
-       "source": "The Motley Fool"
-      },
-      {
-       "titre": "Mexican Peso: USD/MXN Above 20 After Banxico Holds 6.25%",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXVwU3IxOG1rSGV6ZEc2alNIN3JtZ3VLeDZQcWM4VG9kQmNBd3FMbGQzbVRZQ0RLZ3FESVpubnpiNk91VHRfYk9sanpBWjAtY24xUGNmNHBmWERJTjZRV18yUHlNRzRmLXBXbzd6RnBmOUxHdXAwR0h6eWNQSHNvY1hqOGlXeFNVZm9sank2VmY1NlE?oc=5",
-       "source": "Admirals"
       }
      ]
     },
     {
-     "texte": "En France, le montant volé lors du cyberbraquage du Crédit Mutuel Arkéa est désormais évalué à 220 millions d'euros, le double des premières estimations, et neuf personnes ont été mises en examen. Ailleurs, le syndic de faillite de First Brands conteste les 165 millions de dollars d'honoraires réclamés par Weil, et VietJet va recevoir 14 nouveaux avions après un litige de location.",
+     "texte": "En France, le vol subi par le Crédit Mutuel Arkéa est désormais évalué à 220 millions d'euros, le double des premières estimations, et neuf personnes ont été mises en examen. E. Leclerc a été piraté le 18 décembre, une attaque visant les données des clients de son programme de fidélité. Le budget 2027, définitivement adopté, doit encore passer devant le Conseil constitutionnel, et 54 % des Français prévoient de moins dépenser en cadeaux de Noël.",
      "articles": [
       {
        "titre": "Cyberbraquage du Crédit Mutuel Arkéa : le vol désormais évalué à 220 millions d'euros, le double des premières estimations",
@@ -99,194 +89,154 @@
        "source": "Les Echos"
       },
       {
-       "titre": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-       "source": "Bloomberg Markets"
+       "titre": "Le groupe E. Leclerc victime d’une cyberattaque visant les données des clients de son programme de fidélité",
+       "url": "https://www.liberation.fr/economie/economie-numerique/le-groupe-e-leclerc-victime-dune-cyberattaque-visant-les-donnees-des-clients-de-son-programme-de-fidelite-20261220_2C2G2QXIEJGW5IWLC27B74IZ3M/",
+       "source": "Libération Économie"
       },
       {
-       "titre": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-       "source": "Bloomberg Markets"
+       "titre": "Même Sébastien Lecornu semble avoir des doutes: la fiscalisation rétroactive des indemnités de rupture conventionnelle a de fortes chances d'être retoquée par le Conseil constitutionnel",
+       "url": "https://www.bfmtv.com/economie/economie-social/meme-sebastien-lecornu-semble-avoir-des-doutes-la-fiscalisation-retroactive-des-indemnites-de-rupture-connventionnelle-a-de-fortes-chances-d-etre-retoquee-par-le-conseil-constitutionnel_AV-202612200277.html",
+       "source": "BFM Business"
+      },
+      {
+       "titre": "Ils sont 54% à prévoir de moins dépenser pour les cadeaux: les Français se serrent encore un peu plus la ceinture pour Noël",
+       "url": "https://www.bfmtv.com/economie/ils-sont-54-a-prevoir-de-moins-depenser-pour-les-cadeaux-les-francais-se-serrent-encore-un-peu-plus-la-ceinture-pour-noel_AV-202612200223.html",
+       "source": "BFM Business"
       }
      ]
     }
    ]
   },
   "science": {
-   "titre": "Du dôme géant de l'ELT aux neurones humains pilotant un robot, la semaine scientifique mêle grands instruments et biologie inattendue.",
+   "titre": "Peu d'actualité scientifique ce week-end : des robots à l'épreuve du mont Taï et les leçons d'une expérience agricole lancée en 1843.",
    "points": [
     {
-     "texte": "Au Chili, le dôme de l'ELT, futur plus grand télescope du monde, a pivoté pour la première fois le 9 novembre : une structure de 80 mètres de haut et 6 000 tonnes.",
+     "texte": "En Chine, des dizaines de robots ont gravi le 2 novembre les 3 000 marches du mont Taï, certains chargés d'œufs frais et de pastèques. Cette compétition inédite, entre prouesse technologique et défi physique, a donné lieu à quelques chutes.",
      "articles": [
       {
-       "titre": "Le futur plus grand télescope du monde franchit une étape spectaculaire : regardez son immense dôme de 6 000 tonnes pivoter en plein désert",
-       "url": "https://www.futura-sciences.com/sciences/actualites/elt-futur-plus-grand-telescope-monde-franchit-etape-spectaculaire-regardez-son-immense-dome-6-000-tonnes-pivoter-plein-desert-140203/#xtor%3DRSS-8",
+       "titre": "En Chine, des robots ont gravi une montagne sacrée en portant des œufs et des pastèques… avec quelques chutes",
+       "url": "https://www.futura-sciences.com/tech/actualites/robotique-chine-robots-ont-gravi-montagne-sacree-portant-oeufs-pasteques-quelques-chutes-k8p9-140327/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Des chercheurs australiens ont présenté un chien robot guidé par de vrais neurones humains cultivés en laboratoire, premiers pas de l'informatique biologique.",
+     "texte": "Des grains de blé conservés depuis une expérience britannique commencée en 1843 pour comparer des engrais révèlent une baisse de leur richesse en minéraux. L'essai visait au départ à améliorer le rendement des cultures.",
      "articles": [
       {
-       "titre": "Des neurones humains cultivés en laboratoire guident un chien robot : les premiers pas de l'informatique biologique",
-       "url": "https://www.futura-sciences.com/tech/actualites/informatique-neurones-humains-cultives-laboratoire-guident-chien-robot-premiers-pas-informatique-biologique-k8p9-140287/#xtor%3DRSS-8",
+       "titre": "En 1843, des chercheurs sèment du blé pour comparer des engrais : les grains qu’ils conservent révèlent une baisse de leur richesse en minéraux",
+       "url": "https://www.futura-sciences.com/planete/actualites/agriculture-1843-chercheurs-sement-ble-comparer-engrais-grains-quils-conservent-revelent-baisse-leur-richesse-mineraux-140115/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Des chercheurs de UC Riverside ont découvert que le sperme des faux bourdons contient une défense naturelle contre un parasite fongique mortel qui menace les colonies d'abeilles dans le monde.",
+     "texte": "Des chercheurs alertent sur les conséquences possibles d'un transit intestinal lent pour la santé. La durée de la digestion varie considérablement d'une personne à l'autre.",
      "articles": [
       {
-       "titre": "Honeybee semen contains a secret weapon against a deadly parasite",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-       "source": "ScienceDaily"
-      }
-     ]
-    },
-    {
-     "texte": "Selon des simulations numériques, deux zones de subduction en interaction près du Japon auraient contribué à arracher la Basse-Californie au Mexique il y a près de 12 millions d'années.",
-     "articles": [
-      {
-       "titre": "How powerful forces near Japan helped rip Baja California away from Mexico",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-       "source": "ScienceDaily"
-      }
-     ]
-    },
-    {
-     "texte": "New Scientist critique l'annonce de grandes percées mathématiques via de simples publications sur les réseaux sociaux, presque sans explication ni détail.",
-     "articles": [
-      {
-       "titre": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
-       "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
+       "titre": "Vos selles tardent à sortir ? Votre santé pourrait en subir les conséquences, alertent des chercheurs",
+       "url": "https://www.futura-sciences.com/sante/actualites/intestins-vos-selles-tardent-sortir-votre-sante-pourrait-subir-consequences-alertent-chercheurs-140188/#xtor%3DRSS-8",
+       "source": "Futura"
       }
      ]
     }
    ]
   },
   "spatial": {
-   "titre": "SpaceX tente ce dimanche avec Starship Flight 16 la première récupération des deux étages, pendant qu'un booster se prépare au premier lancement depuis la Floride.",
+   "titre": "Une fuite au sol cloue Starship sur son pas de tir, tandis qu'Arianespace retente le lancement du satellite météo Metop-SGB1.",
    "points": [
     {
-     "texte": "Starship Flight 16 doit décoller dimanche 20 décembre de Starbase avec, pour la première fois, une tentative de récupération des deux étages, après la capture historique du Ship 42 lors du vol 15.",
+     "texte": "SpaceX a renoncé dimanche 20 décembre au 16e vol d'essai de Starship à cause d'une fuite dans le système de remplissage en ergols du pas de tir.",
      "articles": [
       {
-       "titre": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+       "titre": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+       "source": "Space.com"
+      },
+      {
+       "titre": "Propellant-system leak causes scrub of Starship Flight 16",
+       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+       "source": "Spaceflight Now"
+      },
+      {
+       "titre": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
+       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+       "source": "NASASpaceflight"
+      }
+     ]
+    },
+    {
+     "texte": "Ce vol doit suivre un plan proche de celui du vol 15 de novembre, marqué par la capture du vaisseau Ship 42. Une nouvelle capture de l'étage supérieur est prévue 22,5 heures après le décollage ; en cas de succès, SpaceX récupérerait pour la première fois les deux étages lors d'un même vol.",
+     "articles": [
+      {
+       "titre": "Propellant-system leak causes scrub of Starship Flight 16",
+       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+       "source": "Spaceflight Now"
+      },
+      {
+       "titre": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
        "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
        "source": "NASASpaceflight"
       },
       {
-       "titre": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
-       "source": "Space.com"
+       "titre": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+       "source": "CNBC"
       }
      ]
     },
     {
-     "texte": "SpaceX a empilé la mégafusée pour ce vol après avoir déplacé le duo booster-vaisseau sur le Pad 2 de Starbase.",
+     "texte": "Arianespace a reprogrammé le lancement de Metop-SGB1 depuis la Guyane dans la soirée du 20 décembre (0 h 36 UTC le 21), après un problème de système au sol. Ce satellite en orbite polaire, deuxième d'une paire, doit surveiller la météo et le climat. Le résultat du tir n'était pas encore connu dans les articles de ce matin.",
      "articles": [
       {
-       "titre": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-       "source": "Space.com"
-      },
-      {
-       "titre": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-       "source": "NASASpaceflight"
+       "titre": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+       "source": "Spaceflight Now"
       }
      ]
     },
     {
-     "texte": "En Floride, un booster Super Heavy a été rempli d'ergols vendredi 18 décembre au Kennedy Space Center : le Booster 24 a achevé son premier test de remplissage sur le pas de tir 39A, en vue du tout premier lancement de Starship depuis la Floride.",
+     "texte": "Côté ciel, la pluie d'étoiles filantes des Ursides atteint son pic dans la nuit du 21 au 22 décembre, lorsque la Terre traverse les débris laissés par la comète 8P/Tuttle.",
      "articles": [
       {
-       "titre": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+       "titre": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+       "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
        "source": "Space.com"
-      },
-      {
-       "titre": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-       "source": "NASASpaceflight"
-      }
-     ]
-    },
-    {
-     "texte": "La NASA a publié l'appel à propositions Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP) pour les technologies de petits satellites.",
-     "articles": [
-      {
-       "titre": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-       "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-       "source": "NASA"
       }
      ]
     }
    ]
   },
   "hotellerie": {
-   "titre": "Les transactions dominent l'hôtellerie, du Sheraton Grand Chicago Riverwalk racheté par Gencom au Freehand de Miami Beach repris par Playboy.",
+   "titre": "Premia Properties boucle une acquisition hôtelière de 233,8 millions d'euros, dans une actualité du secteur peu fournie ce week-end.",
    "points": [
     {
-     "texte": "Aux États-Unis, Gencom acquiert le Sheraton Grand Chicago Riverwalk, hôtel de congrès de 1 218 chambres.",
+     "texte": "La société Premia Properties a finalisé une acquisition hôtelière de 233,8 millions d'euros.",
      "articles": [
       {
-       "titre": "États-Unis | Gencom acquiert le Sheraton Grand Chicago Riverwalk, hôtel de congrès de 1 218 chambre",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONHBYeF9nX29wTDFLWWh3d2gyQ2NsODZ4YnBVekxkMVljMG9XSElXYXJ4d1ZHT2d5ZXdQQzl5U3kyQmEyT2VJUHhhdHNSeGZYTmtTQVRJRnZmU2YyMm9KdHI5Z05McVVWOEVOZThyZ19NeGhTR29EeHg4dFVfemhCRVc2MmxJVjVDaWJ0eUtFNjY?oc=5",
-       "source": "La Tribune de l'Hôtellerie"
+       "titre": "Premia Properties stock: EUR 233.8 million hotel acquisition completed",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUFVhZHpLWTBHVFk5NnM5QW10VmRQcHAtNUgzXzA2RXFmelE3dlhxNzkzWGhGWXRkc09VR2xfVWwxakhpZC1qRDJQSmZjSmhvRExtZFBXRzdzb0xDR19kNlQ1aEpwQ3d2R2d0clpKbHVjUWw2WXVGMWRnOU9ralJ2Q3BiQjlSRWxRVGtLSEJrOXpRRThWNjRzWjdHWFdKdXY5aGlEZno5LUUtWm5FYWFQbmxMUF9UdjdDVTJBSWpYTlpTeUJXbVVV?oc=5",
+       "source": "AD HOC NEWS"
       }
      ]
     },
     {
-     "texte": "Playboy a finalisé l'achat de l'hôtel Freehand de Miami Beach, qu'il veut transformer en club privé, et a modifié à cette occasion son accord de crédit.",
+     "texte": "À Rome, le 4 de la via delle Botteghe Oscure, qui fut pendant près d'un demi-siècle le cœur du plus grand parti communiste d'Europe occidentale, change de vocation avec le Thompson Rome.",
      "articles": [
       {
-       "titre": "Playboy buys Miami Beach’s Freehand hotel, bunk beds and all, to turn it into a private members’ club",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzBBNm56NXBlTTdDSGNDUHFZenNuWjlEZFRXVDFXMnBHOTN1WnFVWEFlRG0xa0hieGJvVEVXUDZ5NDJBemJiend6VUZ4bWZtZDBlamp6b0dHMTQzQ3lTSHNGU3BWTTM5M2w4Ri1JSlkzWHdRcmxQcTBNeXpiZTFBc05JamR6OGh0?oc=5",
-       "source": "La Revue des Hôtels"
-      },
-      {
-       "titre": "Playboy completes Miami Beach hotel acquisition and amends credit agreement",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdE4tRXYyU1JwXzRLYngzc0VtSlM0bGNndjM3U05mUk5RSV83U1NYS3ZkcGtOMmlQVXFZcXJpYTZNSVh1SU1HcEZLdGZ1OFZ6N1VZWWxIdWt3d00teDd2b1VKYVFtMnRDcDV4ZmNadTRxWnNydHJWc0JBa09BUm45aGFpWG1JbGV4Y0hYdlR4eldWcFRHZ18yZW9jR1piamJJLWU2OEJnUDdhNmE4UTRzZ25wb0FYcDQzWU1jLWhQekloakRyRTU2MVJCRDhGdk94WFE?oc=5",
-       "source": "Investing.com Canada"
+       "titre": "Botteghe Oscure, du « Bottegone » communiste au Thompson Rome",
+       "url": "https://hospitality-on.com/fr/hotellerie/botteghe-oscure-du-bottegone-communiste-au-thompson-rome",
+       "source": "Hospitality ON"
       }
      ]
     },
     {
-     "texte": "Le PDG de Wyndham Hotels, Geoffrey Ballotti, a vendu pour 1,44 million de dollars d'actions de son groupe. En Floride, la ville d'Eustis a approuvé la vente d'un centre communautaire pour y construire un hôtel et des maisons de ville.",
+     "texte": "La ville d'Eustis a approuvé la vente d'un centre communautaire pour laisser place à un nouvel hôtel et à des maisons de ville.",
      "articles": [
-      {
-       "titre": "Wyndham Hotels CEO Geoffrey Ballotti sells $1.44M in company stock",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmFsWXduVG9IdDFWMFh3OHNXRHBfa2R4YTl3dTJVQWtPOWlCR0tHRUszeFFCQjA4bmRCY3lFSkNhQlI5aHpRWGoyX1c0Nkw4R3czek1qb2xoWEpQd3N3amhOQ19FWk5zTTVxdkRidFV5ZEtYb1M2LU5ZWXBpbHgyWEdROHRfM0tkczdCeHNnOVJnNEMyTGwxOEFOTldMdms5OGdNRFcwS1hvYy1LNEx2RHU5RldmaFRDaUlzSERkWXE3REk?oc=5",
-       "source": "Investing.com UK"
-      },
       {
        "titre": "Eustis approves sale of community center for new hotel and townhomes",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXRUUlhTa3NlM0RQMkRFamFHVGloclAxRUMwSFlnRjJ4S3hkODlMQVV5enB6THMtQ3VTdVk5WEU1ZWdZWk5hYS1BbEM4MG1TenJNdW96OVdZeGlXUkhrdjk4T3N4eHdtMFAxWG5FQjN4dXFIZVlZb2VTbWF3OXJiVi1rbk5uR2dtLTJPUzFLMkhNOV9tQlM0QmYwV09QZ0NJYTBpVV9DeVdJeXh5bEFycS1GREhMbFNj0gHMAUFVX3lxTFBXbElraFNuSS12ZThJZ1Y2U3owTWxEcUY3Ym5fRGtaOXNlMVR1UWxSVVg5MTFCTkxldmNEa2dwVWhrVDJPWjlDS1hCZWZNQlVZbWhPdUFxS2FPM3JlZkQ0VHZ1Tm5haDhhM2p4TmpKOVRJMkVLTlMzcDJaVUd2Z011dXJGbUJOZUI5b3p3WVNmMGs3ZjdoQ2w2OFFWMjhNanpRbWl1VEYxUkJ3dm1pMDZaaVhxVE1BR2FFN0g0LVBWT0N3RmFXb0Izc1lkZQ?oc=5",
        "source": "WFTV"
-      }
-     ]
-    },
-    {
-     "texte": "Côté technologie, Dextr AI décrit le déploiement d'agents IA dans une chaîne de plus de 50 hôtels : 80 000 dollars de revenus supplémentaires par établissement en deux mois et plus de 70 % des appels traités sans intervention humaine.",
-     "articles": [
-      {
-       "titre": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
-       "url": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
-       "source": "Hospitality Net"
-      }
-     ]
-    },
-    {
-     "texte": "À Beverly Hills, l'hôtel hôte des Golden Globes 2027 affiche complet le soir de la cérémonie, mais propose des chambres à 510 dollars la nuit suivante.",
-     "articles": [
-      {
-       "titre": "Golden Globes 2027 in Beverly Hills: the host hotel is sold out that night, but $510 the night after",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11ejhGT3psZDhoRnJaMENJUTlYOEJvSG5ac2VlaW5adUdmUWxRVUpGZU9pQ1E0SVpqeF9TMm9JaG5zaW9UNmVMY3dnOV96WEQ5ckNRQWM4WE1feTRPT3ZZMi1TSlNLVF9jcDNaYVJCcTdYSUtheEk2S2FMSQ?oc=5",
-       "source": "La Revue des Hôtels"
       }
      ]
     }
