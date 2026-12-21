@@ -31,6 +31,8 @@ CONFIG = ROOT / "indicateurs.json"
 OUT = ROOT / "finance.json"
 HISTO = ROOT / "finance-histo.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+# Yahoo répond « trop de requêtes » à un navigateur sans cookies : on s'annonce comme le lecteur de La Veille (comme fetch_feeds.py)
+UA_YAHOO = "Mozilla/5.0 (compatible; VeillePerso/1.0; lecteur RSS personnel)"
 TODAY = datetime.now(timezone.utc).date()
 START_5Y = TODAY - timedelta(days=5 * 366)
 SPARK_DAILY, SPARK_MONTHLY = 66, 24          # ~3 mois de séances, 2 ans de mois
@@ -45,13 +47,13 @@ def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
-def fetch(url: str, *, tries: int = 2, timeout: int = 25, pause: float = 3) -> str:
+def fetch(url: str, *, tries: int = 2, timeout: int = 25, pause: float = 3, ua: str = UA) -> str:
     last = None
     for k in range(tries):
         if time.monotonic() - STARTED > BUDGET:
             raise RuntimeError("temps écoulé, valeur d'hier conservée")
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json, */*"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
@@ -93,11 +95,11 @@ def src_yahoo(symbol: str, rng: str = "5y") -> tuple[Series, dict]:
         host = "query1" if k % 2 == 0 else "query2"
         url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={rng}&interval=1d"
         with _YAHOO_LOCK:
-            wait = _YAHOO_LAST[0] + 1.0 - time.monotonic()
+            wait = _YAHOO_LAST[0] + 0.4 - time.monotonic()
             if wait > 0:
                 time.sleep(wait)
             try:
-                body = fetch(url, tries=1, timeout=20)
+                body = fetch(url, tries=1, timeout=20, ua=UA_YAHOO)
             except RuntimeError as exc:
                 if "429" not in str(exc) or time.monotonic() - STARTED > BUDGET:
                     raise
