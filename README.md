@@ -132,3 +132,17 @@ summaries.json         résumés « L'essentiel », écrits chaque matin par Cla
 fetch_feeds.py         le script qui lit les flux
 .github/workflows/update.yml   la tâche automatique (chaque matin)
 ```
+
+## Page Finance
+
+La rubrique Finance s'ouvre sur un tableau de bord :
+
+- **Les chiffres clés**, à la dernière clôture : banques centrales, taux à 10 ans, actions, changes, matières premières, inflation, France et Pérou. Touche un chiffre pour son graphique (1 mois à 5 ans) ; la flèche ↗ ouvre le cours en direct (TradingView ou la banque centrale).
+- **Ce qui a bougé** : les mouvements les plus inhabituels parmi une soixantaine de marchés, comparés à leur variation habituelle des trois derniers mois. Le résumé du matin ajoute une explication quand les articles en donnent une.
+- **Les sujets du jour** : la carte des sujets, écrite chaque matin par Claude à partir des articles ; la liste complète par date reste accessible dessous.
+
+Les chiffres viennent des sources officielles (BCE, Fed de New York, Trésor américain, BLS, Bundesbank, BNS, Bank of England, Eurostat, banque centrale du Pérou) et de Yahoo Finance pour les marchés. Ils sont relus à chaque mise à jour par `fetch_finance.py` et écrits dans `finance.json` (et `finance-histo.json` pour les graphiques).
+
+Pour ajouter, retirer ou changer un indicateur : modifie `indicateurs.json` (le mode d'emploi est en tête du fichier).
+
+L'OAT et le BTP sont pour l'instant des moyennes mensuelles (Eurostat) : les taux quotidiens demandent une clé gratuite de l'API Webstat de la Banque de France.

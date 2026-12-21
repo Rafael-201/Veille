@@ -408,3 +408,117 @@ main { padding-top: var(--s4); padding-bottom: var(--s7); outline: none; }
 
 /* Voile noir : arrivée depuis le panneau News et retour vers lui */
 .veil { position: fixed; inset: 0; z-index: 70; background: #07040b; opacity: 0; pointer-events: none; }
+
+/* ---------- Finance : tableau de bord ----------
+   Un registre plutôt que des cartes : chaque famille est une colonne du grand livre, une ligne par chiffre,
+   les nombres alignés comme sur un relevé. La couleur ne sert qu'au sens (hausse, baisse). */
+.fin { max-width: none; }
+.fin > .page-intro { max-width: 760px; }
+.fin-board { columns: 3 300px; column-gap: var(--s5); margin: var(--s5) 0 var(--s7); }
+.fin-group { break-inside: avoid; margin: 0 0 var(--s5); padding: var(--s4) var(--s4) var(--s2); background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.fin-group h3 { margin: 0 0 var(--s2); font: 600 17px/1.2 var(--serif); color: var(--ink); }
+.fin-group ul { list-style: none; margin: 0; padding: 0; }
+.fin-row { display: flex; align-items: stretch; border-top: 1px solid var(--rule); }
+.fin-row:first-child { border-top: 0; }
+.fin-row.stale { opacity: .62; }
+.fin-open { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name val" "chg spark"; gap: 1px var(--s3); align-items: baseline;
+  padding: var(--s2) var(--s1) var(--s2) 0; background: none; border: 0; text-align: left; cursor: pointer; border-radius: 8px; }
+.fin-open:hover .fin-val, .fin-open:focus-visible .fin-val { color: var(--finance); }
+.fin-name { grid-area: name; font-weight: 600; font-size: 14.5px; min-width: 0; }
+.fin-name small { display: block; font-weight: 400; font-size: 12px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fin-val { grid-area: val; font: 600 17px/1.2 var(--serif); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; transition: color .2s; }
+.fin-chg { grid-area: chg; display: flex; gap: var(--s2); align-items: baseline; font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.fin-chg time { white-space: nowrap; }
+.fin-row .spark { grid-area: spark; justify-self: end; align-self: center; }
+.fin-var { font-weight: 600; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fin-var.up { color: var(--finance); }
+.fin-var.down { color: var(--new); }
+.fin-var.flat { color: var(--ink-3); font-weight: 400; }
+.spark { overflow: visible; }
+.spark polyline { fill: none; stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; opacity: .85; }
+/* les petites courbes montrent la forme des trois derniers mois, en neutre : la couleur reste réservée à la variation du jour */
+.spark polyline { stroke: var(--ink-2); opacity: .6; }
+.fin-live { flex: none; display: grid; place-items: center; width: 34px; margin-right: calc(var(--s2) * -1); color: var(--ink-3); border-radius: 8px; }
+.fin-live svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.fin-live:hover { color: var(--finance); background: rgba(141, 220, 178, .08); }
+
+.fin-section { margin: 0 0 var(--s7); }
+.fin-head { max-width: 760px; margin-bottom: var(--s4); }
+.fin-head h2 { margin: 0 0 var(--s1); font: 600 26px/1.15 var(--serif); letter-spacing: -.01em; }
+.fin-head p { margin: 0; color: var(--ink-3); font-size: 14.5px; }
+
+/* Ce qui a bougé */
+.fin-moves { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.fin-move { border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s4); background: linear-gradient(170deg, rgba(141, 220, 178, .06), transparent 55%), var(--surface); display: grid; gap: var(--s2); align-content: start; }
+.fin-move .fin-open { display: grid; grid-template-columns: 1fr; grid-template-areas: none; gap: 2px; padding: 0; }
+.fm-fam { font-size: 12px; color: var(--ink-3); }
+.fm-name { font: 600 19px/1.2 var(--serif); }
+.fm-move { display: flex; gap: var(--s2); align-items: baseline; }
+.fm-move .fin-var { font-size: 20px; }
+.fm-move small { font-size: 12.5px; color: var(--ink-3); }
+.fin-move .spark { margin: var(--s2) 0 2px; width: 100%; height: 34px; }
+.fm-ratio { font-size: 12.5px; color: var(--ink-2); }
+.fm-why { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+
+/* Carte des sujets */
+.fin-map { position: relative; height: clamp(300px, 42vw, 420px); margin: 0 0 var(--s4); }
+.fin-tile { position: absolute; padding: 3px; border: 0; background: none; text-align: left; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-start; }
+.fin-tile::before { content: ""; position: absolute; inset: 3px; border-radius: 12px; border: 1px solid var(--rule);
+  background: linear-gradient(160deg, rgba(141, 220, 178, calc(.05 + var(--w) * .13)), rgba(141, 220, 178, .02) 70%), var(--surface); transition: border-color .2s, background .2s; }
+.fin-tile > span { position: relative; display: block; padding: 0 var(--s3); }
+.fin-tile .ft-title { padding-top: var(--s3); font: 600 clamp(15px, calc(13px + var(--w) * 9px), 23px)/1.15 var(--serif); }
+.fin-tile .ft-sum { margin-top: var(--s1); font-size: 13px; line-height: 1.4; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.fin-tile .ft-n { position: absolute; left: 3px; bottom: var(--s3); font-size: 12px; color: var(--ink-3); }
+.fin-tile.small .ft-sum { display: none; }
+.fin-tile:hover::before { border-color: var(--rule-strong); }
+.fin-tile.on::before { border-color: var(--finance); background: linear-gradient(160deg, rgba(141, 220, 178, .22), rgba(141, 220, 178, .05) 70%), var(--surface); }
+.fin-topic { max-width: 760px; padding: var(--s4) 0 var(--s2); }
+.fin-topic h3 { margin: 0 0 var(--s1); font: 600 21px/1.2 var(--serif); color: var(--finance); }
+.fin-topic > p { margin: 0 0 var(--s3); color: var(--ink-2); }
+.fin-all { max-width: 760px; margin-top: var(--s5); }
+.fin-all .load-more + .btn, .fin-all > .btn { margin-top: var(--s3); }
+@media (max-width: 619px) {
+  /* Sur téléphone, la carte devient une pile : la barre dit le poids du sujet */
+  .fin-map { height: auto; display: grid; gap: var(--s2); }
+  .fin-tile { position: relative; left: auto !important; top: auto !important; width: auto !important; height: auto !important; padding: 0; min-height: 64px; }
+  .fin-tile::before { inset: 0; }
+  .fin-tile .ft-title { font-size: 17px; padding: var(--s3) var(--s3) 0; }
+  .fin-tile .ft-sum { display: none; }
+  .fin-tile .ft-n { position: relative; left: 0; bottom: auto; padding: 2px var(--s3) var(--s3); }
+  .fin-tile::after { content: ""; position: absolute; left: var(--s3); bottom: 8px; height: 3px; width: calc((100% - var(--s6)) * var(--w)); border-radius: 3px; background: var(--finance); opacity: .55; }
+}
+
+/* Fenêtre du graphique */
+.fin-dlg { width: min(720px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 1px solid var(--rule-strong); border-radius: 18px; background: var(--surface-solid); color: var(--ink); box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .7); }
+.fin-dlg::backdrop { background: rgba(10, 4, 12, .66); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.dlg-in { padding: var(--s5); display: grid; gap: var(--s3); }
+.dlg-in header { display: flex; justify-content: space-between; gap: var(--s3); align-items: start; }
+.dlg-in h2 { margin: 0; font: 600 26px/1.15 var(--serif); }
+.dlg-in header p { margin: 2px 0 0; color: var(--ink-3); font-size: 14px; }
+.dlg-x { flex: none; width: 40px; height: 40px; border: 1px solid var(--rule); border-radius: 50%; background: none; font-size: 22px; line-height: 1; cursor: pointer; }
+.dlg-x:hover { border-color: var(--rule-strong); }
+.dlg-val { margin: 0; display: flex; flex-wrap: wrap; gap: var(--s3); align-items: baseline; }
+.dlg-val > span { font: 600 32px/1.1 var(--serif); font-variant-numeric: tabular-nums; }
+.dlg-val .fin-var { font-size: 16px; }
+.dlg-val time { color: var(--ink-3); font-size: 13.5px; }
+.dlg-ranges { display: flex; gap: var(--s1); }
+.dlg-ranges button { min-width: 48px; min-height: 36px; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--ink-2); font-size: 13.5px; font-weight: 600; cursor: pointer; }
+.dlg-ranges button[aria-pressed="true"] { border-color: var(--finance); color: var(--finance); background: rgba(141, 220, 178, .08); }
+.dlg-chart { min-height: 220px; }
+.dlg-wait { color: var(--ink-3); padding: var(--s6) 0; text-align: center; }
+.chart { width: 100%; height: auto; display: block; touch-action: pan-y; }
+.chart .grid { stroke: var(--rule); stroke-dasharray: 2 4; }
+.chart .ylab, .chart .xlab { fill: var(--ink-3); font: 11.5px var(--sans); font-variant-numeric: tabular-nums; }
+.chart .line { fill: none; stroke-width: 2; stroke-linejoin: round; }
+.chart.up .line { stroke: var(--finance); } .chart.down .line { stroke: var(--new); }
+.chart .g0 { stop-opacity: .28; } .chart .g1 { stop-opacity: 0; }
+.chart.up stop { stop-color: var(--finance); } .chart.down stop { stop-color: var(--new); }
+.chart .area { fill: url(#cg); }
+.chart .cursor line { stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 3 3; }
+.chart .cursor circle { fill: var(--ink); }
+.chart .hit { fill: transparent; cursor: crosshair; }
+.dlg-read { margin: var(--s2) 0 0; font-size: 14px; color: var(--ink-2); min-height: 1.5em; font-variant-numeric: tabular-nums; }
+.dlg-in footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s3); align-items: center; padding-top: var(--s2); border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-3); }
+.dlg-in footer .btn { display: inline-flex; gap: var(--s2); align-items: center; text-decoration: none; }
+.dlg-in footer .btn svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; }
+@media (max-width: 619px) { .dlg-in { padding: var(--s4); } .dlg-val > span { font-size: 26px; } }

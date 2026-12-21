@@ -26,7 +26,7 @@
 
   const state = {
     cats: [], items: [], launches: [], selections: [], sources: [], generatedAt: null,
-    topics: [], regions: [], indices: [], open: {}, summaries: null,
+    topics: [], regions: [], indices: [], open: {}, summaries: null, finance: null, finHisto: null, finTopic: 0, finChart: null,
     q: "", lang: store.get("veille.lang", "all"), shown: PAGE,
     saved: store.get("veille.saved", []),
     lastVisit: store.get("veille.lastVisit", null),
@@ -235,10 +235,10 @@
       ${paged(items, { showCat: true })}</div>`;
   }
 
-  function viewCategory(id) {
+  function viewCategory(id, { plain = false } = {}) {
     const cat = state.cats.find((c) => c.id === id);
     const items = filtered(id, { withTopics: !!state.q });
-    const topicBlocks = state.q ? "" : state.topics.filter((t) => t.cat === id).map(topicBlock).join("");
+    const topicBlocks = state.q || plain ? "" : state.topics.filter((t) => t.cat === id).map(topicBlock).join("");
     const names = [...new Set(state.sources.filter((s) => s.cat === id && !s.topic).map((s) => s.name))];
     const hasTopic = state.sources.some((s) => s.cat === id && s.topic);
     const intro = names.length ? `Sources : ${names.map(esc).join(", ")}${hasTopic ? ", et des recherches Google News par région" : ""}.` : "";
@@ -283,6 +283,231 @@
           `<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener" title="${esc(r.titre || "")}">${esc(r.source || hostOf(r.url))}</a>`).join("")}</p>` : ""}
       </li>`).join("")}</ul>
     </div>`;
+  }
+
+  /* ---------- Finance : tableau de bord, mouvements, carte des sujets ----------
+     finance.json (chiffres à la dernière clôture) est écrit chaque matin par fetch_finance.py ;
+     finance-histo.json (historique des graphiques) n'est chargé qu'au premier clic sur un chiffre ;
+     les sujets du jour et l'explication des mouvements viennent du résumé du matin (summaries.json). */
+  const FR = "fr-CH";
+  const nf = (dec) => new Intl.NumberFormat(FR, { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  const fmtMonthLong = new Intl.DateTimeFormat("fr-FR", { month: "long", year: "numeric" });
+  const fmtMonthShort = new Intl.DateTimeFormat("fr-FR", { month: "short" });
+  const fmtStamp = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  const fmtAxis = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "2-digit" });
+  const finItems = () => (state.finance ? state.finance.groupes.flatMap((g) => g.items) : []);
+  const finFind = (id) => finItems().find((i) => i.id === id) || ((state.finance && state.finance.mouvements) || []).find((m) => m.id === id);
+
+  function finValue(it, v = it.valeur) {
+    if (v == null) return "–";
+    const dec = it.dec ?? (Math.abs(v) >= 1000 ? 0 : 2);
+    if (it.bas != null && v === it.valeur) return `${nf(2).format(it.bas)}–${nf(2).format(v)} %`;
+    const n = nf(dec).format(v);
+    return it.unite === "%" ? `${n} %` : it.unite === "pb" ? `${n} pb` : it.unite === "$" ? `${n} $` : it.unite === "€" ? `${n} €` : n;
+  }
+  function finVar(v, type) {
+    if (v == null) return "";
+    const cls = v > 0 ? "up" : v < 0 ? "down" : "flat";
+    const sign = v > 0 ? "+" : v < 0 ? "−" : "";
+    const a = Math.abs(v);
+    const txt = v === 0 ? "stable"
+      : type === "pct" ? `${sign}${nf(2).format(a)} %`
+      : type === "pb" ? `${sign}${nf(a < 10 && a % 1 ? 1 : 0).format(a)} pb`
+      : `${sign}${nf(1).format(a)} pt`;
+    return `<span class="fin-var ${cls}">${txt}</span>`;
+  }
+  function finWhen(it) {
+    if (!it.date) return "";
+    const d = new Date(`${it.date}T12:00:00`);
+    return it.freq === "mensuel" ? fmtMonthShort.format(d).replace(".", "") : fmtDayShort.format(d);
+  }
+  function spark(values, w = 72, h = 22) {
+    const v = (values || []).filter((x) => x != null);
+    if (v.length < 2) return "";
+    const lo = Math.min(...v), hi = Math.max(...v), span = hi - lo || 1;
+    const pts = v.map((x, i) => `${(i / (v.length - 1) * w).toFixed(1)},${(h - 2 - (x - lo) / span * (h - 4)).toFixed(1)}`).join(" ");
+    const trend = v[v.length - 1] > v[0] ? "up" : v[v.length - 1] < v[0] ? "down" : "flat";
+    return `<svg class="spark ${trend}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><polyline points="${pts}"/></svg>`;
+  }
+  const ARROW = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 4 12"/></svg>';
+
+  function finRow(it) {
+    const label = `${it.nom}${it.detail ? `, ${it.detail}` : ""}`;
+    return `<li class="fin-row${it.stale ? " stale" : ""}">
+      <button type="button" class="fin-open" data-fin="${esc(it.id)}" aria-label="${esc(label)} : ${esc(finValue(it))}. Voir le graphique">
+        <span class="fin-name">${esc(it.nom)}${it.detail ? `<small>${esc(it.detail)}</small>` : ""}</span>
+        <span class="fin-val">${esc(finValue(it))}</span>
+        <span class="fin-chg">${finVar(it.var, it.var_type)}<time datetime="${esc(it.date)}">${esc(finWhen(it))}${it.freq === "mensuel" ? " · mensuel" : ""}</time></span>
+        ${spark(it.spark)}
+      </button>
+      ${it.direct ? `<a class="fin-live" href="${esc(safeUrl(it.direct))}" target="_blank" rel="noopener" title="Suivre ${esc(it.nom)} en direct" aria-label="Suivre ${esc(it.nom)} en direct (nouvel onglet)">${ARROW}</a>` : ""}
+    </li>`;
+  }
+
+  function finBoard() {
+    return `<div class="fin-board">${state.finance.groupes.filter((g) => g.items.length).map((g) => `
+      <section class="fin-group" aria-labelledby="fg-${esc(g.id)}"><h3 id="fg-${esc(g.id)}">${esc(g.nom)}</h3>
+        <ul>${g.items.map(finRow).join("")}</ul></section>`).join("")}</div>`;
+  }
+
+  function finMoves() {
+    const moves = (state.finance && state.finance.mouvements) || [];
+    const sum = currentSummary("finance") || (state.summaries && state.summaries.rubriques && state.summaries.rubriques.finance) || {};
+    const why = sum.mouvements || {};
+    const body = moves.length ? `<ol class="fin-moves">${moves.map((m) => {
+      const w = why[m.id];
+      const refs = w && Array.isArray(w.articles) ? w.articles.filter((r) => r && r.url) : [];
+      return `<li class="fin-move">
+        <button type="button" class="fin-open" data-fin="${esc(m.id)}" aria-label="${esc(m.nom)}, voir le graphique">
+          <span class="fm-fam">${esc(m.famille)}</span>
+          <span class="fm-name">${esc(m.nom)}</span>
+          <span class="fm-move">${finVar(m.move, m.move_type)}<small>${m.horizon === "1 séance" ? "sur la dernière séance" : "sur 5 séances"}</small></span>
+          ${spark(m.spark, 120, 34)}
+          <span class="fm-ratio">${esc(nf(1).format(m.ratio))} fois sa variation habituelle</span>
+        </button>
+        ${w && w.texte ? `<p class="fm-why">${esc(w.texte)}</p>` : ""}
+        ${refs.length ? `<p class="digest-refs">${refs.map((r) => `<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener" title="${esc(r.titre || "")}">${esc(r.source || hostOf(r.url))}</a>`).join("")}</p>` : ""}
+      </li>`;
+    }).join("")}</ol>` : `<p class="small-empty">Rien d’inhabituel sur la dernière séance : tous les marchés suivis ont bougé dans leurs proportions normales.</p>`;
+    return `<section class="fin-section" aria-labelledby="fin-moves-t"><div class="fin-head"><h2 id="fin-moves-t">Ce qui a bougé</h2>
+      <p>Les mouvements les plus inhabituels parmi une soixantaine de marchés, mesurés par rapport à leur variation habituelle des trois derniers mois.</p></div>${body}</section>`;
+  }
+
+  /* Carte des sujets : un rectangle par sujet, d'autant plus grand que le sujet compte d'articles (treemap « squarified ») */
+  function squarify(weights, x, y, w, h) {
+    const total = weights.reduce((a, b) => a + b, 0) || 1;
+    const items = weights.map((v, i) => ({ i, a: (v / total) * w * h })).sort((p, q) => q.a - p.a);
+    const out = [];
+    let rest = items, rx = x, ry = y, rw = w, rh = h;
+    const worst = (row, side) => { const s = row.reduce((a, r) => a + r.a, 0); return Math.max(...row.map((r) => Math.max((side * side * r.a) / (s * s), (s * s) / (side * side * r.a)))); };
+    while (rest.length) {
+      const side = Math.min(rw, rh);
+      let row = [rest[0]], k = 1;
+      while (k < rest.length && worst([...row, rest[k]], side) <= worst(row, side)) { row.push(rest[k]); k++; }
+      const s = row.reduce((a, r) => a + r.a, 0);
+      if (rw >= rh) { const cw = s / rh; let cy = ry; row.forEach((r) => { const ch = r.a / cw; out[r.i] = [rx, cy, cw, ch]; cy += ch; }); rx += cw; rw -= cw; }
+      else { const ch = s / rw; let cx = rx; row.forEach((r) => { const cw2 = r.a / ch; out[r.i] = [cx, ry, cw2, ch]; cx += cw2; }); ry += ch; rh -= ch; }
+      rest = rest.slice(k);
+    }
+    return out;
+  }
+
+  function finTopics() {
+    const sum = (state.summaries && state.summaries.rubriques && state.summaries.rubriques.finance) || {};
+    const topics = (Array.isArray(sum.sujets) ? sum.sujets : []).filter((t) => t && t.titre);
+    const all = filtered("finance", { withTopics: true });
+    const allList = `<div class="fin-all">${state.open["fin:all"] ? paged(all) : ""}
+      <button type="button" class="btn secondary" data-open="fin:all" aria-expanded="${!!state.open["fin:all"]}">${state.open["fin:all"] ? "Masquer la liste complète" : `Voir tous les articles finance par date (${all.length})`}</button></div>`;
+    if (!topics.length) {
+      return `<section class="fin-section" aria-labelledby="fin-topics-t"><div class="fin-head"><h2 id="fin-topics-t">Les articles</h2>
+        <p>La carte des sujets du jour arrive avec le résumé du matin ; en attendant, voici l’actualité par date.</p></div>${paged(all)}</section>`;
+    }
+    const sel = Math.min(state.finTopic || 0, topics.length - 1);
+    const weights = topics.map((t) => Math.max(1, (t.articles || []).length));
+    const rects = squarify(weights, 0, 0, 100, 100);
+    const t = topics[sel];
+    const tiles = topics.map((tp, i) => {
+      const [x, y, w, h] = rects[i];
+      const n = (tp.articles || []).length;
+      return `<button type="button" class="fin-tile${i === sel ? " on" : ""}${w * h < 900 ? " small" : ""}" data-topic="${i}" aria-pressed="${i === sel}"
+        style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%;width:${w.toFixed(2)}%;height:${h.toFixed(2)}%;--w:${(weights[i] / Math.max(...weights)).toFixed(2)}">
+        <span class="ft-title">${esc(tp.titre)}</span>${tp.resume ? `<span class="ft-sum">${esc(tp.resume)}</span>` : ""}
+        <span class="ft-n">${n} article${n > 1 ? "s" : ""}</span></button>`;
+    }).join("");
+    const arts = (t.articles || []).filter((a) => a && a.url).map((a) => {
+      const it = state.items.find((x) => x.link === a.url);
+      return `<li><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.titre || (it && it.title) || a.url)}</a>
+        <span class="deal-meta">${esc(a.source || (it && it.source) || hostOf(a.url))}${it && it.date ? ` · <time datetime="${esc(it.date)}">${esc(relative(new Date(it.date)))}</time>` : ""}</span></li>`;
+    }).join("");
+    return `<section class="fin-section" aria-labelledby="fin-topics-t"><div class="fin-head"><h2 id="fin-topics-t">Les sujets du jour</h2>
+      <p>Les articles de la veille regroupés par sujet ; plus un rectangle est grand, plus le sujet a fait parler. Touche un sujet pour ses articles.</p></div>
+      <div class="fin-map" role="group" aria-label="Carte des sujets">${tiles}</div>
+      <div class="fin-topic" aria-live="polite"><h3>${esc(t.titre)}</h3>${t.texte ? `<p>${esc(t.texte)}</p>` : ""}<ul class="deal-list">${arts}</ul></div>
+      ${allList}</section>`;
+  }
+
+  function viewFinance() {
+    if (!state.finance) return viewCategory("finance", { plain: true });
+    const d = state.finance.generated_at ? new Date(state.finance.generated_at) : null;
+    return `<div class="feed-col fin" data-cat="finance"><h2 class="page-title">Finance</h2>
+      <p class="page-intro">Chiffres à la dernière clôture${d ? `, mis à jour le ${esc(fmtStamp.format(d))}` : ""}. Touche un chiffre pour son graphique ; la flèche ouvre le cours en direct.</p>
+      ${finBoard()}${finMoves()}${finTopics()}</div>`;
+  }
+
+  /* ---------- Graphique (fenêtre) ---------- */
+  const RANGES = { quotidien: [["1M", 31], ["3M", 92], ["1A", 366], ["5A", 1830]], mensuel: [["1A", 366], ["2A", 731], ["5A", 1830]] };
+  async function finHisto() {
+    if (!state.finHisto) state.finHisto = getJSON("finance-histo.json").then((h) => h.series || {}).catch(() => ({}));
+    return state.finHisto;
+  }
+  async function openChart(id) {
+    const it = finFind(id);
+    if (!it) return;
+    const dlg = $("#fin-dlg");
+    state.finChart = { id, range: it.freq === "mensuel" ? "2A" : "1A" };
+    dlg.innerHTML = chartShell(it, null);
+    if (!dlg.open) dlg.showModal();
+    const all = await finHisto();
+    state.finChart.series = all[id] || [];
+    drawChart();
+  }
+  function chartShell(it, body) {
+    const freq = it.freq || "quotidien";
+    const r = state.finChart.range;
+    const unit = it.var_type || it.move_type;
+    return `<div class="dlg-in"><header><div><h2>${esc(it.nom)}</h2>${it.detail || it.famille ? `<p>${esc(it.detail || it.famille)}</p>` : ""}</div>
+      <button type="button" class="dlg-x" data-close aria-label="Fermer">×</button></header>
+      <p class="dlg-val"><span>${esc(finValue(it))}</span>${finVar(it.var ?? it.move, unit)}<time datetime="${esc(it.date)}">${it.freq === "mensuel" ? esc(fmtMonthLong.format(new Date(`${it.date}T12:00:00`))) : `clôture du ${esc(fmtDayShort.format(new Date(`${it.date}T12:00:00`)))}`}</time></p>
+      <div class="dlg-ranges" role="group" aria-label="Période">${RANGES[freq].map(([k]) => `<button type="button" data-range="${k}" aria-pressed="${k === r}">${k}</button>`).join("")}</div>
+      <div class="dlg-chart" id="dlg-chart">${body || '<p class="dlg-wait">Chargement de l’historique…</p>'}</div>
+      <footer><span>${it.source ? `Source : ${esc(it.source)}` : ""}${it.freq === "mensuel" ? " · donnée mensuelle" : ""}</span>
+      ${it.direct ? `<a class="btn" href="${esc(safeUrl(it.direct))}" target="_blank" rel="noopener">Suivre en direct ${ARROW}</a>` : ""}</footer></div>`;
+  }
+  function drawChart() {
+    const c = state.finChart, it = finFind(c.id), box = $("#dlg-chart");
+    if (!it || !box) return;
+    const days = (RANGES[it.freq || "quotidien"].find(([k]) => k === c.range) || [0, 366])[1];
+    const cut = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
+    const pts = (c.series || []).filter(([d]) => d >= cut);
+    if (pts.length < 2) { box.innerHTML = '<p class="dlg-wait">Pas assez d’historique pour cette période.</p>'; return; }
+    const W = 640, H = 260, L = 8, R = 58, T = 12, B = 26;
+    const vals = pts.map((p) => p[1]), lo = Math.min(...vals), hi = Math.max(...vals), pad = (hi - lo) * 0.08 || Math.abs(hi) * 0.01 || 1;
+    const y0 = lo - pad, y1 = hi + pad;
+    const t0 = Date.parse(pts[0][0]), t1 = Date.parse(pts[pts.length - 1][0]);
+    const X = (d) => L + ((Date.parse(d) - t0) / (t1 - t0 || 1)) * (W - L - R);
+    const Y = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
+    const line = pts.map(([d, v], i) => `${i ? "L" : "M"}${X(d).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+    const trend = vals[vals.length - 1] >= vals[0] ? "up" : "down";
+    const ticks = [0, 0.5, 1].map((f) => y0 + pad + f * (hi - lo));
+    const fmtTick = (v) => finValue({ ...it, bas: null, dec: Math.abs(hi - lo) < 1 ? Math.max(2, it.dec || 0) : it.dec }, v);
+    const chg = it.var_type === "pct" || it.move_type === "pct" ? (vals[vals.length - 1] / vals[0] - 1) * 100
+      : (it.unite === "%" ? (vals[vals.length - 1] - vals[0]) * 100 : vals[vals.length - 1] - vals[0]);
+    box.innerHTML = `<svg class="chart ${trend}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(it.nom)} du ${esc(fmtAxis.format(new Date(t0)))} au ${esc(fmtAxis.format(new Date(t1)))}, de ${esc(fmtTick(vals[0]))} à ${esc(fmtTick(vals[vals.length - 1]))}">
+      <defs><linearGradient id="cg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" class="g0"/><stop offset="1" class="g1"/></linearGradient></defs>
+      ${ticks.map((v) => `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text class="ylab" x="${W - R + 6}" y="${(Y(v) + 4).toFixed(1)}">${esc(fmtTick(v))}</text>`).join("")}
+      <path class="area" d="${line}L${X(pts[pts.length - 1][0]).toFixed(1)},${H - B}L${X(pts[0][0]).toFixed(1)},${H - B}Z"/>
+      <path class="line" d="${line}"/>
+      <text class="xlab" x="${L}" y="${H - 6}">${esc(fmtAxis.format(new Date(t0)))}</text>
+      <text class="xlab" x="${W - R}" y="${H - 6}" text-anchor="end">${esc(fmtAxis.format(new Date(t1)))}</text>
+      <g class="cursor" style="display:none"><line y1="${T}" y2="${H - B}"/><circle r="4"/></g>
+      <rect class="hit" x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}"/></svg>
+      <p class="dlg-read" aria-live="polite">Sur la période : ${finVar(Math.round(chg * 100) / 100, it.var_type || it.move_type)} · plus bas ${esc(fmtTick(lo))} · plus haut ${esc(fmtTick(hi))}</p>`;
+    const svg = box.querySelector("svg"), cur = svg.querySelector(".cursor"), read = box.querySelector(".dlg-read");
+    const base = read.innerHTML;
+    const move = (ev) => {
+      const r = svg.getBoundingClientRect();
+      const x = ((ev.clientX - r.left) / r.width) * W;
+      const t = t0 + ((x - L) / (W - L - R)) * (t1 - t0);
+      let best = pts[0];
+      for (const p of pts) if (Math.abs(Date.parse(p[0]) - t) < Math.abs(Date.parse(best[0]) - t)) best = p;
+      cur.style.display = "";
+      cur.querySelector("line").setAttribute("x1", X(best[0])); cur.querySelector("line").setAttribute("x2", X(best[0]));
+      cur.querySelector("circle").setAttribute("cx", X(best[0])); cur.querySelector("circle").setAttribute("cy", Y(best[1]));
+      read.innerHTML = `<strong>${esc(fmtTick(best[1]))}</strong> le ${esc(fmtAxis.format(new Date(`${best[0]}T12:00:00`)))}`;
+    };
+    svg.addEventListener("pointermove", move);
+    svg.addEventListener("pointerdown", move);
+    svg.addEventListener("pointerleave", () => { cur.style.display = "none"; read.innerHTML = base; });
   }
 
   /* ---------- Blocs par région : Transactions (hôtellerie) et Marchés (finance) ---------- */
@@ -447,6 +672,7 @@
       view === "une" ? viewFront()
       : view === "selections" ? viewSelections()
       : view === "alire" ? viewSaved()
+      : view === "finance" && !state.q ? viewFinance()
       : viewCategory(view);
   }
 
@@ -457,13 +683,14 @@
     return res.json();
   }
 
-  function apply({ news, launches, selections, status, markets, summaries, previewLastVisit }) {
+  function apply({ news, launches, selections, status, markets, summaries, finance, previewLastVisit }) {
     if (previewLastVisit && !state.lastVisit) state.lastVisit = previewLastVisit;
     state.cats = news.categories || [];
     state.topics = news.topics || [];
     state.regions = news.regions || [];
     state.indices = (markets && markets.indices) || [];
     state.summaries = summaries || null;
+    state.finance = finance && Array.isArray(finance.groupes) && finance.groupes.length ? finance : null;
     state.items = news.items || [];
     state.generatedAt = news.generated_at || null;
     state.launches = (launches && launches.launches) || [];
@@ -480,9 +707,9 @@
   async function load() {
     state.error = null;
     if (window.__VEILLE__) { apply(window.__VEILLE__); render(); renderSources(); return; }
-    const [news, launches, selections, status, markets, summaries] = await Promise.allSettled([
+    const [news, launches, selections, status, markets, summaries, finance] = await Promise.allSettled([
       getJSON("news.json"), getJSON("launches.json"), getJSON("selections.json"), getJSON("status.json"),
-      getJSON("markets.json"), getJSON("summaries.json"),
+      getJSON("markets.json"), getJSON("summaries.json"), getJSON("finance.json"),
     ]);
     if (news.status === "rejected") {
       state.error = news.reason && news.reason.message ? news.reason.message : "erreur inconnue";
@@ -490,7 +717,7 @@
       return;
     }
     const val = (r) => (r.status === "fulfilled" ? r.value : null);
-    apply({ news: news.value, launches: val(launches), selections: val(selections), status: val(status), markets: val(markets), summaries: val(summaries) });
+    apply({ news: news.value, launches: val(launches), selections: val(selections), status: val(status), markets: val(markets), summaries: val(summaries), finance: val(finance) });
     render();
     frameHero(scene.view);
     renderSources();
@@ -515,6 +742,27 @@
   }
 
   document.addEventListener("click", (e) => {
+    const fin = e.target.closest("[data-fin]");
+    if (fin) { openChart(fin.dataset.fin); return; }
+    const tile = e.target.closest("[data-topic]");
+    if (tile) {
+      state.finTopic = Number(tile.dataset.topic);
+      const y = window.scrollY; render(); window.scrollTo(0, y);
+      const again = document.querySelector(`[data-topic="${state.finTopic}"]`);
+      if (again) again.focus({ preventScroll: true });
+      const panel = document.querySelector(".fin-topic");
+      if (panel && innerWidth < 720) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      return;
+    }
+    const range = e.target.closest("[data-range]");
+    if (range && state.finChart) {
+      state.finChart.range = range.dataset.range;
+      document.querySelectorAll("[data-range]").forEach((b) => b.setAttribute("aria-pressed", String(b === range)));
+      drawChart();
+      return;
+    }
+    if (e.target.closest("[data-close]")) { $("#fin-dlg").close(); return; }
+    if (e.target.id === "fin-dlg") { e.target.close(); return; }
     const opener = e.target.closest("[data-open]");
     if (opener) {
       const key = opener.dataset.open;
