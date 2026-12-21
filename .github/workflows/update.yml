@@ -14,11 +14,12 @@ permissions:
 
 concurrency:
   group: veille
-  cancel-in-progress: false
+  cancel-in-progress: true   # un passage bloqué ne doit jamais empêcher le suivant
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
