@@ -687,8 +687,13 @@
     }
     [head, body].forEach((n, i) => moves.push(done(play(n, [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 600, delay: 260 + i * 90, easing: "cubic-bezier(.2,.8,.2,1)" }))));
     await Promise.all(moves);
-    if (next.isConnected) { sc.heroImg.src = next.src; await (sc.heroImg.decode ? sc.heroImg.decode().catch(() => {}) : null); next.remove(); }
-    frameHero(view);
+    // Si on a changé de rubrique pendant le fondu, c'est la dernière choisie qui compte (scene.view),
+    // pas celle où ce fondu allait : sinon l'ancienne bannière revenait par-dessus la nouvelle rubrique.
+    if (next.isConnected) {
+      if (scene.view === view) { sc.heroImg.src = next.src; await (sc.heroImg.decode ? sc.heroImg.decode().catch(() => {}) : null); }
+      next.remove();
+    }
+    frameHero(scene.view);
     [head, body].forEach((n) => n.getAnimations().forEach((x) => x.cancel()));
     $("#contenu").focus({ preventScroll: true });
   }
