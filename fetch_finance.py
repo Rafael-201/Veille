@@ -15,6 +15,7 @@ import json
 import math
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -81,9 +82,33 @@ def clean(points) -> Series:
 
 # ---------- Sources ----------
 
+_YAHOO_LOCK = threading.Lock()
+_YAHOO_LAST = [0.0]
+
+
 def src_yahoo(symbol: str, rng: str = "5y") -> tuple[Series, dict]:
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={rng}&interval=1d"
-    res = json.loads(fetch(url, tries=2))["chart"]["result"][0]
+    """Yahoo limite les rafales : une requête à la fois, ~1 s d'écart, et 20 s d'attente après un refus."""
+    body = None
+    for k in range(3):
+        host = "query1" if k % 2 == 0 else "query2"
+        url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={rng}&interval=1d"
+        with _YAHOO_LOCK:
+            wait = _YAHOO_LAST[0] + 1.0 - time.monotonic()
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                body = fetch(url, tries=1, timeout=20)
+            except RuntimeError as exc:
+                if "429" not in str(exc) or time.monotonic() - STARTED > BUDGET:
+                    raise
+            finally:
+                _YAHOO_LAST[0] = time.monotonic()
+        if body:
+            break
+        time.sleep(20)
+    if not body:
+        raise RuntimeError(f"Yahoo refuse {symbol} (trop de requêtes)")
+    res = json.loads(body)["chart"]["result"][0]
     meta = res["meta"]
     tz = ZoneInfo(meta.get("exchangeTimezoneName") or "UTC")
     pts = [(datetime.fromtimestamp(t, tz).date().isoformat(), num(c))
@@ -100,6 +125,58 @@ def src_fred(sid: str) -> Series:
     text = fetch(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={START_5Y.isoformat()}", tries=2, pause=5)
     rows = list(csv.reader(io.StringIO(text)))
     return clean((r[0], num(r[1])) for r in rows[1:] if len(r) >= 2)
+
+
+def src_ecb(key: str) -> Series:
+    """API de la BCE (lente : on lui laisse du temps)."""
+    text = fetch(f"https://data-api.ecb.europa.eu/service/data/{key}?format=csvdata&startPeriod={START_5Y.isoformat()}", tries=1, timeout=90)
+    rows = list(csv.reader(io.StringIO(text)))
+    h = rows[0]
+    it, iv = h.index("TIME_PERIOD"), h.index("OBS_VALUE")
+    return clean((r[it], num(r[iv])) for r in rows[1:] if len(r) > iv)
+
+
+def src_nyfed() -> tuple[Series, dict]:
+    """Fourchette cible de la Fed, publiée chaque jour avec le taux effectif par la Fed de New York."""
+    url = f"https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate={START_5Y.isoformat()}&endDate={TODAY.isoformat()}"
+    rates = json.loads(fetch(url))["refRates"]
+    pts = [(r["effectiveDate"], num(r.get("targetRateTo"))) for r in rates]
+    s = clean(pts)
+    last = max(rates, key=lambda r: r["effectiveDate"])
+    return s, {"bas": num(last.get("targetRateFrom"))}
+
+
+_UST: dict[int, dict] = {}
+
+
+def src_ust(col: str) -> Series:
+    """Courbe des taux du Trésor américain (fichier officiel, un par année). col = « 10 Yr », ou « 10-2 » pour la pente en pb."""
+    for y in range(START_5Y.year, TODAY.year + 1):
+        if y in _UST:
+            continue
+        url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+               f"{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
+        rows = list(csv.DictReader(io.StringIO(fetch(url, timeout=30))))
+        _UST[y] = {datetime.strptime(r["Date"], "%m/%d/%Y").date().isoformat(): r for r in rows}
+    out = []
+    for y in sorted(_UST):
+        for d, r in _UST[y].items():
+            if col == "10-2":
+                a, b = num(r.get("10 Yr")), num(r.get("2 Yr"))
+                out.append((d, None if a is None or b is None else round((a - b) * 100, 1)))
+            else:
+                out.append((d, num(r.get(col))))
+    return clean(out)
+
+
+def src_bls_yoy(series: str) -> Series:
+    """Indice des prix américain (BLS), converti en glissement sur un an."""
+    data = json.loads(fetch(f"https://api.bls.gov/publicAPI/v1/timeseries/data/{series}?startyear={START_5Y.year - 1}&endyear={TODAY.year}"))
+    pts = []
+    for r in data["Results"]["series"][0]["data"]:
+        if r.get("period", "").startswith("M") and r["period"] != "M13":
+            pts.append((f"{r['year']}-{r['period'][1:]}-01", num(r["value"])))
+    return yoy(clean(pts))
 
 
 def src_bbk(key: str) -> Series:
@@ -206,6 +283,14 @@ def load_series(item: dict) -> tuple[Series, dict]:
         s = up
         if up and up[-1][0] in lo:
             extra["bas"] = lo[up[-1][0]]
+    elif kind == "ecb":
+        s = src_ecb(arg)
+    elif kind == "nyfed":
+        s, extra = src_nyfed()
+    elif kind == "ust":
+        s = src_ust(arg)
+    elif kind == "blsyoy":
+        s = src_bls_yoy(arg)
     elif kind == "bbk":
         s = src_bbk(arg)
     elif kind == "snb":
@@ -273,7 +358,7 @@ def build_item(item: dict, s: Series, extra: dict) -> dict:
         "var": var, "var_type": var_kind, "unite": item.get("unite", ""), "dec": item.get("dec", 2),
         "spark": [rnd(v) for _, v in s[-(SPARK_MONTHLY if monthly else SPARK_DAILY):]],
         "direct": item.get("direct"), "source": item.get("source", ""),
-        "stale": age > (75 if monthly else 7),
+        "stale": age > (100 if monthly else 7),
     }
     if "bas" in extra:
         out["bas"] = extra["bas"]
@@ -315,7 +400,8 @@ def main() -> int:
     items = [(g, it) for g in cfg["groupes"] for it in g["items"]]
     # FRED limite les appels rapprochés : ses séries passent l'une après l'autre, le reste en parallèle
     fred_like = [x for x in items if x[1]["src"].split(":")[0] in ("fred", "fredyoy", "fedrange")]
-    others = [x for x in items if x not in fred_like]
+    yahoo = [x for x in items if x[1]["src"].startswith("yahoo:")]
+    others = [x for x in items if x not in fred_like and x not in yahoo]
     results: dict[str, tuple] = {}
 
     durees = {}
@@ -324,20 +410,36 @@ def main() -> int:
         g, it = pair
         t0 = time.monotonic()
         try:
-            s, extra = load_series(it)
+            try:
+                s, extra = load_series(it)
+            except Exception as first:
+                if not it.get("repli"):
+                    raise
+                log(f"  … {it['id']} : {first} ; on essaie {it['repli']}")
+                s, extra = load_series({**it, "src": it["repli"]})
             return it["id"], (s, extra, None)
         except Exception as exc:
             return it["id"], (None, None, str(exc)[:200])
         finally:
             durees[it["id"]] = round(time.monotonic() - t0, 1)
 
+    def run_yahoo_lane():
+        return [run(p) for p in yahoo]
+
+    def run_fred_lane():
+        out = []
+        for p in fred_like:
+            out.append(run(p))
+            time.sleep(2)
+        return out
+
     with ThreadPoolExecutor(max_workers=6) as pool:
+        lanes = [pool.submit(run_yahoo_lane), pool.submit(run_fred_lane)]
         for k, v in pool.map(run, others):
             results[k] = v
-    for pair in fred_like:
-        k, v = run(pair)
-        results[k] = v
-        time.sleep(2)
+        for lane in lanes:
+            for k, v in lane.result():
+                results[k] = v
 
     groupes, histo, erreurs, series_for_moves = [], {}, [], {}
     for g in cfg["groupes"]:
@@ -364,13 +466,15 @@ def main() -> int:
     def run_basket(row):
         sym, name, fam = row
         try:
+            if time.monotonic() - STARTED > BUDGET:
+                raise RuntimeError("temps écoulé")
             s, _ = src_yahoo(sym, "1y")
             return sym, name, fam, s
         except Exception as exc:
             log(f"  ! panier {sym}: {exc}")
             return sym, name, fam, None
 
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=1) as pool:
         for sym, name, fam, s in pool.map(run_basket, cfg.get("panier", [])):
             if s:
                 key = "p:" + sym
