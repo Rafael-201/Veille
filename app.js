@@ -320,7 +320,7 @@
           <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(it.title)}</a>
           <span class="deal-meta">${esc(it.source)}${it.date ? ` · <time datetime="${esc(it.date)}">${esc(relative(new Date(it.date)))}</time>` : ""}${it.lang && it.lang !== "fr" ? ' <span class="lang">EN</span>' : ""}${isNew(it) ? ' <span class="is-new">Nouveau</span>' : ""}</span>
         </li>`).join("")}</ul>`
-      : `<p class="small-empty">${topic.id === "marches" ? "Pas d’actualité récente." : "Rien de repéré ces 30 derniers jours."}</p>`;
+      : `<p class="small-empty">${topic.id === "marches" ? "Pas d’actualité récente." : "Rien de repéré ces 4 derniers jours."}</p>`;
     const more = items.length > SHOWN_PER_REGION
       ? `<button type="button" class="link-btn" data-open="${esc(key)}" aria-expanded="${isOpen}">${isOpen ? "Réduire" : items.length - SHOWN_PER_REGION === 1 ? "Afficher l’autre" : `Afficher les ${items.length - SHOWN_PER_REGION} autres`}</button>` : "";
     return `<article class="region-card">

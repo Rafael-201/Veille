@@ -2,7 +2,7 @@
 """Récupère les flux RSS listés dans sources.json et écrit les fichiers de données du site.
 
 Sorties (à la racine du dépôt) :
-  news.json      archive des articles des 30 derniers jours, du plus récent au plus ancien
+  news.json      archive des articles des 4 derniers jours, du plus récent au plus ancien
   status.json    état de chaque source (ok / erreur, nombre d'articles)
   launches.json  prochains lancements spatiaux (API Launch Library 2)
 
@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent
 SOURCES = ROOT / "sources.json"
 DATA = ROOT  # tous les fichiers sont à la racine du dépôt
 
-MAX_AGE_DAYS = 30        # un article reste affiché 30 jours après sa publication
+MAX_AGE_DAYS = 4         # un article reste affiché 4 jours après sa publication
 MAX_PER_FEED = 3         # nouveaux articles retenus par source à chaque mise à jour
 MAX_PER_DAY = 3          # et jamais plus de 3 par source pour un même jour (même si on relance à la main)
 SUMMARY_CHARS = 220      # longueur max du résumé affiché
@@ -461,7 +461,7 @@ def main() -> int:
         print(f"  [{mark}] {label:<12} {feed['name']:<34} {status['count']:>3}  {status['error'] or ''}")
 
     # Archive : on part des articles déjà enregistrés, puis on ajoute ou rafraîchit avec ceux du jour.
-    # Un article disparaît seulement 30 jours après sa publication (ou si sa source est retirée de sources.json).
+    # Un article disparaît 4 jours après sa publication (ou si sa source est retirée de sources.json).
     stamp = now_utc().isoformat().replace("+00:00", "Z")
     merged = {}
     for it in previous.get("items", []):
