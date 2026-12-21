@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:02:19Z",
+ "generated_at": "2026-12-21T11:10:22Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -55,9 +55,9 @@
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "region": "europe",
-   "last": 6163.54,
-   "change_pct": 0.7,
-   "month_pct": 3.73,
+   "last": 6161.6,
+   "change_pct": 0.67,
+   "month_pct": 3.7,
    "date": "2026-12-21",
    "currency": "EUR"
   },
@@ -65,7 +65,7 @@
    "symbol": "^FCHI",
    "name": "CAC 40",
    "region": "europe",
-   "last": 8210.88,
+   "last": 8210.83,
    "change_pct": 0.69,
    "month_pct": 3.57,
    "date": "2026-12-21",
@@ -75,9 +75,9 @@
    "symbol": "^GDAXI",
    "name": "DAX",
    "region": "europe",
-   "last": 25714.12,
-   "change_pct": 0.98,
-   "month_pct": 3.67,
+   "last": 25706.17,
+   "change_pct": 0.95,
+   "month_pct": 3.64,
    "date": "2026-12-21",
    "currency": "EUR"
   },
@@ -85,7 +85,7 @@
    "symbol": "^SSMI",
    "name": "SMI",
    "region": "europe",
-   "last": 14784.68,
+   "last": 14785.55,
    "change_pct": -0.17,
    "month_pct": 1.46,
    "date": "2026-12-21",
@@ -95,9 +95,9 @@
    "symbol": "^TASI.SR",
    "name": "Tadawul (TASI)",
    "region": "moyen-orient",
-   "last": 9895.71,
-   "change_pct": -0.62,
-   "month_pct": -0.62,
+   "last": 9894.77,
+   "change_pct": -0.63,
+   "month_pct": -0.63,
    "date": "2026-12-21",
    "currency": "SAR"
   },
@@ -135,9 +135,9 @@
    "symbol": "^J203.JO",
    "name": "JSE All Share",
    "region": "afrique",
-   "last": 109299.85,
+   "last": 109305.44,
    "change_pct": 0.98,
-   "month_pct": 4.45,
+   "month_pct": 4.46,
    "date": "2026-12-21",
    "currency": "ZAR"
   },
@@ -145,9 +145,9 @@
    "symbol": "^CASE30",
    "name": "EGX 30",
    "region": "afrique",
-   "last": 50384.6,
-   "change_pct": 0.16,
-   "month_pct": 0.16,
+   "last": 50357.9,
+   "change_pct": 0.11,
+   "month_pct": 0.11,
    "date": "2026-12-21",
    "currency": "EGP"
   }
