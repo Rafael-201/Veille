@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:16:02Z",
+ "generated_at": "2026-12-22T06:19:20Z",
  "sources": [
   {
    "name": "CNBC",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "Libération Économie",
