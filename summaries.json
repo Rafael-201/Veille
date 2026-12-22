@@ -1,141 +1,413 @@
 {
- "generated_at": "2026-12-21T06:16:18Z",
+ "generated_at": "2026-12-22T06:18:49Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Les Bourses d'Asie et du Golfe prolongent leur rebond, tandis que Washington durcit le ton sur les puces d'IA et que les taux longs américains restent proches de 5 %.",
+   "titre": "Les valeurs technologiques asiatiques reculent face aux restrictions américaines sur les puces, pendant que la cybersécurité inquiète le secteur financier.",
    "points": [
     {
-     "texte": "Les actions asiatiques commencent la semaine en hausse, mais les opérateurs restent prudents face à Nvidia et à l'inflation. L'indice australien S&P/ASX 200 a clôturé en progression de 0,99 %. Dans le Golfe, la plupart des places ont terminé dimanche dans le vert, et la Bourse saoudienne a gagné 1,3 %, portée par les grandes banques.",
+     "texte": "Le KOSPI coréen a chuté de plus de 2 % sous le seuil des 5 200 points, pénalisé par les taux américains et les contrôles à l'exportation de semi-conducteurs. Le projet de loi américain de restriction des puces part sur le bureau de Donald Trump après son adoption par la Chambre, et les valeurs tech asiatiques pourraient reculer alors que le rallye de l'IA vacille. En Inde, le Sensex perd plus de 600 points.",
      "articles": [
       {
-       "titre": "Shares climb in Asia, traders wary on Nvidia, inflation",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-       "source": "Reuters"
+       "titre": "KOSPI Plunges Over 2% as U.S. Rates and Semiconductor Export Controls Deal Double Blow, Breaching 5,200 Level",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNamp4MGtfNGFaLUZBenhQUmp5Xy1tbjBfbFg4SEZYNktaXzRRZy04S0xLcDFrOEtKYmhtR3NUZkF2a2Rxb3B1MEMyLVhGT1ZXWU5qRUg5RGwwdERRVUZacGFuTTZaeGRsLWIwTTRSVWZ4YWFRX0E?oc=5",
+       "source": "BigGo Finance"
       },
       {
-       "titre": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmRNVHkyZkQ5T1E3VWI4VzB2M2ZFRG85ZFBkdU5WR1dISlA2c1huU3RMTEJ6MjVKOUVsOWpUR1pObXp0dzVmaHBOZGk0NFhSWEtLMzNZaWRmMnlkeG9JUENNbG16Rjlqd3U0aVFmMjF4R0N6NEROV2VHYlQtb3FMSmo0RjNSNnBkaE8yMXNERnM2U1ZSTkV3cnlTWXZ2b1dsa3RCMVFpNE5QY1J0N2dDeTk2MGlxQQ?oc=5",
-       "source": "Investing.com"
-      },
-      {
-       "titre": "Most Gulf stocks close higher, Saudi shares extend rebound",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOV90NFBfMTIzak9XcGJnLVREaXgwUXNWajhVZTBRbGVzMmhMcGQ3cml1S1M4VmdEblVnckVhOTRBRENWZVdMRVlsb0JERHVKMkZ1UGxYbUpwUFNocFVGcTRldnM4aWx1Z3lpVUJZQkVLVl9DWEI5S2E5SkxkWVRfWkRZWHZUd3pxRVJ6R2JVb01HSmFUNXdsNENVVWFNMDhWY0Y4UUVoOFRKemthcy1abw?oc=5",
-       "source": "Reuters"
-      },
-      {
-       "titre": "Saudi stocks rise 1.3% as major banks extend Thursday’s rebound",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2pMeVFKOF9TdmpuNG5NWTBBd2Q2S3lpRnozaHd2NmQ0Q3puUThJOTZTaVlob3dOLXVKSWZpdnNUa3NmUTIwZV9iOHFOencyU1pLbWVBcUJqbGRJVWFfdlJQdnk3VkdXRFJKU1RFUzFYNlZzUVlkcmkxZjY1NlZmZ3Npaw?oc=5",
-       "source": "https://houseofsaud.com/"
-      }
-     ]
-    },
-    {
-     "texte": "Le Sénat américain a approuvé des projets de loi renforçant le contrôle des exportations de puces d'IA, sur fond de scandale autour de Nvidia ; ils passent maintenant à la Chambre des représentants. À Singapour, Megaspeed, client de Nvidia, pourrait faire l'objet de nouvelles mesures, quelques jours après l'inscription de sa filiale indonésienne sur la liste noire américaine.",
-     "articles": [
-      {
-       "titre": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-       "source": "CNBC"
-      },
-      {
-       "titre": "Nvidia customer Megaspeed could face further action in Singapore",
-       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-       "source": "CNBC"
-      }
-     ]
-    },
-    {
-     "texte": "Sur le marché obligataire, les investisseurs attendent les chiffres américains de l'inflation et de l'emploi publiés en janvier pour savoir si les taux à 10 ans restent ancrés autour de 5 %, non loin de leurs plus hauts de plusieurs décennies. L'inflation PCE est le test de la semaine. La Banque d'Angleterre, elle, a laissé son taux inchangé jeudi.",
-     "articles": [
-      {
-       "titre": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+       "titre": "US Chip Curb Bill Heads to Trump After House Passage",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
        "source": "Bloomberg Markets"
       },
       {
-       "titre": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
-       "source": "FXEmpire"
+       "titre": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+       "source": "Bloomberg.com"
       },
       {
-       "titre": "Politique monétaire : la Banque d'Angleterre appuie sur le bouton pause",
-       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/politique-monetaire-la-banque-dangleterre-appuie-sur-le-bouton-pause-2268462",
-       "source": "Les Echos"
+       "titre": "Stock Markets Today: Sensex drops over 600 points, Nifty too in red",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSUNRRnFkSDlRUXZhZ1BxY2xaejJJQWFOVlNQbldUNVIwUjR2bndoZUVDYXJGSVloRnotRm1LQkprVUJrcXhjejRuOW10MVZFUFNGc2E4SGZwRnpPUU0yRHBqaF9uRFRDMXNwMVpuVkt6VUVvMTFqTkxJbXoxczZLWm9hNjl6ckdmNlJQX3luR1poWjZYbjhaeE1YUWdiTTRLczU2OWNBM00zazQxOTc1NHc3NXh1MS1XcGlkTnY4S0tFd0lVZ3BORDNSM1ZqZmpRRG5mRXZWUEpGVXU1REHSAeABQVVfeXFMUE5kd0RPMmpMZG5sVW51cFhsWlRoVlBoT1Q1c0RDX19kOTZQdjFIdlpZb0ZnOXc0TlB3SUtTVlM5TWQ2dkdvZU5RNFlSTDA2dnl4TnJwSWxzT204eC1NbmZpMS1vN0VqSVhqY3d6ZHh3NHJFVjZZWXdtOWpONHBMRkRCTjlhRWtubW9FbTVqbnVyV0dOTl8zVnRGeHFCLWtGblRmSkl6aExDa0RFQkRVUVRRc1IwZ1NnaWdFcHNUZ3R0SFV2VTRYQjhpMmdfRnZUc3A4QUVBRGRNMmU1QkdCcGs?oc=5",
+       "source": "Rediff.com"
       }
      ]
     },
     {
-     "texte": "Le secrétaire d'État américain Marco Rubio confirme que les États-Unis ne sont pas près de résoudre la guerre avec l'Iran, alors que les attaques se poursuivent à Ormuz. Les perturbations des livraisons du Moyen-Orient ont fait bondir cette année les importations chinoises d'éthane américain, ce qui accroît la dépendance de Pékin envers Washington.",
+     "texte": "En Europe, le CAC 40 a gagné 0,82 % lundi, porté notamment par TotalEnergies (+1,80 %), et Euronext a progressé de 1,10 %. À Londres, le FTSE 100 a effacé ses pertes du matin grâce aux valeurs de la défense et de l'énergie. Au Brésil, le Bovespa a clôturé en hausse de 1,41 % à 167 388 points, tiré par Petrobras et Vale.",
      "articles": [
       {
-       "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-       "source": "CNBC"
+       "titre": "Le CAC 40 a gagné 0,82 % lundi et TotalEnergies a progressé de 1,80 %",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1FoMEFnYUlaejNjUFRienhjQmMyb3RkNGkwZG9vZWdOa29RM3RtalZuSnpHQ20wR3Q0VG9tTUt4b3ZfY2NmX0JZNmlXcmJObnNGd0dEeGo2R2RMcEIzUWVRekZvMHgxTncySDVkV084cU5xMG9iVmNXbkFxR3lnaHdFZ29BWDUwVjh5Nl9zQl9yaGt0SWdxTW16SkxOODU3WnlWNQ?oc=5",
+       "source": "Mediaterranee"
       },
       {
-       "titre": "China Becomes Even More Dependent on US Ethane Due to Iran War",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
+       "titre": "L'action Euronext progresse de 1,10 % à la Bourse de Paris",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOc0E3YWxOTldXNU84bkJocVpXbjRyQk9CSHc5SFk5X1l2a29XdXVoYlJSUHBoMDdLSWFfQ0xaeHdfZHhoaDNVUU1uNUdGVkxaRXZfMTlVUDF2U0NJZ2M5Sw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "titre": "FTSE 100 reverses early losses as defense and energy shares offset retail slump",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEc5VkQ4RlB0bFRGQ2E4b0w5aGJ3WmJCTFRlNU1KOVNwUUpTUWNlYlhOdmptTW4wUjZCSEFrRGc2d1Z1RG5CNVZZNGdMUFNDXzBhLVc1UDh5d1BqbnA4SGV4WG5GRGZxU1M0MU1KMjViS0ZCQVhadmtUYkF4S2ItRmVmWFAtZlRCSWh1RzVGaEwwZ0oyN0tlUjZROGZWcVktYUtSQU5raGdFdw?oc=5",
+       "source": "PrimeXBT"
+      },
+      {
+       "titre": "Bovespa Closes 1.41% Higher at 167,388 on Petrobras and Vale",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcmdXSDFMM3FibElUNVZYelhUbDVrRXBMVUQ5cHBmREtwdkw5MUJRbk9RcmJJRTlFYVdWWGJra19Eb2FfYVVkX0RMOGN5UzZtd3RjZWp5c2lRdGdoV212V1JoTG5sLTZTNjVwZkZ5dU5KTFRNTkxDb1hvMTVtLWZ4aW9qSDdVX2ZOeHV2Mk9aRW5sWmhHYW16d0twY3JaUkVWWFZkb29xLVdTREd0QWVKZnlRVzBFUjB2SUlDNnBlQnNLbWFyLUxuUA?oc=5",
+       "source": "AD HOC NEWS"
+      }
+     ]
+    },
+    {
+     "texte": "Plusieurs opérations bancaires sont annoncées : BNP Paribas va vendre sa filiale portugaise de crédit à la consommation à CaixaBank, HSBC absorbe la branche d'investissement de Hang Seng, et l'insurtech Acheel a reçu des marques d'intérêt d'au moins deux grands groupes bancaires. Le polonais PGZ, premier producteur d'armement du pays, cherche des acquisitions sur le flanc est de l'OTAN.",
+     "articles": [
+      {
+       "titre": "BNP Paribas va vendre sa filiale portugaise de financement aux particuliers à CaixaBank",
+       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/bnp-paribas-va-vendre-sa-filiale-portugaise-de-financement-aux-particuliers-a-caixabank-2268908",
+       "source": "Les Echos"
+      },
+      {
+       "titre": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcThaVXNpZmVvYnRWak9INWhhSGtDMkdmZTl4bHpROHdGSTdTLWd2cmg3RTB5VGpfckV6UExZNTliSy0wSXA5NEs3clVIMGxhOUNCODFibmNMSEhma0wyLURLNEtnLXVxam9lUk9qbE9BWVotbFhCLXgxSXVkT3lueEtJT0xtZVNGTkdPaEtRdF9qYmVXSTBicEt5R1ppamdfVXh3X09tT3M0SVFhc2pMT2U3S01zWlluZ3VKcVRyNGoxMUE?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "titre": "La vente d'Acheel se précise avec le dépôt de plusieurs offres",
+       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/la-vente-dacheel-se-precise-avec-le-depot-de-plusieurs-offres-2269069",
+       "source": "Les Echos"
+      },
+      {
+       "titre": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
        "source": "Bloomberg Markets"
       }
      ]
     },
     {
-     "texte": "En France, le vol subi par le Crédit Mutuel Arkéa est désormais évalué à 220 millions d'euros, le double des premières estimations, et neuf personnes ont été mises en examen. E. Leclerc a été piraté le 18 décembre, une attaque visant les données des clients de son programme de fidélité. Le budget 2027, définitivement adopté, doit encore passer devant le Conseil constitutionnel, et 54 % des Français prévoient de moins dépenser en cadeaux de Noël.",
+     "texte": "Après les attaques visant Crédit agricole et Crédit mutuel Arkéa, les autorités financières tirent la sonnette d'alarme et la BCE recommande de garder de l'argent liquide chez soi. Le PDG de Microsoft, Satya Nadella, avertit que l'IA pourrait imposer une « taxe permanente » aux entreprises qui se défendent contre les cyberattaques.",
      "articles": [
       {
-       "titre": "Cyberbraquage du Crédit Mutuel Arkéa : le vol désormais évalué à 220 millions d'euros, le double des premières estimations",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/cyberbraquage-a-plus-de-100-millions-deuros-du-credit-mutuel-arkea-neuf-jeunes-mis-en-examen-2268835",
-       "source": "Les Echos"
+       "titre": "Crédit agricole, Crédit mutuel Arkéa… Face aux cyberattaques, les autorités financières tirent la sonnette d’alarme",
+       "url": "https://www.leparisien.fr/economie/credit-agricole-credit-mutuel-arkea-face-aux-cyberattaques-les-autorites-financieres-tirent-la-sonnette-dalarme-21-12-2026-R5XD5HATUZAS3KUQ3XHSM5Z2PE.php",
+       "source": "Le Parisien Économie"
       },
       {
-       "titre": "Le groupe E. Leclerc victime d’une cyberattaque visant les données des clients de son programme de fidélité",
-       "url": "https://www.liberation.fr/economie/economie-numerique/le-groupe-e-leclerc-victime-dune-cyberattaque-visant-les-donnees-des-clients-de-son-programme-de-fidelite-20261220_2C2G2QXIEJGW5IWLC27B74IZ3M/",
-       "source": "Libération Économie"
-      },
-      {
-       "titre": "Même Sébastien Lecornu semble avoir des doutes: la fiscalisation rétroactive des indemnités de rupture conventionnelle a de fortes chances d'être retoquée par le Conseil constitutionnel",
-       "url": "https://www.bfmtv.com/economie/economie-social/meme-sebastien-lecornu-semble-avoir-des-doutes-la-fiscalisation-retroactive-des-indemnites-de-rupture-connventionnelle-a-de-fortes-chances-d-etre-retoquee-par-le-conseil-constitutionnel_AV-202612200277.html",
+       "titre": "Cyberattaques, piratages... nos banques sont-elles sûres ?",
+       "url": "https://www.bfmtv.com/economie/video-cyberattaques-piratages-nos-banques-sont-elles-sures_VN-202612220056.html",
        "source": "BFM Business"
       },
       {
-       "titre": "Ils sont 54% à prévoir de moins dépenser pour les cadeaux: les Français se serrent encore un peu plus la ceinture pour Noël",
-       "url": "https://www.bfmtv.com/economie/ils-sont-54-a-prevoir-de-moins-depenser-pour-les-cadeaux-les-francais-se-serrent-encore-un-peu-plus-la-ceinture-pour-noel_AV-202612200223.html",
+       "titre": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+       "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité ?",
+       "url": "https://www.liberation.fr/economie/economie-numerique/chaos-dans-les-supermarches-australiens-fbi-en-alerte-ministeres-francais-cibles-lia-fait-elle-buguer-la-cybersecurite-20261221_7EPI5KOIXVBYZO5D3LOZKZ3ETM/",
+       "source": "Libération Économie"
+      }
+     ]
+    },
+    {
+     "texte": "Anthropic a fait son entrée dans le Nasdaq-100 et son action recule, alors qu'environ un milliard d'actions supplémentaires pourront être cédées d'ici le 2 février. Elon Musk offre par ailleurs des actions SpaceX aux comptes d'investissement « Trump » de 9 millions d'enfants américains.",
+     "articles": [
+      {
+       "titre": "Anthropic shares fall as stock joins Nasdaq-100 index (ANT)",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVV1TUFTR1h6Q25KZGNQU3FJTGJTVjBZbk1zdy1lQnZQc1gyU0RveXBVTzYtZ2MtZWhRTjVodjZEUUxTSTYyaTEwMHhwOFpHUTdmWGRmSU5renVySkFTQmd0c2Z1MFNEaHU1Q1RxMHJKeVZIT2VLSWQtakc3RllpTXRSazZscGJOWm1yTDJXTDJrSkYyMEE?oc=5",
+       "source": "Seeking Alpha"
+      },
+      {
+       "titre": "'Bull Markets Die From Too Much Supply,' Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
+       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaTl2UEJaYjlwSU4yeTZhUGhhdG5WVUFZYnd3UXNnTmMybmpZWFZGdU9lQUg1cVdSTUx6Sjlaekx3aVFXWUZWMUxUbWFfV195TTlrNXFrRkl3OE9wb1VLTUZuYnZ6VTNZQ050WWNIVlpJdmdENHZhWkVCOVBlWHpfbDktZ20wMnVpRUVqeU9yVnpJd240OHZMdDQ2TGpSNS1ySzJ2Zk02eG8tTE40S29rQUdUbkNRREtUMExnSkVoeWpjbjN3NDBfR1EzMVh5aDRPTk5WbmVRdmNSS1BDVXVjVk82b2VKeGw5VFNENHI2bm1DNmlSUzFJa3V4UlNHdFNwRUp6V3ZqN0N0aVEyTWgteWxEdHhxendoM2w0?oc=5",
+       "source": "24/7 Wall St."
+      },
+      {
+       "titre": "9 millions d'enfants américains reçoivent des actions SpaceX: Elon Musk \"offre\" des parts de son entreprise aux bénéficiaires des \"comptes Trump\" lancés par le président américain",
+       "url": "https://www.bfmtv.com/economie/international/9-millions-d-enfants-americains-recoivent-des-actions-space-x-elon-musk-offre-des-parts-de-son-entreprise-aux-beneficiaires-des-comptes-trump-lances-par-le-president-americain_AD-202612220072.html",
        "source": "BFM Business"
       }
      ]
     }
-   ]
+   ],
+   "sujets": [
+    {
+     "titre": "Asie et puces",
+     "resume": "Les restrictions américaines sur les semi-conducteurs pèsent sur les bourses asiatiques.",
+     "texte": "Le KOSPI a chuté de plus de 2 % sous l'effet des taux américains et des contrôles à l'exportation de puces, dont le projet de loi part chez Donald Trump. Le Sensex indien recule de plus de 600 points.",
+     "articles": [
+      {
+       "titre": "KOSPI Plunges Over 2% as U.S. Rates and Semiconductor Export Controls Deal Double Blow, Breaching 5,200 Level",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNamp4MGtfNGFaLUZBenhQUmp5Xy1tbjBfbFg4SEZYNktaXzRRZy04S0xLcDFrOEtKYmhtR3NUZkF2a2Rxb3B1MEMyLVhGT1ZXWU5qRUg5RGwwdERRVUZacGFuTTZaeGRsLWIwTTRSVWZ4YWFRX0E?oc=5",
+       "source": "BigGo Finance"
+      },
+      {
+       "titre": "US Chip Curb Bill Heads to Trump After House Passage",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+       "source": "Bloomberg.com"
+      },
+      {
+       "titre": "Stock Markets Today: Sensex drops over 600 points, Nifty too in red",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSUNRRnFkSDlRUXZhZ1BxY2xaejJJQWFOVlNQbldUNVIwUjR2bndoZUVDYXJGSVloRnotRm1LQkprVUJrcXhjejRuOW10MVZFUFNGc2E4SGZwRnpPUU0yRHBqaF9uRFRDMXNwMVpuVkt6VUVvMTFqTkxJbXoxczZLWm9hNjl6ckdmNlJQX3luR1poWjZYbjhaeE1YUWdiTTRLczU2OWNBM00zazQxOTc1NHc3NXh1MS1XcGlkTnY4S0tFd0lVZ3BORDNSM1ZqZmpRRG5mRXZWUEpGVXU1REHSAeABQVVfeXFMUE5kd0RPMmpMZG5sVW51cFhsWlRoVlBoT1Q1c0RDX19kOTZQdjFIdlpZb0ZnOXc0TlB3SUtTVlM5TWQ2dkdvZU5RNFlSTDA2dnl4TnJwSWxzT204eC1NbmZpMS1vN0VqSVhqY3d6ZHh3NHJFVjZZWXdtOWpONHBMRkRCTjlhRWtubW9FbTVqbnVyV0dOTl8zVnRGeHFCLWtGblRmSkl6aExDa0RFQkRVUVRRc1IwZ1NnaWdFcHNUZ3R0SFV2VTRYQjhpMmdfRnZUc3A4QUVBRGRNMmU1QkdCcGs?oc=5",
+       "source": "Rediff.com"
+      }
+     ]
+    },
+    {
+     "titre": "Bourses européennes",
+     "resume": "CAC 40 en hausse, FTSE soutenu par la défense et l'énergie.",
+     "texte": "Le CAC 40 a gagné 0,82 % lundi avec TotalEnergies (+1,80 %), Euronext et Hermès en hausse. À Londres, la défense et l'énergie ont compensé la faiblesse de la distribution.",
+     "articles": [
+      {
+       "titre": "Le CAC 40 a gagné 0,82 % lundi et TotalEnergies a progressé de 1,80 %",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1FoMEFnYUlaejNjUFRienhjQmMyb3RkNGkwZG9vZWdOa29RM3RtalZuSnpHQ20wR3Q0VG9tTUt4b3ZfY2NmX0JZNmlXcmJObnNGd0dEeGo2R2RMcEIzUWVRekZvMHgxTncySDVkV084cU5xMG9iVmNXbkFxR3lnaHdFZ29BWDUwVjh5Nl9zQl9yaGt0SWdxTW16SkxOODU3WnlWNQ?oc=5",
+       "source": "Mediaterranee"
+      },
+      {
+       "titre": "L'action Euronext progresse de 1,10 % à la Bourse de Paris",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOc0E3YWxOTldXNU84bkJocVpXbjRyQk9CSHc5SFk5X1l2a29XdXVoYlJSUHBoMDdLSWFfQ0xaeHdfZHhoaDNVUU1uNUdGVkxaRXZfMTlVUDF2U0NJZ2M5Sw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "titre": "Hermès progresse à la Bourse de Paris après une séance favorable pour le luxe",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KaXlOMWR5ZHk3T2gtRUNiNGYtME10OTZra2Y3RXlweWhObVIyOVJLTGRWR0lnc2V2WjdZZVUwMm5nT3BjVFJGTTZsVzl2cmtPaWdvSHk4eXFaZm15MHRxcw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "titre": "FTSE 100 reverses early losses as defense and energy shares offset retail slump",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEc5VkQ4RlB0bFRGQ2E4b0w5aGJ3WmJCTFRlNU1KOVNwUUpTUWNlYlhOdmptTW4wUjZCSEFrRGc2d1Z1RG5CNVZZNGdMUFNDXzBhLVc1UDh5d1BqbnA4SGV4WG5GRGZxU1M0MU1KMjViS0ZCQVhadmtUYkF4S2ItRmVmWFAtZlRCSWh1RzVGaEwwZ0oyN0tlUjZROGZWcVktYUtSQU5raGdFdw?oc=5",
+       "source": "PrimeXBT"
+      },
+      {
+       "titre": "FTSE 100 Erases Drop as Defense Rally Offsets Retail Sales Slump",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DenVmSXJJN3I3Rl94NndfaC1Ha1NRVEZ2b2J6RmR0cGFWaGloQkg1SlVsLXhGcjFuNVdoWHkxbi1kVkdMVUlhSVJLWlJHN3hMdXFfUncxWFJxUGtpVXRMSGxGcTJaQUNCVi1XdHFQMzBfbXR1Wnc?oc=5",
+       "source": "BigGo Finance"
+      },
+      {
+       "titre": "FTSE 100 Eyes A Higher Open As Commodities Diverge",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXhOYlExUmRnNVFIbjA1cV9oNDRNYmJEcHhfMG91V0RLNENCUEZVSjhNQnR2a0dNZktvZzV3SzU0dloxM29YRWg5YmpRNWJBOFViNVhqMUp0V1Rlai1xOG82WS1yMmgwQWIwYjZ4dHFkYUFZSlpHeUs4UTNBZEotdnZnTHZIUQ?oc=5",
+       "source": "Finimize"
+      },
+      {
+       "titre": "European Stocks - 21-12-26",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZU1lxRklGbkhwQkpSTG05YnI1d1MwZ0txdGRIX25nTmFxZkdTeTBrdk5jQ2lZZjg3NlE0d2NvR3Q3aFdYc3dFbHUtU05YY0thZVHSAVdBVV95cUxPeUJSMVNnbnc0bUV1czN2SllQUG9fMUtvdTRMdXlaTktzMUJLY3M1eV9zM1FVa1lQSGg1RG9kOVhGZDdoN2VWMTRTLVFTcnUwZDhDTmd5LUE?oc=5",
+       "source": "Armenpress"
+      }
+     ]
+    },
+    {
+     "titre": "Cybersécurité",
+     "resume": "Les attaques contre les banques alertent autorités et dirigeants.",
+     "texte": "Après les attaques chez Crédit agricole et Crédit mutuel Arkéa, les autorités financières s'inquiètent et la BCE recommande de garder du liquide. Satya Nadella évoque une « taxe permanente » liée à l'IA pour se défendre.",
+     "articles": [
+      {
+       "titre": "Crédit agricole, Crédit mutuel Arkéa… Face aux cyberattaques, les autorités financières tirent la sonnette d’alarme",
+       "url": "https://www.leparisien.fr/economie/credit-agricole-credit-mutuel-arkea-face-aux-cyberattaques-les-autorites-financieres-tirent-la-sonnette-dalarme-21-12-2026-R5XD5HATUZAS3KUQ3XHSM5Z2PE.php",
+       "source": "Le Parisien Économie"
+      },
+      {
+       "titre": "Cyberattaques, piratages... nos banques sont-elles sûres ?",
+       "url": "https://www.bfmtv.com/economie/video-cyberattaques-piratages-nos-banques-sont-elles-sures_VN-202612220056.html",
+       "source": "BFM Business"
+      },
+      {
+       "titre": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+       "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité ?",
+       "url": "https://www.liberation.fr/economie/economie-numerique/chaos-dans-les-supermarches-australiens-fbi-en-alerte-ministeres-francais-cibles-lia-fait-elle-buguer-la-cybersecurite-20261221_7EPI5KOIXVBYZO5D3LOZKZ3ETM/",
+       "source": "Libération Économie"
+      }
+     ]
+    },
+    {
+     "titre": "Marchés émergents",
+     "resume": "Bovespa en hausse, projets d'introduction en Bourse dans le Golfe.",
+     "texte": "Le Bovespa a gagné 1,41 % à 167 388 points grâce à Petrobras et Vale, tandis que Salla viserait une introduction à Tadawul en 2027. Karooooo a bondi de 39 % à Johannesburg.",
+     "articles": [
+      {
+       "titre": "Bovespa Closes 1.41% Higher at 167,388 on Petrobras and Vale",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcmdXSDFMM3FibElUNVZYelhUbDVrRXBMVUQ5cHBmREtwdkw5MUJRbk9RcmJJRTlFYVdWWGJra19Eb2FfYVVkX0RMOGN5UzZtd3RjZWp5c2lRdGdoV212V1JoTG5sLTZTNjVwZkZ5dU5KTFRNTkxDb1hvMTVtLWZ4aW9qSDdVX2ZOeHV2Mk9aRW5sWmhHYW16d0twY3JaUkVWWFZkb29xLVdTREd0QWVKZnlRVzBFUjB2SUlDNnBlQnNLbWFyLUxuUA?oc=5",
+       "source": "AD HOC NEWS"
+      },
+      {
+       "titre": "Brazil stocks higher at close of trade; Bovespa up 1.41%",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0lZMXBCaE9UdUdZMnlGS1pOZV9lb1VtMUIxNXZRU3RTQlFoVURyMXQzRVBuM3pEaktvSVVtYXFYTEdsZVFNc25BbEJoa0xibGR2UmpMXzZ1aEFUa1docHFyWUV5RDQ1a3ZNemJ0b0lWOWRIX0JESW1kNUhxS2I3empZR1VucXEyUFRzbTdjWUJkUzQ3UDlKWkpmeHN1VTRQWk5FcmdPVTFZem5RU0Vn?oc=5",
+       "source": "Investing.com"
+      },
+      {
+       "titre": "Billionaire Zak Calisto's Karooooo up 39% to lead JSE tech",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHdjUXVkSFFaQkJZU2ZqNFNCVkFOTGJsQlJ1ODNDU3VzS0p3eDlUZUhwSWhXT2FqWVN0QS1ZR3RReEswV1VacjJRa1BkVF9DaVRyWFpZTWc0dVZQcDhlMTBzVWtlNmlrR2pMTFhCY05Rek5YZjFnODhzUUROVFBjalUta3ZVcEFCdnZUSHZmRzNtRUh2TTVNenNDYjNCckJOVVpIWVViRWNXbEpmeGJCZ2N1aGtmLUFKc2lBVEludjE?oc=5",
+       "source": "Billionaires.Africa"
+      },
+      {
+       "titre": "Saudi shares give back part of Sunday’s rally as major banks turn lower",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGbHNqS2Y3ZEZjTU9MUEJiM3dyZllGMDFOYXNrNzJ0YzdEc1dONm14bVdackVlNlNVeE45Q3hrOGQwSzVGLVZDVm8zSlBYRU56Z2xuQzYza2FFb2Z3N3JJT2pCXzd0aUZLcXo3Nk1IU2Mza01nVlEwM3N0dVg0dw?oc=5",
+       "source": "houseofsaud.com"
+      },
+      {
+       "titre": "Salla Reportedly Eyes a 2027 Tadawul IPO With Moelis",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNzNueFZaUlRKMXFUZW9CY1ZlcjRVRU5JMzJiWG9lMHJuQjlaamtWblpkVEJfWkJvMDN1d29GQ1BsTlBJT05LNnh0QUlLa0NMMmFzbnRGNXZDZDhxNEs1bHd4V2NlV09iaWNfSldsNWI4MF9rcFRWczlrT1J1cXpBZ05ON1VTQQ?oc=5",
+       "source": "Arageek"
+      },
+      {
+       "titre": "Hungary’s Sizzling Shares Head Into 2027 With Gains Seen Slowing",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Peso mexicano: why did the peso rise back below 20 per dollar after its worst close since April 2025?",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeUpuYU52MVBxQW9sTU1nbHhjdW9WV3g5Tm9INWZDbGVGUmE3aGstZ2tCWG9BQ2pCckZxb1FrMHQ5cm1KNHRjNE85bDJrVV9ObkdUd2RwaXBXXzB6bkg1YWFiZmJNcHUzSXFMSUtNNTdUNWd3a0RDc2R5R1ZCSFpucmFEbzZONlZqU1NFeUdiOW5GMmxfbHBJWlRQNA?oc=5",
+       "source": "Nacionale"
+      }
+     ]
+    },
+    {
+     "titre": "Défense",
+     "resume": "Ventes d'armes, budget américain et acquisitions sur le flanc est.",
+     "texte": "Les États-Unis approuvent une possible vente d'armement de 12 milliards de dollars à l'Arabie saoudite, et le Sénat a échoué de quatre voix à faire avancer le budget de la défense. Le polonais PGZ cherche des acquisitions.",
+     "articles": [
+      {
+       "titre": "12 milliards de dollars de technologies de défense, de missiles et de satellites: les États-Unis approuvent une possible vente d'armement à l'Arabie saoudite, qui intensifie ses opérations contre les Houthis au Yémen",
+       "url": "https://www.bfmtv.com/economie/entreprises/defense/12-milliards-de-dollars-de-technologies-de-defense-de-missiles-et-de-satellites-les-etats-unis-approuvent-une-possible-vente-d-armement-a-l-arabie-saoudite-qui-intensifie-ses-operations-contre-les-houthis-au-yemen_AD-202612220061.html",
+       "source": "BFM Business"
+      },
+      {
+       "titre": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+       "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+       "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+       "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "titre": "Opérations bancaires",
+     "resume": "BNP Paribas, HSBC et Acheel au cœur des opérations.",
+     "texte": "BNP Paribas cède sa filiale portugaise de crédit à la consommation à CaixaBank et HSBC absorbe la branche d'investissement de Hang Seng. L'insurtech Acheel a reçu plusieurs offres.",
+     "articles": [
+      {
+       "titre": "BNP Paribas va vendre sa filiale portugaise de financement aux particuliers à CaixaBank",
+       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/bnp-paribas-va-vendre-sa-filiale-portugaise-de-financement-aux-particuliers-a-caixabank-2268908",
+       "source": "Les Echos"
+      },
+      {
+       "titre": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcThaVXNpZmVvYnRWak9INWhhSGtDMkdmZTl4bHpROHdGSTdTLWd2cmg3RTB5VGpfckV6UExZNTliSy0wSXA5NEs3clVIMGxhOUNCODFibmNMSEhma0wyLURLNEtnLXVxam9lUk9qbE9BWVotbFhCLXgxSXVkT3lueEtJT0xtZVNGTkdPaEtRdF9qYmVXSTBicEt5R1ppamdfVXh3X09tT3M0SVFhc2pMT2U3S01zWlluZ3VKcVRyNGoxMUE?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "titre": "La vente d'Acheel se précise avec le dépôt de plusieurs offres",
+       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/la-vente-dacheel-se-precise-avec-le-depot-de-plusieurs-offres-2269069",
+       "source": "Les Echos"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic au Nasdaq-100",
+     "resume": "Entrée dans l'indice et recul de l'action.",
+     "texte": "Anthropic rejoint le Nasdaq-100 et son action recule, avec environ un milliard d'actions supplémentaires librement cessibles d'ici le 2 février.",
+     "articles": [
+      {
+       "titre": "Anthropic shares fall as stock joins Nasdaq-100 index (ANT)",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVV1TUFTR1h6Q25KZGNQU3FJTGJTVjBZbk1zdy1lQnZQc1gyU0RveXBVTzYtZ2MtZWhRTjVodjZEUUxTSTYyaTEwMHhwOFpHUTdmWGRmSU5renVySkFTQmd0c2Z1MFNEaHU1Q1RxMHJKeVZIT2VLSWQtakc3RllpTXRSazZscGJOWm1yTDJXTDJrSkYyMEE?oc=5",
+       "source": "Seeking Alpha"
+      },
+      {
+       "titre": "'Bull Markets Die From Too Much Supply,' Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
+       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaTl2UEJaYjlwSU4yeTZhUGhhdG5WVUFZYnd3UXNnTmMybmpZWFZGdU9lQUg1cVdSTUx6Sjlaekx3aVFXWUZWMUxUbWFfV195TTlrNXFrRkl3OE9wb1VLTUZuYnZ6VTNZQ050WWNIVlpJdmdENHZhWkVCOVBlWHpfbDktZ20wMnVpRUVqeU9yVnpJd240OHZMdDQ2TGpSNS1ySzJ2Zk02eG8tTE40S29rQUdUbkNRREtUMExnSkVoeWpjbjN3NDBfR1EzMVh5aDRPTk5WbmVRdmNSS1BDVXVjVk82b2VKeGw5VFNENHI2bm1DNmlSUzFJa3V4UlNHdFNwRUp6V3ZqN0N0aVEyTWgteWxEdHhxendoM2w0?oc=5",
+       "source": "24/7 Wall St."
+      }
+     ]
+    }
+   ],
+   "mouvements": {}
   },
   "science": {
-   "titre": "Peu d'actualité scientifique ce week-end : des robots à l'épreuve du mont Taï et les leçons d'une expérience agricole lancée en 1843.",
+   "titre": "La réfutation d'une hypothèse phare de l'informatique théorique et l'un des plus grands trous d'ozone depuis 50 ans dominent l'actualité scientifique.",
    "points": [
     {
-     "texte": "En Chine, des dizaines de robots ont gravi le 2 novembre les 3 000 marches du mont Taï, certains chargés d'œufs frais et de pastèques. Cette compétition inédite, entre prouesse technologique et défi physique, a donné lieu à quelques chutes.",
+     "texte": "Une hypothèse phare liée au problème « P contre NP » a été réfutée, bouleversant les idées reçues sur la difficulté des problèmes de calcul. En informatique quantique, une vague de nouvelles architectures entre dans la course face aux quelques conceptions établies.",
      "articles": [
       {
-       "titre": "En Chine, des robots ont gravi une montagne sacrée en portant des œufs et des pastèques… avec quelques chutes",
-       "url": "https://www.futura-sciences.com/tech/actualites/robotique-chine-robots-ont-gravi-montagne-sacree-portant-oeufs-pasteques-quelques-chutes-k8p9-140327/#xtor%3DRSS-8",
+       "titre": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+       "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+       "source": "Quanta Magazine"
+      },
+      {
+       "titre": "A flurry of new quantum computer designs has entered the race to usefulness",
+       "url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      }
+     ]
+    },
+    {
+     "texte": "Une expérience menée à l'Université de Birmingham sur un « mini-univers » de 24 000 atomes suggère que le temps serait une conséquence des transformations de la matière plutôt qu'une propriété fondamentale. Une idée vieille de 70 ans relance par ailleurs l'espoir d'une fusion froide d'ici une décennie.",
+     "articles": [
+      {
+       "titre": "Grâce à un « mini-univers » de 24 000 atomes, cette expérience ébranle nos certitudes sur le temps",
+       "url": "https://www.futura-sciences.com/sciences/actualites/temps-grace-mini-univers-24-000-atomes-cette-experience-ebranle-nos-certitudes-temps-139884/#xtor%3DRSS-8",
+       "source": "Futura"
+      },
+      {
+       "titre": "A 70-year-old idea may make cold fusion possible within the next decade",
+       "url": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      }
+     ]
+    },
+    {
+     "texte": "Une vaste étude internationale portant sur plus de 100 000 personnes montre que des anomalies annoncent un infarctus ou un AVC jusqu'à 30 ans avant. Des chercheurs ont découvert un ver qui supprime environ 61 % de son ADN au début de son développement, en conservant son génome complet dans seulement deux cellules. L'IA est aussi mobilisée pour identifier de nouvelles cibles thérapeutiques.",
+     "articles": [
+      {
+       "titre": "Ils font un infarctus ou un AVC. Chez eux, des signes cachés étaient pourtant présents jusqu’à 30 ans avant",
+       "url": "https://www.futura-sciences.com/sante/actualites/maladies-cardiovasculaires-ils-font-infarctus-avc-chez-eux-signes-caches-etaient-pourtant-presents-jusqua-30-ans-avant-140018/#xtor%3DRSS-8",
+       "source": "Futura"
+      },
+      {
+       "titre": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "L’IA détective à la découverte des cibles thérapeutiques",
+       "url": "https://www.futura-sciences.com/sante/actualites/medecine-ia-detective-decouverte-cibles-therapeutiques-136242/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Des grains de blé conservés depuis une expérience britannique commencée en 1843 pour comparer des engrais révèlent une baisse de leur richesse en minéraux. L'essai visait au départ à améliorer le rendement des cultures.",
+     "texte": "Le trou d'ozone au-dessus de l'Antarctique a atteint l'une de ses plus grandes tailles en près de 50 ans, sous l'effet d'un vortex polaire puissant et persistant. Les mystérieux « Little Red Dots » de James Webb pourraient être des amas globulaires en formation alimentés par des étoiles extrêmement massives.",
      "articles": [
       {
-       "titre": "En 1843, des chercheurs sèment du blé pour comparer des engrais : les grains qu’ils conservent révèlent une baisse de leur richesse en minéraux",
-       "url": "https://www.futura-sciences.com/planete/actualites/agriculture-1843-chercheurs-sement-ble-comparer-engrais-grains-quils-conservent-revelent-baisse-leur-richesse-mineraux-140115/#xtor%3DRSS-8",
-       "source": "Futura"
+       "titre": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "James Webb’s mysterious Little Red Dots may not be what we thought",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+       "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "Des chercheurs alertent sur les conséquences possibles d'un transit intestinal lent pour la santé. La durée de la digestion varie considérablement d'une personne à l'autre.",
+     "texte": "Près de Stockholm, un homme qui cherchait des vers pour la pêche a déterré un chaudron de cuivre contenant jusqu'à 20 000 pièces d'argent du XIIe siècle et des bijoux médiévaux.",
      "articles": [
       {
-       "titre": "Vos selles tardent à sortir ? Votre santé pourrait en subir les conséquences, alertent des chercheurs",
-       "url": "https://www.futura-sciences.com/sante/actualites/intestins-vos-selles-tardent-sortir-votre-sante-pourrait-subir-consequences-alertent-chercheurs-140188/#xtor%3DRSS-8",
+       "titre": "Il cherchait des vers pour la pêche près de Stockholm : il déterre un chaudron de cuivre contenant jusqu'à 20 000 pièces d'argent du XIIe siècle",
+       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-il-cherchait-vers-peche-pres-stockholm-il-deterre-chaudron-cuivre-contenant-jusqua-20-000-pieces-argent-xiie-siecle-prf21-140082/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
@@ -143,100 +415,145 @@
    ]
   },
   "spatial": {
-   "titre": "Une fuite au sol cloue Starship sur son pas de tir, tandis qu'Arianespace retente le lancement du satellite météo Metop-SGB1.",
+   "titre": "L'ISS fonctionne sur une seule boucle de refroidissement après une panne, tandis que SpaceX récupère le premier étage de Starship.",
    "points": [
     {
-     "texte": "SpaceX a renoncé dimanche 20 décembre au 16e vol d'essai de Starship à cause d'une fuite dans le système de remplissage en ergols du pas de tir.",
+     "texte": "La Station spatiale internationale a perdu lundi 21 décembre l'une de ses deux boucles de refroidissement externes. Selon la NASA, les astronautes sont en sécurité, la station est stable et les équipes travaillent à la réparation.",
      "articles": [
       {
-       "titre": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
-       "source": "Space.com"
-      },
-      {
-       "titre": "Propellant-system leak causes scrub of Starship Flight 16",
-       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-       "source": "Spaceflight Now"
-      },
-      {
-       "titre": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
-       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-       "source": "NASASpaceflight"
-      }
-     ]
-    },
-    {
-     "texte": "Ce vol doit suivre un plan proche de celui du vol 15 de novembre, marqué par la capture du vaisseau Ship 42. Une nouvelle capture de l'étage supérieur est prévue 22,5 heures après le décollage ; en cas de succès, SpaceX récupérerait pour la première fois les deux étages lors d'un même vol.",
-     "articles": [
-      {
-       "titre": "Propellant-system leak causes scrub of Starship Flight 16",
-       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-       "source": "Spaceflight Now"
-      },
-      {
-       "titre": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
-       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+       "titre": "International Space Station down to one coolant loop after failure",
+       "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
        "source": "NASASpaceflight"
       },
       {
-       "titre": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
-       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-       "source": "CNBC"
-      }
-     ]
-    },
-    {
-     "texte": "Arianespace a reprogrammé le lancement de Metop-SGB1 depuis la Guyane dans la soirée du 20 décembre (0 h 36 UTC le 21), après un problème de système au sol. Ce satellite en orbite polaire, deuxième d'une paire, doit surveiller la météo et le climat. Le résultat du tir n'était pas encore connu dans les articles de ce matin.",
-     "articles": [
-      {
-       "titre": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-       "source": "Spaceflight Now"
-      }
-     ]
-    },
-    {
-     "texte": "Côté ciel, la pluie d'étoiles filantes des Ursides atteint son pic dans la nuit du 21 au 22 décembre, lorsque la Terre traverse les débris laissés par la comète 8P/Tuttle.",
-     "articles": [
-      {
-       "titre": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-       "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+       "titre": "NASA working to fix faulty cooling unit on the International Space Station",
+       "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
        "source": "Space.com"
+      }
+     ]
+    },
+    {
+     "texte": "SpaceX a lancé le vol 16 de Starship et récupéré le premier étage de sa fusée pour la première fois depuis près de deux ans, avec la possibilité d'une double capture historique le 22 décembre.",
+     "articles": [
+      {
+       "titre": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+       "source": "Space.com"
+      }
+     ]
+    },
+    {
+     "texte": "La NASA a attribué à Voyager Technologies un contrat pour livrer au pôle Sud lunaire la charge utile LID-1, développée par Northrop Grumman, dans le cadre de la première phase du programme Moon Base.",
+     "articles": [
+      {
+       "titre": "NASA Awards Contracts to Expand Moon Base Development",
+       "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+       "source": "NASA"
+      }
+     ]
+    },
+    {
+     "texte": "Sur Mars, le rover Curiosity poursuit son ascension de la formation « Valle Grande » dans le cratère Gale, en photographiant des structures sédimentaires.",
+     "articles": [
+      {
+       "titre": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+       "source": "NASA"
       }
      ]
     }
    ]
   },
   "hotellerie": {
-   "titre": "Premia Properties boucle une acquisition hôtelière de 233,8 millions d'euros, dans une actualité du secteur peu fournie ce week-end.",
+   "titre": "Une salve de transactions hôtelières en Europe et aux États-Unis, sur fond de recul du RevPAR français en novembre.",
    "points": [
     {
-     "texte": "La société Premia Properties a finalisé une acquisition hôtelière de 233,8 millions d'euros.",
+     "texte": "Fattal a conclu avec Cheyne Capital un refinancement de 517,3 millions de livres pour quatre hôtels londoniens. Eurostars Hotel Company acquiert le Regent Berlin, et Capital Care Group rachète le Leicester Marriott Hotel.",
      "articles": [
       {
-       "titre": "Premia Properties stock: EUR 233.8 million hotel acquisition completed",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUFVhZHpLWTBHVFk5NnM5QW10VmRQcHAtNUgzXzA2RXFmelE3dlhxNzkzWGhGWXRkc09VR2xfVWwxakhpZC1qRDJQSmZjSmhvRExtZFBXRzdzb0xDR19kNlQ1aEpwQ3d2R2d0clpKbHVjUWw2WXVGMWRnOU9ralJ2Q3BiQjlSRWxRVGtLSEJrOXpRRThWNjRzWjdHWFdKdXY5aGlEZno5LUUtWm5FYWFQbmxMUF9UdjdDVTJBSWpYTlpTeUJXbVVV?oc=5",
-       "source": "AD HOC NEWS"
+       "titre": "Fattal agrees £517.3m London hotel refinancing deal with Cheyne Capital",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEY2s2WkNlbjVqZmpCY0RlY3RTRGl0NVcwajNxdlBsUTJJLTM4RE5pU0RpTU42d3haejdCQUhBaXVKSVpuOWRjNURTdEducjNnSHdlRGtZcU5oYkFuR0lkV19Icw?oc=5",
+       "source": "BE News"
+      },
+      {
+       "titre": "News | Cheyne and Fattal refinance London quartet of hotels for £517 million",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb05NaTFFVTVranBxQVZuMGFodTN0NlRCZ3A2UERBNTc2YU5rOFIyNVNnYmdUVWgweUNSYW1kYXBMVlBhbFhpR09EeW9qVWZfOTNsMVVSbEM2N1dGSGhwTUFCd2VLQTNqSUpmM2h3UnBsWmFQYU1TZ2RpMDVfYnhlN21KTndoZ3FLWjEzV3U0V0lWRVBIRk5vNlRRMTAyOEpaZTFxQWpFQ3NFNjVVNkJ3?oc=5",
+       "source": "CoStar"
+      },
+      {
+       "titre": "Eurostars Hotel Company Acquires Landmark Regent Berlin Hotel",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjg5S0VVWjdfYmE4RkRGYWVzOTFyWmdaVzlVakJWaThlMjV3ajl2ZHk3bzBud0VhRWlKMG5La0k4UXFnRXFIUUIxZTRlWTRUVURnd3JTYzd5d2RsLTZNMExGM2pzSnlJMGpHMWo2YUFGaHo2UG1DQ0ptYzV0eGI5eC04R19HNENFdFg3RFFSNzJQOWczc0R3NzRjSTU1MXNKdld3bWtQOEFJZDRrSlRScFp1UQ?oc=5",
+       "source": "Hospitality & Catering News"
+      },
+      {
+       "titre": "Capital Care Group acquires Leicester Marriott Hotel",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FQ0FYaVl5NFdhVlpUblZFQXZHeHhlN1JFWkx5ZFpzUnBEVWtjQ1B2SUdkanBVNWpHTjRDbURVOUotLVBuaU9NdWM0UkxKQWZFTWxMYTRXaURWZ3ZEdUh6cVVCYUhJVjdobnUwWUhlOEY?oc=5",
+       "source": "BE News"
       }
      ]
     },
     {
-     "texte": "À Rome, le 4 de la via delle Botteghe Oscure, qui fut pendant près d'un demi-siècle le cœur du plus grand parti communiste d'Europe occidentale, change de vocation avec le Thompson Rome.",
+     "texte": "Gencom rachète à Marriott le Sheraton Grand Chicago Riverwalk (1 218 chambres), son deuxième actif à Chicago. PPHE achète pour environ 24 millions d'euros le Park Plaza Budapest qu'il louait, Fibra Inn cède deux établissements à Mexico pour 228,2 millions de pesos et la SCPI Transitions Europe acquiert le Begoña Park à Gijón, exploité par B&B Hotels.",
      "articles": [
       {
-       "titre": "Botteghe Oscure, du « Bottegone » communiste au Thompson Rome",
-       "url": "https://hospitality-on.com/fr/hotellerie/botteghe-oscure-du-bottegone-communiste-au-thompson-rome",
+       "titre": "Gencom Acquires 1,218-Room Hotel on Chicago Riverwalk from Marriott",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjdxbTM0cDRtaTNpVEdIVmVGbXBrcmEwM3g5NkM3TmxUSFd2OWJJWEhBaEsxTndxUTFSZ3pJd2lqb3l4WUxIVW9xVUVya1ZhVXhabVFSWXFqcl80bkc3T3ZDQmEyV2NoQ2hjS3lQM2J6eEhjNzdQcFBsbnV2S1JrdmtXNm5tZlcwa2RGMXE5VUJHSjl3aV96d0RmSnI?oc=5",
+       "source": "REBusinessOnline"
+      },
+      {
+       "titre": "PPHE buys currently leased Park Plaza Budapest Hotel for EUR24 million",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTNMTm5Tb3E1S3psSHVzcU1UcnFVTzlhUWlJZFVmakp4dFdIMGcyY2hkZklxMmNsTjQxbGZLc3kxVmRrSDVwbV9JSFRUVzJKSXBLM1BTNV9UUHBmSmUzZ1JsV3hFNlZGSUlEcVhPQkRWN0hFTDR5YzhtSTA3TUo4TnJubTEtclJTNE04WUMzajJtbWJ4eGJCM2xuOFFBY0RhUGQzeFVLaW5ZdmYwVzFzcUxzMlJ2SzRkcFE?oc=5",
+       "source": "London South East"
+      },
+      {
+       "titre": "Fibra Inn stock sells two Mexico City properties for MXN 228.2m",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2NFbmhFUHUxOUVBM1lGSnl4SERnNUdqTGtrblRFUDdva3ItNFpNMUE1cGMzRTVFaDlLOHd2VmJGYnVsc1pLTk9lLWZJVjZMTjZKUFBmMXVVOHI3NE16WjZQQTBRRDJ6OFl3WTh1MVQzbmVHenlZblpBX3lnYTNEQXJ5VXc0Wk14dzFsam9CZHJOcmM2b0k1VlJKcUtHNXphbzVtR25vbTBvdEF3clFPSVNCVWgxVHc0Zk1XWGtCbw?oc=5",
+       "source": "AD HOC NEWS"
+      },
+      {
+       "titre": "Espagne | La SCPI Transitions Europe acquiert le Begoña Park à Gijón, exploité par B&B Hotels",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3Blcl9lZ1NzTDRjYVFzdXo1S0c1cjVNM09ZYjk4Q1dEOW5PMmZjRE9QZVFINVZnOFl0REVWc0g4aXVsZXgxRENDekVMdGgzaEhZZXhxaTU0a1Iwa1BFc2x4MVFPbmp6TTRXeS1rSjVic1ZJcVNCNG9yNXZrbGpwMmlRTFA5Sk52QVE?oc=5",
+       "source": "La Tribune de l'Hôtellerie"
+      }
+     ]
+    },
+    {
+     "texte": "En novembre, l'hôtellerie européenne a vendu moins de chambres mais plus cher : le taux d'occupation recule de 1,4 point à 67,0 % et le prix moyen progresse de 2,9 % à 124,5 € HT. En France, le RevPAR baisse de 4,5 % à 67,2 € HT selon MKG Destination, Paris subissant le choc d'après 17 octobre.",
+     "articles": [
+      {
+       "titre": "Tendances Europe – novembre 2026 : l’Europe tient grâce aux prix, la France décroche",
+       "url": "https://hospitality-on.com/fr/tendances/tendances-europe-novembre-2026-leurope-tient-grace-aux-prix-la-france-decroche",
+       "source": "Hospitality ON"
+      },
+      {
+       "titre": "Tendances France – novembre 2026 : l’hôtellerie marque le pas, Paris encaisse le choc d’après 17 octobre",
+       "url": "https://hospitality-on.com/fr/tendances/tendances-france-novembre-2026-lhotellerie-marque-le-pas-paris-encaisse-le-choc-dapres-17",
        "source": "Hospitality ON"
       }
      ]
     },
     {
-     "texte": "La ville d'Eustis a approuvé la vente d'un centre communautaire pour laisser place à un nouvel hôtel et à des maisons de ville.",
+     "texte": "Airbnb cherche à conclure des accords avec des plateformes de billetterie pour toucher les voyageurs avant leur recherche d'hébergement. Un dirigeant de Stayntouch prédit que l'IA passera en 2027 des projets pilotes au cœur des opérations hôtelières.",
      "articles": [
       {
-       "titre": "Eustis approves sale of community center for new hotel and townhomes",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXRUUlhTa3NlM0RQMkRFamFHVGloclAxRUMwSFlnRjJ4S3hkODlMQVV5enB6THMtQ3VTdVk5WEU1ZWdZWk5hYS1BbEM4MG1TenJNdW96OVdZeGlXUkhrdjk4T3N4eHdtMFAxWG5FQjN4dXFIZVlZb2VTbWF3OXJiVi1rbk5uR2dtLTJPUzFLMkhNOV9tQlM0QmYwV09QZ0NJYTBpVV9DeVdJeXh5bEFycS1GREhMbFNj0gHMAUFVX3lxTFBXbElraFNuSS12ZThJZ1Y2U3owTWxEcUY3Ym5fRGtaOXNlMVR1UWxSVVg5MTFCTkxldmNEa2dwVWhrVDJPWjlDS1hCZWZNQlVZbWhPdUFxS2FPM3JlZkQ0VHZ1Tm5haDhhM2p4TmpKOVRJMkVLTlMzcDJaVUd2Z011dXJGbUJOZUI5b3p3WVNmMGs3ZjdoQ2w2OFFWMjhNanpRbWl1VEYxUkJ3dm1pMDZaaVhxVE1BR2FFN0g0LVBWT0N3RmFXb0Izc1lkZQ?oc=5",
-       "source": "WFTV"
+       "titre": "Airbnb Is Looking to Strike Deals With Ticket Marketplaces",
+       "url": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
+       "source": "Skift"
+      },
+      {
+       "titre": "The Year Hotel AI Grows Up: Five Predictions for 2027",
+       "url": "https://www.hospitalitynet.org/opinion/4136192/the-year-hotel-ai-grows-up-five-predictions-for-2027",
+       "source": "Hospitality Net"
+      }
+     ]
+    },
+    {
+     "texte": "ITC Hotels signe trois contrats de gestion à Ayodhya, Jim Corbett et Lucknow : sa marque EPIQ Collection atteint 1 052 clés dans sept destinations, avec de premières ouvertures attendues en 2027.",
+     "articles": [
+      {
+       "titre": "ITC Hotels’ EPIQ Collection surpasses 1,000 keys across seven destinations",
+       "url": "https://www.hospitalitynet.org/news/4136175/itc-hotels-epiq-collection-surpasses-1000-keys-across-seven-destinations",
+       "source": "Hospitality Net"
       }
      ]
     }
