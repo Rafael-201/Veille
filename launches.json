@@ -1,33 +1,22 @@
 {
- "generated_at": "2026-12-21T12:35:17Z",
+ "generated_at": "2026-12-22T06:16:02Z",
  "launches": [
   {
-   "name": "Long March 8A | SatNet LEO Group 32",
-   "net": "2026-12-21T00:46:00Z",
+   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+   "net": "2026-12-21T18:37:00Z",
    "status": "Success",
    "status_label": "Launch Successful",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "pad": "Commercial LC-1",
-   "location": "Wenchang Space Launch Site, People's Republic of China",
-   "mission_type": "Communications",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_20251206093107.jpeg"
-  },
-  {
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-21T18:35:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
    "provider": "ExPace",
    "pad": "Launch Area 95A",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "mission_type": "Unknown",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg"
+   "mission_type": "Navigation",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_20251206092920.jpeg"
   },
   {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:00:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "net": "2026-12-21T21:13:57Z",
+   "status": "In Flight",
+   "status_label": "Launch in Flight",
    "provider": "SpaceX",
    "pad": "Orbital Launch Pad 2",
    "location": "SpaceX Starbase, TX, USA",
@@ -36,7 +25,7 @@
   },
   {
    "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-22T00:36:00Z",
+   "net": "2026-12-23T00:36:00Z",
    "status": "Go",
    "status_label": "Go for Launch",
    "provider": "Arianespace",
@@ -55,17 +44,6 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "mission_type": "Technology",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
-  },
-  {
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-23T09:44:25Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
-   "provider": "Avio S.p.A",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "mission_type": "Earth Science",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg"
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -88,6 +66,28 @@
    "location": "Xichang Satellite Launch Center, People's Republic of China",
    "mission_type": "Unknown",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg"
+  },
+  {
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T05:15:00Z",
+   "status": "TBC",
+   "status_label": "To Be Confirmed",
+   "provider": "Rocket Lab",
+   "pad": "Unknown Pad",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "mission_type": "Earth Science",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+  },
+  {
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-26T09:44:25Z",
+   "status": "TBC",
+   "status_label": "To Be Confirmed",
+   "provider": "Avio S.p.A",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "mission_type": "Earth Science",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg"
   }
  ]
 }

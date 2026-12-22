@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:35:17Z",
+ "generated_at": "2026-12-22T06:16:02Z",
  "sources": [
   {
    "name": "CNBC",
@@ -9,7 +9,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 13
   },
   {
    "name": "Bloomberg Markets",
@@ -29,7 +29,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 9
   },
   {
    "name": "Les Echos",
@@ -39,7 +39,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 10
   },
   {
    "name": "BFM Business",
@@ -49,7 +49,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 15
   },
   {
    "name": "BCE",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 5
   },
   {
    "name": "CNBC Résultats",
@@ -69,7 +69,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 4
   },
   {
    "name": "The Motley Fool",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 13
   },
   {
    "name": "Libération Économie",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 10
+   "archived": 11
   },
   {
    "name": "Nature",
@@ -109,7 +109,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 4
   },
   {
    "name": "ScienceDaily",
@@ -119,7 +119,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 6
   },
   {
    "name": "Quanta Magazine",
@@ -127,9 +127,9 @@
    "topic": null,
    "url": "https://www.quantamagazine.org/feed/",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null,
-   "archived": 1
+   "archived": 2
   },
   {
    "name": "New Scientist",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 10
   },
   {
    "name": "Futura",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 14
+   "archived": 13
   },
   {
    "name": "SpaceNews",
@@ -157,19 +157,19 @@
    "topic": null,
    "url": "https://spacenews.com/feed/",
    "ok": true,
-   "count": 3,
+   "count": 0,
    "error": null,
-   "archived": 3
+   "archived": 0
   },
   {
    "name": "NASASpaceflight",
    "cat": "spatial",
    "topic": null,
    "url": "https://www.nasaspaceflight.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "archived": 4
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 3
   },
   {
    "name": "Spaceflight Now",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 3
   },
   {
    "name": "Space.com",
@@ -189,7 +189,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 12
   },
   {
    "name": "ESA",
@@ -209,7 +209,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 10
+   "archived": 8
   },
   {
    "name": "Hospitality ON",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 6
+   "archived": 7
   },
   {
    "name": "Hotel Dive",
@@ -229,7 +229,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 4
+   "archived": 3
   },
   {
    "name": "Hospitality Net",
@@ -239,7 +239,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 10
+   "archived": 8
   },
   {
    "name": "Skift",
@@ -249,7 +249,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 6
   },
   {
    "name": "Transactions · Amérique du Nord",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 7
   },
   {
    "name": "Transactions · Amérique latine",
@@ -269,7 +269,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 5
   },
   {
    "name": "Transactions · Europe",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 6
+   "archived": 7
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -289,7 +289,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 5
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -297,9 +297,9 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Dubai+OR+%22Abu+Dhabi%22+OR+Saudi+OR+UAE+OR+Qatar+OR+Oman+OR+Bahrain+OR+%22Middle+East%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null,
-   "archived": 2
+   "archived": 1
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -317,7 +317,7 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Africa+OR+Morocco+OR+Egypt+OR+Kenya+OR+Nigeria+OR+Tanzania+OR+Mauritius+OR+%22South+Africa%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null,
    "archived": 3
   },
@@ -327,9 +327,9 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=h%C3%B4tel+%28rachat+OR+acquiert+OR+cession+OR+rach%C3%A8te%29+%28Maroc+OR+S%C3%A9n%C3%A9gal+OR+%22C%C3%B4te+d%27Ivoire%22+OR+Tunisie+OR+Afrique%29+when%3A30d&hl=fr&gl=FR&ceid=FR%3Afr",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null,
-   "archived": 1
+   "archived": 0
   },
   {
    "name": "Marchés · Amérique du Nord",
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 11
   },
   {
    "name": "Marchés · Europe",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "Marchés · Europe (FR)",
@@ -369,7 +369,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 14
+   "archived": 13
   },
   {
    "name": "Marchés · Moyen-Orient",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 7
   },
   {
    "name": "Marchés · Asie-Pacifique",
@@ -399,7 +399,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 15
+   "archived": 13
   }
  ]
 }
