@@ -1,46 +1,24 @@
 {
- "generated_at": "2026-12-22T06:47:58Z",
+ "generated_at": "2026-12-23T06:07:18Z",
  "launches": [
   {
-   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
-   "net": "2026-12-21T18:37:00Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "ExPace",
-   "pad": "Launch Area 95A",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "mission_type": "Navigation",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_20251206092920.jpeg"
-  },
-  {
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:13:57Z",
-   "status": "In Flight",
-   "status_label": "Launch in Flight",
-   "provider": "SpaceX",
-   "pad": "Orbital Launch Pad 2",
-   "location": "SpaceX Starbase, TX, USA",
-   "mission_type": "Communications",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg"
-  },
-  {
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-23T00:36:00Z",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-22T21:00:00Z",
    "status": "Go",
    "status_label": "Go for Launch",
-   "provider": "Arianespace",
-   "pad": "Ariane Launch Area 4",
-   "location": "Guiana Space Centre, French Guiana",
-   "mission_type": "Earth Science",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg"
+   "provider": "Russian Space Forces",
+   "pad": "Unknown Pad",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg"
   },
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T01:45:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "net": "2026-12-23T05:16:00Z",
+   "status": "In Flight",
+   "status_label": "Launch in Flight",
    "provider": "Rocket Lab",
-   "pad": "Unknown Pad",
+   "pad": "Rocket Lab Launch Complex 1B",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "mission_type": "Technology",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
@@ -79,15 +57,37 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
   },
   {
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-26T09:44:25Z",
-   "status": "TBC",
-   "status_label": "To Be Confirmed",
-   "provider": "Avio S.p.A",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "mission_type": "Earth Science",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg"
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-26T11:40:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "mission_type": "Unknown",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
+  },
+  {
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "net": "2026-12-27T00:50:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "China Rocket Co. Ltd.",
+   "pad": "Haiyang offshore launch location",
+   "location": "Haiyang Oriental Spaceport",
+   "mission_type": "Communications",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2026-12-28T01:48:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:47:58Z",
+ "generated_at": "2026-12-23T06:07:17Z",
  "sources": [
   {
    "name": "CNBC",
@@ -9,7 +9,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 14
   },
   {
    "name": "Bloomberg Markets",
@@ -19,7 +19,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 13
   },
   {
    "name": "MarketWatch",
@@ -29,7 +29,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 10
   },
   {
    "name": "Les Echos",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 3
   },
   {
    "name": "CNBC Résultats",
@@ -67,9 +67,9 @@
    "topic": null,
    "url": "https://www.cnbc.com/id/15839135/device/rss/rss.html",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "error": null,
-   "archived": 4
+   "archived": 1
   },
   {
    "name": "The Motley Fool",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 10
   },
   {
    "name": "Nature",
@@ -109,7 +109,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 4
+   "archived": 6
   },
   {
    "name": "ScienceDaily",
@@ -127,9 +127,9 @@
    "topic": null,
    "url": "https://www.quantamagazine.org/feed/",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null,
-   "archived": 2
+   "archived": 1
   },
   {
    "name": "New Scientist",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 10
+   "archived": 9
   },
   {
    "name": "Futura",
@@ -157,19 +157,19 @@
    "topic": null,
    "url": "https://spacenews.com/feed/",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": null,
-   "archived": 0
+   "archived": 2
   },
   {
    "name": "NASASpaceflight",
    "cat": "spatial",
    "topic": null,
    "url": "https://www.nasaspaceflight.com/feed/",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 3
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "archived": 2
   },
   {
    "name": "Spaceflight Now",
@@ -189,7 +189,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 11
   },
   {
    "name": "ESA",
@@ -209,7 +209,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 7
   },
   {
    "name": "Hospitality ON",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 5
   },
   {
    "name": "Hotel Dive",
@@ -229,7 +229,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 4
   },
   {
    "name": "Hospitality Net",
@@ -269,7 +269,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 3
   },
   {
    "name": "Transactions · Europe",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 6
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -289,7 +289,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 4
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 2
+   "archived": 1
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -319,7 +319,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 2
+   "archived": 3
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 10
+   "archived": 9
   },
   {
    "name": "Marchés · Amérique latine",
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 12
   },
   {
    "name": "Marchés · Europe",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 15
   },
   {
    "name": "Marchés · Europe (FR)",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 9
   },
   {
    "name": "Marchés · Asie-Pacifique",
