@@ -1,47 +1,42 @@
 {
- "generated_at": "2026-12-23T06:16:48Z",
+ "generated_at": "2026-12-24T06:17:04Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "La bataille des semi-conducteurs entre Washington et Pékin secoue les valeurs tech asiatiques, tandis que les Bourses européennes progressent à l'approche de Noël.",
+   "titre": "La trêve commerciale avec la Chine porte Wall Street et les Bourses européennes, tandis que l'IA et l'automobile restent sous pression.",
    "points": [
     {
-     "texte": "Après une nouvelle chute des valeurs des puces à Wall Street, les Bourses asiatiques évoluent en ordre dispersé : le KOSPI a clôturé en baisse de 2,2 % à 5 173 points avant de rebondir, et le Sensex indien recule. En Europe, les actions terminent en hausse malgré les restrictions américaines sur les puces destinées à la Chine, et la Bourse de Paris finit dans le vert.",
+     "texte": "Les contrats à terme sur le Dow Jones progressent grâce à la trêve commerciale avec la Chine, Nvidia en tête ; Wall Street a monté sur des données économiques et les Bourses européennes, dont Paris, ont terminé en hausse. Les marchés asiatiques sont attendus en hausse grâce à cette trêve et au rebond de la tech.",
      "articles": [
       {
-       "titre": "Asian shares are mixed after chip stocks sank on Wall Street",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3lNMWUxU0U1MUV2eUtqZzU4WW9xZHYzcW1oaFNidHZmVHpyVmF3Qm1ua1psRGt2WmI5elhLU0ptbzVLUDVtNFJGaXY2VTNxb2ZmOS1DMUgtakI0cjNZay1LX2gyUjdyYWtRX1ZTWWNOdUV2YTVrd18zRWNXMDAxLUQwMENnUDRhSGlvdkx4TGlXVTE3ZEN4dDMyMGJEa19ZTmo4cUpSV04xdTZpOHJESF9SQ3NPYUFkajUwbUk5NXJUeFhzU1dZUHR2YzRjVlIzMEtZYTNRc3ZjT1NKZExFQjNrcnJMT1QtWDM4?oc=5",
-       "source": "Oskaloosa Herald"
+       "titre": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
+       "source": "Investor's Business Daily"
       },
       {
-       "titre": "KOSPI Closes Down 2.2% at 5,173... KOSDAQ Also Drops 2.0%",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ekUxTi1NSS1hNVRyMUJrNjhQbl9kTXhQbmNORFNtSUJyblBsM1ZtMWF4ejYwUS1iVENtYmNjUUlLbGdfYm1HUDlGNjBYWHhrQm9fNm5hdE0ycWwwc18tSUp2bjJZVlBfQmpLcVNR?oc=5",
-       "source": "news.sbs.co.kr"
+       "titre": "European stocks in the green; Wall Street rises on economic data",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFFSUlcxSi1mNVdMRUw2RU5sSDJJNnFUYWJ3U3RINGh3aEdxYlV6d0pvVEJ1UjlscnNCOXFDaC1Kd09fODdONWFCT3NnclFkbTZXMXJhejRHdHV5dFlGR3JJZGdGTE9yVTJ1NXZjckk4Tl82OW50UXJKMGQwZ2FObWxSaGxGb0dkRjQ4dVpscUQxakdfeTY5SGJabVJMU042bVE?oc=5",
+       "source": "Business Post"
       },
       {
-       "titre": "Why is South Korea's KOSPI surging despite another US chip stock rout?",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFNoWGhoVlNXMW9JWUlPR08yMGhuYnZvU0JueVlQZUtibGJ0MHFGajdPNmdPdjZkTjM4c2RqSUdhci1wVGkyYms2VmdwaDhGRlRwdy0tMjl5eHc1NGFtTlZMZWN1UVh2ZzZKMHVqb1RZN3NfT20xR0cxRkJnNGlBSmgwaFFubDE3d2tFNzVSbHR1c3dYbG9SaHotelVYZDk1UFM3clFzTGQxb0k?oc=5",
-       "source": "Invezz"
+       "titre": "La Bourse de Paris finit en hausse",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZlUwNkxuSFdESlY2RFl4SW5hYlpoZ2VZMFRoc2l0cFlwdE5zZzJrN0RpeTBHUnVkelE0UXBFV182VDhFREdCQmNVX0tMa1UxVzlidE5abnJORjJJSzNrbkNtUl9WNHpnQjdCVEtfMlRZc1VkZ1l6RUk5RDRQMlNUZ0hScDNKX2pnc3k0UmM5ckh0eGNVaXZMOFJZY1hHTlJ1RTBDeEtQbU41dTRvbkhOdmVqdDRna2pTUjNBT3Bqb2pwa2ptQm1JY09DOWQ1UQ?oc=5",
+       "source": "Bourse Direct"
       },
       {
-       "titre": "European Stocks Close Higher Despite US AI Chip Restrictions on China",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFJvU2stRkVnQWJvVUFKVzdVVzBJajRYMUYydmFmMlo3cE80UXBJTDhIMmlrSUVTb0tzZy1QSmhXd2F0OFYzOHBQaEJFRDd3cEsya3hJanBfRl9EZVU1TEwwQlJXTHhIcmFtdDhDUlF3UHROTS1lM2diY2RZZHBsTUhPLTdTS1J4M1dVTEgwaTI0VU8tcmhDR09LcS1VQlBLLXpB?oc=5",
-       "source": "Malaysia-China Insight"
+       "titre": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+       "source": "Bloomberg.com"
       }
      ]
     },
     {
-     "texte": "La Chine dénonce la « frénésie » des nouvelles restrictions américaines sur les puces votées par le Congrès et promet des contre-mesures. ASML met en garde contre le MATCH Act, tandis que Nvidia a multiplié en 2026 les investissements, pour 70 milliards de dollars, dans les entreprises d'IA. Pour Pimco, « la fièvre de l'IA est en train de redescendre ».",
+     "texte": "Les rachats d'actions à Wall Street atteignent un record de 1 200 milliards de dollars malgré les dépenses dans l'IA. Nvidia a investi 70 milliards de dollars en 2026 dans le secteur, au point d'être surnommé « banque centrale de l'IA », tandis que Pimco estime que « la fièvre de l'IA est en train de redescendre » et qu'ASML met en garde contre le MATCH Act.",
      "articles": [
       {
-       "titre": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
-       "url": "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/?source=iedfolrf0000001",
-       "source": "The Motley Fool"
+       "titre": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yekVuaDdiQWYtWTFsYlZBMjRCS1c3bzBxQnBqcUhjSGhqNV8yMXBfQTY0akNJdm5xM2YzN2JtbHVDS3A3Z0NvRHV1WWdUTDNFZ3ZHelhISnpiWjFVVHhIZFc0YnJBZTNRV1paNk94bi0?oc=5",
+       "source": "Financial Times"
       },
       {
        "titre": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
@@ -52,30 +47,55 @@
        "titre": "« La fièvre de l'IA est en train de redescendre », estime Pimco",
        "url": "https://www.lesechos.fr/finance-marches/gestion-actifs/la-fievre-de-lia-est-en-train-de-redescendre-estime-pimco-2269215",
        "source": "Les Echos"
-      }
-     ]
-    },
-    {
-     "texte": "L'Agence France Trésor prévoit un emprunt record de 340 milliards d'euros en 2027, soit 30 milliards de plus que l'an dernier, sur fond de déficit élevé et de hausse des taux. Canal+ annonce une hausse de ses tarifs après le passage de la TVA à 20 %.",
-     "articles": [
-      {
-       "titre": "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
-       "url": "https://www.liberation.fr/economie/dette-la-france-empruntera-340-milliards-deuros-en-2027-un-record-20261222_C33TRDYHM5EZVOSVLDSEPMEG6M/",
-       "source": "Libération Économie"
       },
       {
-       "titre": "Canal+ : augmentation des tarifs en vue pour les abonnés après le passage de la TVA à 20 %",
-       "url": "https://www.liberation.fr/economie/medias/canal-augmentation-des-tarifs-en-vue-pour-les-abonnes-apres-le-passage-de-la-tva-a-20-20261222_BNQ4WOITCZHGTJBF3IYBQXHZEY/",
-       "source": "Libération Économie"
+       "titre": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
+       "url": "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/?source=iedfolrf0000001",
+       "source": "The Motley Fool"
       }
      ]
     },
     {
-     "texte": "Confronté à la chute de ses ventes et de ses marges, Stellantis fermera son site de Rennes pendant tout le mois de février. Louis Vuitton voit ses ventes reculer en Chine, ce qui accentue la pression sur LVMH.",
+     "texte": "En Inde, le Sensex a reculé de près de 700 points et le Nifty approche 25 300 ; New Delhi prévoit de relever de 20 % à 49 % le plafond des investissements étrangers dans les banques publiques, et les mégabanques japonaises misent des milliards sur le crédit indien. En Corée du Sud, le boom de l'IA a remodelé le marché et l'économie en 2026.",
      "articles": [
+      {
+       "titre": "Why Markets Are Falling Today? Sensex Slides Nearly 700 Points, Nifty Near 25,300; Three Reasons",
+       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQOENIN2Q1S2RKSm1FbmVBRHNBMXdtZUFCMWI2Wm5wV1l5U1MwVHY0cFAtUFAwMnFjYjF0OHBJaFdQcGJjTm1nN0V2b010Z3VoOWpxSWhQUExJb2FJay03bkVlcG5haUdqcTZpSW9mcWJHYVhJeklSN2hETXR6bmw5ZmJRV3p0cHdxb3NiZk9MT1Y5ajFqZkNvSzI2RGNZa0ptQVFEODhrM1F1U2w0OUtzQ2oybHJocEtuekxkcjlYajVpNGVlRmtjRnhkS3oydkJKVmg3QXJ4Yl9RNGdmT0gyQkxhS0NyZmpwMnJJdDkzM3FsR0tEQkJGbjdVQ2RqYVZGdEptS3lGbk5FVUNqVnpSWkpLS0xaZUZiX09uazRNONIBpwJBVV95cUxObFJsZGwzZjVlOFhUSkpmNVd0a044S2ZKb0pqa1ZqeHJQWWtLNnRScHBIcFZjWDRYVTBfUTExNnJiYjBUMkt6c1FrYjlRMHNuV2VnNDNLZHJYc25TWDAwSF94LWYtVjJBdjQzSGdNN2RPZzFLZ2VyWVdibWtGU3Z5LWdGX1dLdHoyWk56QTUzRHgzTFhTQ1V4NS1sc2JKOFplRWM4WHFJNlp6Z3Vya09XTjI3UkpxS1pEbFhQb0cyWEs1aFlObUZlb3RHV3g1c19WaHJpQkhaR0czTzdVaE9ObzI0MU95Z2lrX2xWZTNZSFAxb2s2b2lkQTJYZjdaNHhKWUFWNnlrSDg5V1ZURDZDWW1JOHFSWnJpUGNsMWVKY0hXbU1HdldZ?oc=5",
+       "source": "NDTV Profit"
+      },
+      {
+       "titre": "India's Bank Reforms Hinge on Investor Confidence",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Japan’s megabanks are betting billions on India’s credit boom",
+       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+       "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "texte": "Stellantis, dont l'action a chuté de 70 % en 2026, fermera son site de Rennes tout le mois de février face au recul de ses ventes ; Nissan et Toyota discuteraient d'un partenariat sur les moteurs hybrides face aux constructeurs chinois. Dans le luxe, les ventes de Louis Vuitton reculent en Chine, ce qui pèse sur LVMH.",
+     "articles": [
+      {
+       "titre": "Stellantis, au point mort",
+       "url": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/stellantis-au-point-mort-2269347",
+       "source": "Les Echos"
+      },
       {
        "titre": "Le constructeur automobile Stellantis, confronté à une chute de ses ventes, va fermer son site de Rennes pendant tout le mois de février",
        "url": "https://www.bfmtv.com/economie/entreprises/industries/le-constructeur-automobile-stellantis-confronte-a-une-chute-de-ses-ventes-va-fermer-son-site-de-rennes-pendant-tout-le-mois-de-fevrier_AD-202612230058.html",
+       "source": "BFM Business"
+      },
+      {
+       "titre": "Deux géants japonais de l'automobile, rivaux historiques, envisagent une coopération: Nissan et Toyota discuteraient d'un partenariat autour des moteurs hybrides",
+       "url": "https://www.bfmtv.com/economie/entreprises/deux-geants-japonais-de-l-automobile-rivaux-historiques-envisagent-une-cooperation-nissan-et-toyota-discuteraient-d-un-partenariat-autour-des-moteurs-hybrides_AD-202612240052.html",
        "source": "BFM Business"
       },
       {
@@ -86,78 +106,56 @@
      ]
     },
     {
-     "texte": "Dans la banque, Santander devra verser plus de 41 millions d'euros à Andrea Orcel pour son recrutement annulé, et la patronne de Commerzbank, Bettina Orlopp, se dit prête à quitter ses fonctions. Les mégabanques japonaises misent des milliards sur l'essor du crédit en Inde.",
+     "texte": "Le champ pétrolier controversé de Rosebank, en mer du Nord, illustre la tension entre économie et climat ; le Venezuela signe deux accords énergétiques avec Shell et le brésilien Eneva. Les Bourses du Golfe finissent en ordre dispersé, pesées par les risques sur le transport maritime et les tensions régionales.",
      "articles": [
       {
-       "titre": "Pour son recrutement annulé, Santander devra verser plus de 41 millions à Andrea Orcel",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/pour-son-recrutement-annule-santander-devra-verser-41-millions-a-andrea-orcel-2269196",
-       "source": "Les Echos"
-      },
-      {
-       "titre": "Commerzbank : la « Jeanne d'Arc allemande » tire sa révérence",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/commerzbank-la-jeanne-darc-allemande-tire-sa-reverence-2269203",
-       "source": "Les Echos"
-      },
-      {
-       "titre": "Japan’s megabanks are betting billions on India’s credit boom",
-       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+       "titre": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+       "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
        "source": "CNBC"
+      },
+      {
+       "titre": "Le Venezuela signe deux nouveaux accords énergétiques avec Shell et le brésilien Eneva pour relancer sa production pétrolière et gazière",
+       "url": "https://www.bfmtv.com/economie/entreprises/energie/le-venezuela-signe-deux-nouveaux-accords-energetiques-avec-shell-et-le-bresilien-eneva-pour-relancer-sa-production-petroliere-et-gaziere_AD-202612230047.html",
+       "source": "BFM Business"
+      },
+      {
+       "titre": "Gulf bourses end mixed as shipping risks, regional tensions weigh",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjh3cGhkd3IxaTB0Xzh6UXJaVGdJMDdLenRMY1cxUGxvc2QycTFNRFVkTGNiUm5FTlBNM2FqWVkyWUJPYXVPS2lmNy10dHJZWTkwaWhJS3M2SmJ5czVPY2hrMUdoc19URm5ydTQzLW9iVkd6bzh1eDczTjQxdVF0MU5TaWdOVUJYeHQwNXdSSFBKeEpEUFphbEplWkF4SEFIWXVLRWR5RWZKRG1oRXk2RDZ1M2pwZw?oc=5",
+       "source": "Reuters"
       }
      ]
     }
    ],
    "sujets": [
     {
-     "titre": "Restrictions sur les puces",
-     "resume": "Pékin promet des contre-mesures aux nouvelles restrictions américaines.",
-     "texte": "La Chine a dénoncé les restrictions sur les puces votées par le Congrès américain et menace de riposter ; ASML alerte sur le MATCH Act et les valeurs des puces ont de nouveau chuté à Wall Street.",
+     "titre": "Trêve commerciale",
+     "resume": "La trêve avec la Chine fait monter Wall Street et l'Europe.",
+     "texte": "Les contrats à terme américains et les marchés asiatiques progressent grâce à la trêve commerciale avec la Chine ; Wall Street a monté sur des données économiques et les Bourses européennes ont terminé en hausse.",
      "articles": [
       {
-       "titre": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
-       "source": "Bloomberg Markets"
+       "titre": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
+       "source": "Investor's Business Daily"
       },
       {
-       "titre": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
-       "url": "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/?source=iedfolrf0000001",
-       "source": "The Motley Fool"
+       "titre": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+       "source": "Bloomberg.com"
       },
       {
-       "titre": "European Stocks Close Higher Despite US AI Chip Restrictions on China",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFJvU2stRkVnQWJvVUFKVzdVVzBJajRYMUYydmFmMlo3cE80UXBJTDhIMmlrSUVTb0tzZy1QSmhXd2F0OFYzOHBQaEJFRDd3cEsya3hJanBfRl9EZVU1TEwwQlJXTHhIcmFtdDhDUlF3UHROTS1lM2diY2RZZHBsTUhPLTdTS1J4M1dVTEgwaTI0VU8tcmhDR09LcS1VQlBLLXpB?oc=5",
-       "source": "Malaysia-China Insight"
+       "titre": "European stocks in the green; Wall Street rises on economic data",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFFSUlcxSi1mNVdMRUw2RU5sSDJJNnFUYWJ3U3RINGh3aEdxYlV6d0pvVEJ1UjlscnNCOXFDaC1Kd09fODdONWFCT3NnclFkbTZXMXJhejRHdHV5dFlGR3JJZGdGTE9yVTJ1NXZjckk4Tl82OW50UXJKMGQwZ2FObWxSaGxGb0dkRjQ4dVpscUQxakdfeTY5SGJabVJMU042bVE?oc=5",
+       "source": "Business Post"
       },
       {
-       "titre": "Asian shares are mixed after chip stocks sank on Wall Street",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3lNMWUxU0U1MUV2eUtqZzU4WW9xZHYzcW1oaFNidHZmVHpyVmF3Qm1ua1psRGt2WmI5elhLU0ptbzVLUDVtNFJGaXY2VTNxb2ZmOS1DMUgtakI0cjNZay1LX2gyUjdyYWtRX1ZTWWNOdUV2YTVrd18zRWNXMDAxLUQwMENnUDRhSGlvdkx4TGlXVTE3ZEN4dDMyMGJEa19ZTmo4cUpSV04xdTZpOHJESF9SQ3NPYUFkajUwbUk5NXJUeFhzU1dZUHR2YzRjVlIzMEtZYTNRc3ZjT1NKZExFQjNrcnJMT1QtWDM4?oc=5",
-       "source": "Oskaloosa Herald"
-      }
-     ]
-    },
-    {
-     "titre": "Bourses européennes",
-     "resume": "Les places européennes progressent dans une semaine écourtée par Noël.",
-     "texte": "Les actions européennes terminent en hausse, la Bourse de Paris poursuit son redressement et un dividende record est attendu pour les actionnaires du DAX ; à Londres, les bilans de l'année 2026 se multiplient.",
-     "articles": [
-      {
-       "titre": "European Stocks up - 22-12-26",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sT3g1a3Nkei1BUXByNWFBZmQ4RTBwa3ZDMGtLdVR0MThoNWNERXR1TlhmQlBrT1JxSGx1LTJrTlpKY1BoVTF0bDFzaU1ycmluSEHSAVdBVV95cUxOd2NlRFZ4SzhuM0hRTUd5UjVTTkFVSFdNSGxVLTBJbF9CNGZGZVFDNk95VDZCbFk5NnJfOENzcVhQalc4dlZDTUk5WEtxWmNhVzdkVnZhS00?oc=5",
+       "titre": "European Stocks up - 23-12-26",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40NHNZdnlSd2c3TWJwMXlYSzJfWml3ZUtFd21ZdjNiOUFEb05aU19EZno4QThaOFNMamthSU5XRkJhQzE2Zmt4TVo4enBxMzJscUHSAVdBVV95cUxPR2N6Y09qUFU4YUhzVnJab1FrLWtlT1BhWlBndmx1MWJ1dWtVR1pDOHBQSDItdzIyYndnRFdKODV5YlA5V3dFR21HeTV3VTc1UE1jV3FDZ3M?oc=5",
        "source": "Armenpress"
       },
       {
-       "titre": "Record Dividend Expected for DAX Shareholders",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOW94X1BKT2VDaG4wTWRPek05WTdVUHU3VHZJdUVnVkh4cTBfNXBHQjRGQVdIazdmcjNnMmt1ZHhyNVBrRzN1Q0FwZ2d1cVF3TmZWMG1IWTlSblhRYk1yd0pMdmhJbzZxb1hST0pwWV9pQ28yUWFlV29jYmhXTTI3TTFFMER2dUJER0FyX0MwMU10UjZpZGNzcnlyTkFwYlk?oc=5",
-       "source": "marketscreener.com"
-      },
-      {
-       "titre": "Le CAC 40 fait du surplace, nos portefeuilles s'envolent",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJNW14RDFnWFBWeG5lWVpGS0lIaVg1aVliNjBLb0t4bERWSkhJS3RZRkdid1VUQlhsOVFUTEtDQW1yZFE5djZMVW9ZQUlKSTJKNmRUZE13dWpsczR1a1E?oc=5",
-       "source": "France Bourse"
-      },
-      {
-       "titre": "CAC 40 : Poursuit son redressement à l'approche de Noël",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUnBfa2RSUEljQVBUUmRzaHFEMTR5bklEcWlibU12TUoxM2FuMEt0dUFIUlNVV0twck1KQ0xZQ1FtTFRuZWhaMFJ1cV9BTW1RVUFTYjMzdFlfUkJrZTItRXhESlBiMGV6TXA2UXhyWjdZNEFodEYteFBLUnl6Sm56WE9ONTZYQ2xqbVdjWXplSGd4OE1wb2szNWRBZ3NZQlJBSmpIZ2RSUFpuSW5QTGkybUx1ZC1rZDdBRW9VWUZpUmZQMHEyLS1rc3NnVlhldWdsMGFPNExJeHhJbGJqcnFNdmdNVXREVTkxLWUzNHNndWpIVENRX1NMSVRR?oc=5",
-       "source": "Bourse Direct"
+       "titre": "European stocks close higher Wednesday",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdlpZTDFrd3p4ZWhMS0RzUUNuUk1CZmpxTVRJUndOb1dzQVV6TXhvV0RlNlhSVTBkZGlDTTBzSTU2SmQ2STZ6ZU91YnpNYmdzRTRNSGZiSEtsbGtmNzA0YzJjRTZmRUJIbC1heXBmUWFPMTN3OW1UQ1l5cGpReDZJcGQtZGxvNklUU1htQWQtN1N0SjhVX0hz?oc=5",
+       "source": "巴士的報"
       },
       {
        "titre": "La Bourse de Paris finit en hausse",
@@ -165,37 +163,59 @@
        "source": "Bourse Direct"
       },
       {
-       "titre": "Dax higher expected - US visit by Eisenkot and German debt in focus",
-       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQzFCVF82cGRfQlNFZzVWQ2pJd0hBYm5DSDN3TEVSQWp1UzM2N3ZHV3RGNVlEdTNybndfVjluWXh0bDYxa0JSRm9fQzVoM2dNVlZNVEFaWjBnTGVoamU3Y0ktSnQ2d1pVN3NTdmlKMC1OSmFKcUhjVGFEVlZBNXNVRkxZN0dDTW5PcXNSQzBDVGxwaVprN2N0SW1ySF9BcXZIZVVKX0YwWkdsM0h2YmNvcDZNeWZlcDZyWEtJNk9aZDduNDVVZFpfbDViVm00dmtUdDEtMjZyS0NjVHZfTUFOWENkcXNQMkRFWTBySWFjYTdYRnZJRV9aYVUyT2V3c1VrR0JTM2ZzWF93c09DRDZKbG5TNmxob0duRmc?oc=5",
-       "source": "www.marketscreener.com"
-      },
-      {
-       "titre": "FTSE 100 Eyes A Higher Open As Commodities Diverge",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXhOYlExUmRnNVFIbjA1cV9oNDRNYmJEcHhfMG91V0RLNENCUEZVSjhNQnR2a0dNZktvZzV3SzU0dloxM29YRWg5YmpRNWJBOFViNVhqMUp0V1Rlai1xOG82WS1yMmgwQWIwYjZ4dHFkYUFZSlpHeUs4UTNBZEotdnZnTHZIUQ?oc=5",
-       "source": "Finimize"
-      },
-      {
-       "titre": "Le CAC 40 a gagné 0,82 % lundi et TotalEnergies a progressé de 1,80 %",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1FoMEFnYUlaejNjUFRienhjQmMyb3RkNGkwZG9vZWdOa29RM3RtalZuSnpHQ20wR3Q0VG9tTUt4b3ZfY2NmX0JZNmlXcmJObnNGd0dEeGo2R2RMcEIzUWVRekZvMHgxTncySDVkV084cU5xMG9iVmNXbkFxR3lnaHdFZ29BWDUwVjh5Nl9zQl9yaGt0SWdxTW16SkxOODU3WnlWNQ?oc=5",
-       "source": "Mediaterranee"
-      },
-      {
-       "titre": "Best and Worst UK Stocks of 2026: AI Winners, Battered Builders",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Investors Bet on European Diversified Mining Stocks After Slump",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
-       "source": "Bloomberg Markets"
+       "titre": "European Stocks Close Higher Despite US AI Chip Restrictions on China",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFJvU2stRkVnQWJvVUFKVzdVVzBJajRYMUYydmFmMlo3cE80UXBJTDhIMmlrSUVTb0tzZy1QSmhXd2F0OFYzOHBQaEJFRDd3cEsya3hJanBfRl9EZVU1TEwwQlJXTHhIcmFtdDhDUlF3UHROTS1lM2diY2RZZHBsTUhPLTdTS1J4M1dVTEgwaTI0VU8tcmhDR09LcS1VQlBLLXpB?oc=5",
+       "source": "Malaysia-China Insight"
       }
      ]
     },
     {
-     "titre": "Fièvre de l'IA",
-     "resume": "Nvidia investit massivement, Pimco voit la fièvre de l'IA retomber.",
-     "texte": "Nvidia a investi 70 milliards de dollars en 2026 dans les entreprises d'IA, tandis que Pimco estime que la fièvre de l'IA redescend et que les valeurs tech asiatiques pourraient reculer.",
+     "titre": "Corée du Sud et Inde",
+     "resume": "Le KOSPI porté par l'IA, l'Inde attire les capitaux bancaires.",
+     "texte": "Le KOSPI a progressé malgré une nouvelle chute des valeurs des puces américaines, et le boom de l'IA a transformé la Corée du Sud en 2026. En Inde, le Sensex recule tandis que le plafond des investissements étrangers dans les banques publiques doit passer de 20 % à 49 %.",
      "articles": [
+      {
+       "titre": "Why is South Korea's KOSPI surging despite another US chip stock rout?",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFNoWGhoVlNXMW9JWUlPR08yMGhuYnZvU0JueVlQZUtibGJ0MHFGajdPNmdPdjZkTjM4c2RqSUdhci1wVGkyYms2VmdwaDhGRlRwdy0tMjl5eHc1NGFtTlZMZWN1UVh2ZzZKMHVqb1RZN3NfT20xR0cxRkJnNGlBSmgwaFFubDE3d2tFNzVSbHR1c3dYbG9SaHotelVYZDk1UFM3clFzTGQxb0k?oc=5",
+       "source": "Invezz"
+      },
+      {
+       "titre": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "Why Markets Are Falling Today? Sensex Slides Nearly 700 Points, Nifty Near 25,300; Three Reasons",
+       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQOENIN2Q1S2RKSm1FbmVBRHNBMXdtZUFCMWI2Wm5wV1l5U1MwVHY0cFAtUFAwMnFjYjF0OHBJaFdQcGJjTm1nN0V2b010Z3VoOWpxSWhQUExJb2FJay03bkVlcG5haUdqcTZpSW9mcWJHYVhJeklSN2hETXR6bmw5ZmJRV3p0cHdxb3NiZk9MT1Y5ajFqZkNvSzI2RGNZa0ptQVFEODhrM1F1U2w0OUtzQ2oybHJocEtuekxkcjlYajVpNGVlRmtjRnhkS3oydkJKVmg3QXJ4Yl9RNGdmT0gyQkxhS0NyZmpwMnJJdDkzM3FsR0tEQkJGbjdVQ2RqYVZGdEptS3lGbk5FVUNqVnpSWkpLS0xaZUZiX09uazRNONIBpwJBVV95cUxObFJsZGwzZjVlOFhUSkpmNVd0a044S2ZKb0pqa1ZqeHJQWWtLNnRScHBIcFZjWDRYVTBfUTExNnJiYjBUMkt6c1FrYjlRMHNuV2VnNDNLZHJYc25TWDAwSF94LWYtVjJBdjQzSGdNN2RPZzFLZ2VyWVdibWtGU3Z5LWdGX1dLdHoyWk56QTUzRHgzTFhTQ1V4NS1sc2JKOFplRWM4WHFJNlp6Z3Vya09XTjI3UkpxS1pEbFhQb0cyWEs1aFlObUZlb3RHV3g1c19WaHJpQkhaR0czTzdVaE9ObzI0MU95Z2lrX2xWZTNZSFAxb2s2b2lkQTJYZjdaNHhKWUFWNnlrSDg5V1ZURDZDWW1JOHFSWnJpUGNsMWVKY0hXbU1HdldZ?oc=5",
+       "source": "NDTV Profit"
+      },
+      {
+       "titre": "Stock Market Update 23 December 2026: Sensex Fell Over 150 Points; Nifty 50 Drops Close to 25,400 in Early Trading",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONU42bXhQU0ZvYVZwQXFjYWZRcUxkYXVEM2F4Z2tyT0FhcG5SSXdGcFotcU9nQkhEM0RyOXRRejZhT1Y3WEpJS2VMYWJLelZCVkJLR05CZm42ZWxxT3BXajEtaGpsMnFYaDREYWNGZlhROXhKenEySk9XblZmYmZFNHpXd19kNUYwQmVUeHVYRktpSUptbGdWWGNFQlhMQzJkOWJ2SjJRR01RaW5veFhMUW5fNEZWa2JjSHJzck1Ockw1NDA3dUpCV2FvbHRxRG45T0lOZHZHSTdoczNKc0ZHS3cxbFNiQk9V?oc=5",
+       "source": "Kotak Neo"
+      },
+      {
+       "titre": "India's Bank Reforms Hinge on Investor Confidence",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Japan’s megabanks are betting billions on India’s credit boom",
+       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+       "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "titre": "IA et semi-conducteurs",
+     "resume": "Rachats records et investissements massifs, mais Pimco voit la fièvre retomber.",
+     "texte": "Les rachats d'actions à Wall Street atteignent 1 200 milliards de dollars malgré les dépenses dans l'IA et Nvidia a investi 70 milliards de dollars en 2026 ; Pimco juge que la fièvre de l'IA redescend et ASML alerte sur le MATCH Act.",
+     "articles": [
+      {
+       "titre": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yekVuaDdiQWYtWTFsYlZBMjRCS1c3bzBxQnBqcUhjSGhqNV8yMXBfQTY0akNJdm5xM2YzN2JtbHVDS3A3Z0NvRHV1WWdUTDNFZ3ZHelhISnpiWjFVVHhIZFc0YnJBZTNRV1paNk94bi0?oc=5",
+       "source": "Financial Times"
+      },
       {
        "titre": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
        "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
@@ -207,92 +227,90 @@
        "source": "Les Echos"
       },
       {
-       "titre": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
-       "source": "Bloomberg.com"
+       "titre": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
+       "url": "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/?source=iedfolrf0000001",
+       "source": "The Motley Fool"
+      },
+      {
+       "titre": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+       "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "titre": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+       "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+       "source": "CNBC"
       }
      ]
     },
     {
-     "titre": "Bourse de Séoul",
-     "resume": "Le KOSPI chute de 2,2 % puis rebondit.",
-     "texte": "Le KOSPI a clôturé en baisse de 2,2 % à 5 173 points sous l'effet des ventes des investisseurs étrangers, avant de remonter malgré la déroute des valeurs des puces américaines.",
+     "titre": "Pétrole et Golfe",
+     "resume": "Accords au Venezuela, Rosebank contesté, Bourses du Golfe hésitantes.",
+     "texte": "Le Venezuela a signé deux accords avec Shell et Eneva pour relancer sa production ; les Bourses du Golfe finissent en ordre dispersé sur fond de risques maritimes et de tensions régionales.",
      "articles": [
       {
-       "titre": "KOSPI Closes Down 2.2% at 5,173... KOSDAQ Also Drops 2.0%",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ekUxTi1NSS1hNVRyMUJrNjhQbl9kTXhQbmNORFNtSUJyblBsM1ZtMWF4ejYwUS1iVENtYmNjUUlLbGdfYm1HUDlGNjBYWHhrQm9fNm5hdE0ycWwwc18tSUp2bjJZVlBfQmpLcVNR?oc=5",
-       "source": "news.sbs.co.kr"
+       "titre": "Le Venezuela signe deux nouveaux accords énergétiques avec Shell et le brésilien Eneva pour relancer sa production pétrolière et gazière",
+       "url": "https://www.bfmtv.com/economie/entreprises/energie/le-venezuela-signe-deux-nouveaux-accords-energetiques-avec-shell-et-le-bresilien-eneva-pour-relancer-sa-production-petroliere-et-gaziere_AD-202612230047.html",
+       "source": "BFM Business"
       },
       {
-       "titre": "KOSPI Index Falls Below 5,200 as Foreign Investors Sell",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2V4a1ZXUUJqTWpyeG1fUUJHTjJVeTkzY1hTMVVKNkRjM0JRcWVHXy00NEdQQ2d1UzktVk5pUjBHcjRGWEU5d2FPeGsxM3pNQjQ2dmZ4YUhhMkc5cVVzekRaeExKYXFsU0Q5RmpHdER1dDRtLWx0eDZscENud0tGR1lfQktsaUVtU2cxWi1ibXZtdnU5ZVI2RWs1d1QxaXPSAZ8BQVVfeXFMTzdleGtWV1FCak1qcnhtX1FCR04yVXk5M2NYUzFVSjZEYzNCUXFlR18tNDRHUENndVM5LVZOaVIwR3I0RlhFOXdhT3hrMTN6TUI0NnZmeGFIYTJHOXFVc3pEWnhMSmFxbFNEOUZqR3REdXQ0bS1sdHg2bHBDbndLRkdZX0JLbGlFbVNnMVotYm12bXZ1OWVSNkVrNXdUMWlz?oc=5",
-       "source": "Coinpedia"
+       "titre": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+       "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+       "source": "CNBC"
       },
       {
-       "titre": "Why is South Korea's KOSPI surging despite another US chip stock rout?",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFNoWGhoVlNXMW9JWUlPR08yMGhuYnZvU0JueVlQZUtibGJ0MHFGajdPNmdPdjZkTjM4c2RqSUdhci1wVGkyYms2VmdwaDhGRlRwdy0tMjl5eHc1NGFtTlZMZWN1UVh2ZzZKMHVqb1RZN3NfT20xR0cxRkJnNGlBSmgwaFFubDE3d2tFNzVSbHR1c3dYbG9SaHotelVYZDk1UFM3clFzTGQxb0k?oc=5",
-       "source": "Invezz"
-      }
-     ]
-    },
-    {
-     "titre": "Bourses du Golfe",
-     "resume": "Les tensions régionales pèsent sur les places du Golfe.",
-     "texte": "La plupart des Bourses du Golfe reculent, les tensions régionales menaçant le transport maritime et les efforts diplomatiques.",
-     "articles": [
-      {
-       "titre": "Gulf stocks fall as regional tensions threaten shipping and diplomatic efforts",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1FZUnlISHM5ZUpRei03SkdtNUQtdDYxYS1EYTF2NTlRX3pZa1UxdDdZS2lGUzlkbFJsM2VyZnNvMWpsT2M1WmNLLUF2bm1uZThKbDVmcEpZV1o1QkYxU0w0UWgxc2djUGNBclZ5aEtFRU1aUHdtdC1JV0NIaHdIckZPdGNvenVaY2JVbU15SnNlaDhGWjFWX2Rsd3RMdTRmc3I1c3VGdlVadmpiMmg3U0Nkay1zUi1ydzJDRzFqT2xCRm8?oc=5",
-       "source": "Profit by Pakistan Today"
-      },
-      {
-       "titre": "Most Gulf bourses retreat, with regional conflict in focus",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU84akVoM1V0NVJTa29Vc0lqYk5MUV9YMUs2X2F0dDhnbU81aHhockZWZ25UWjAtR1VOTy11bUd6RERDczJkLU9jYU1xaVJkLWltSll0aDd6TnJZNWdHcjlJUU5XcHM2RUJiQUhwdjBJVUZqTFlwcklycFE1RzFEUVJ4T1JzbXBPTXpIZXZIZ3hxRlZkWS1uNF9tSjh1Rnh2YV9BZ0wxaW8yUlhhX3dpWDRWTk1JM2lfVTJ3S1h5aDRZZ2xRRVVfTXAzbXA?oc=5",
+       "titre": "Gulf bourses end mixed as shipping risks, regional tensions weigh",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjh3cGhkd3IxaTB0Xzh6UXJaVGdJMDdLenRMY1cxUGxvc2QycTFNRFVkTGNiUm5FTlBNM2FqWVkyWUJPYXVPS2lmNy10dHJZWTkwaWhJS3M2SmJ5czVPY2hrMUdoc19URm5ydTQzLW9iVkd6bzh1eDczTjQxdVF0MU5TaWdOVUJYeHQwNXdSSFBKeEpEUFphbEplWkF4SEFIWXVLRWR5RWZKRG1oRXk2RDZ1M2pwZw?oc=5",
        "source": "Reuters"
       },
       {
-       "titre": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.00%",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2NQLXlWZEI2Znlad1NXNVlwRlFQV3VIcWlzenM2cFA1QnNKYl9CSDg1a0tEMFQwUV90MklMSGE4Wm1LYmhnTVVJdHNuQjJYU09LM0sxVk1DUXdTRlNJYURGYVhNVlFhUW5HT0xqS09rZDRCLTRtOXI3aEZtYTNldTEtREdTQnltZjNaMjhrVjJ5Wm5CMmNNcUlCS19Lc0xnTXRmdFlQSDBLeGNwMmV1VHV0WFpQNjhMV2RiT1VWeGU3RHQ1akE?oc=5",
+       "titre": "Mideast stocks-Gulf bourses end mixed as shipping risks, regional tensions weigh",
+       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOaDFRRkt4WlFGVHFqQURQcUN5MnJqdUh6Q2xzTDR4UzlYdmpBT1FHdGwxa1YzeUl1cG13LVQxYUJNYWNqSDRETDRndGhoNjExS2pnR1FNMlpXWk1jampsQ3B2ZzBXUzl3cjhWQURjeGJseWRNRVBuMmVRNXFKMl9tRHIxc2dvX0xNUG5MMEI5UUxjVHJuaG96S2RpcVFZaFlzYzk1Z29tTG5UUHE2Y3ZSbDcyX0hLWDQxME83VHZxTGNBc0JkYThFb1h5OXJ6UWdScGExZVpyUFRhVVlQSDdaLTBPaXAwY3NfRmhHTFpqU040a2pIbTdQZ0xxelAwOWlKY1BYR0lfUVQ3U29JenhxbzZ0Y1NXWlBRc3pFR1FGYVYwWWpoSU82aThjV1d3S0VUN1p6QXFjTQ?oc=5",
+       "source": "www.marketscreener.com"
+      },
+      {
+       "titre": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.52%",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeVF4R21ZRTBuRmJ0ZGVvdEhYNmNuUmVLTmlZZ0lSTkJDTVdrTk1aVlA3dGR4MmdSVE90MUl3TU9iR192Z3BxQUIxdFBSU2g5bzlnZHg0WUs5MXNSZHJHdENOakxmWnRSU1B1TjVhMUp2Ui1YWWFYdjJJa0tFZTRDRDNOVUpxT3l3SnNhbDViMDRXaTEtTjhyWnBzN2lMaWZacWtLS3c1Z2ozSEFHR0VlTHZOTTN5MWNNSUVfODRFMVNRQnBXa2c?oc=5",
        "source": "Investing.com"
       }
      ]
     },
     {
-     "titre": "Banques européennes",
-     "resume": "Santander condamné à indemniser Orcel, départ annoncé chez Commerzbank.",
-     "texte": "Santander devra verser plus de 41 millions d'euros à Andrea Orcel, la patronne de Commerzbank se dit prête à partir, et l'insurtech Acheel attire des offres de grands groupes bancaires.",
+     "titre": "Stellantis",
+     "resume": "L'action a perdu 70 % en 2026, l'usine de Rennes s'arrête.",
+     "texte": "Stellantis traverse une crise majeure et fermera son site de Rennes en février face au recul de ses ventes ; Nissan et Toyota discuteraient d'un partenariat dans l'hybride.",
      "articles": [
       {
-       "titre": "Pour son recrutement annulé, Santander devra verser plus de 41 millions à Andrea Orcel",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/pour-son-recrutement-annule-santander-devra-verser-41-millions-a-andrea-orcel-2269196",
+       "titre": "Stellantis, au point mort",
+       "url": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/stellantis-au-point-mort-2269347",
        "source": "Les Echos"
       },
       {
-       "titre": "Commerzbank : la « Jeanne d'Arc allemande » tire sa révérence",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/commerzbank-la-jeanne-darc-allemande-tire-sa-reverence-2269203",
-       "source": "Les Echos"
+       "titre": "Le constructeur automobile Stellantis, confronté à une chute de ses ventes, va fermer son site de Rennes pendant tout le mois de février",
+       "url": "https://www.bfmtv.com/economie/entreprises/industries/le-constructeur-automobile-stellantis-confronte-a-une-chute-de-ses-ventes-va-fermer-son-site-de-rennes-pendant-tout-le-mois-de-fevrier_AD-202612230058.html",
+       "source": "BFM Business"
       },
       {
-       "titre": "La vente d'Acheel se précise avec le dépôt de plusieurs offres",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/la-vente-dacheel-se-precise-avec-le-depot-de-plusieurs-offres-2269069",
-       "source": "Les Echos"
+       "titre": "Deux géants japonais de l'automobile, rivaux historiques, envisagent une coopération: Nissan et Toyota discuteraient d'un partenariat autour des moteurs hybrides",
+       "url": "https://www.bfmtv.com/economie/entreprises/deux-geants-japonais-de-l-automobile-rivaux-historiques-envisagent-une-cooperation-nissan-et-toyota-discuteraient-d-un-partenariat-autour-des-moteurs-hybrides_AD-202612240052.html",
+       "source": "BFM Business"
       }
      ]
     },
     {
-     "titre": "Dette française",
-     "resume": "Emprunt record de 340 milliards d'euros prévu en 2027.",
-     "texte": "La France empruntera 340 milliards d'euros en 2027, un record, sur fond de déficit élevé et de flambée des taux ; Canal+ relève ses tarifs après le passage de la TVA à 20 %.",
+     "titre": "Luxe et Chine",
+     "resume": "Louis Vuitton recule en Chine, le luxe inquiète à Paris.",
+     "texte": "Les ventes de Louis Vuitton chutent en Chine, ce qui met LVMH sous pression, et le luxe a inquiété la Bourse de Paris malgré la hausse du CAC 40.",
      "articles": [
       {
-       "titre": "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
-       "url": "https://www.liberation.fr/economie/dette-la-france-empruntera-340-milliards-deuros-en-2027-un-record-20261222_C33TRDYHM5EZVOSVLDSEPMEG6M/",
-       "source": "Libération Économie"
+       "titre": "Louis Vuitton Faces Sales Drop in China",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
+       "source": "Bloomberg Markets"
       },
       {
-       "titre": "Canal+ : augmentation des tarifs en vue pour les abonnés après le passage de la TVA à 20 %",
-       "url": "https://www.liberation.fr/economie/medias/canal-augmentation-des-tarifs-en-vue-pour-les-abonnes-apres-le-passage-de-la-tva-a-20-20261222_BNQ4WOITCZHGTJBF3IYBQXHZEY/",
-       "source": "Libération Économie"
+       "titre": "Belle hausse du CAC 40, le luxe inquiète : le journal de la bourse du mercredi 23 décembre 2026",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlpaSHB6c3JDdmE1cTdJOFV6MUNsemppRXNFYktRNjBqa1JhZGVON3pDaXU1RzJuUFRMYjV0NlJkMzFoamQ3MlZuMXpzMFo5a1JCRHpUTFRsRkMtTHROTEYzSlRwZnhFcWFVX1VKYTJIa096b0cycElfVFg3ZGQ0RU1ILVJ3SWswQklrQWg0R1hKdktEdVlFZXhyR0RPTUYtc0wyaVJ3Q2RTYVJ6SVhVM09LVllMREV2dmVhQ3Y4LUJaNWZGSUVPdG5qUkhuVzBxS1pTWHJxakg?oc=5",
+       "source": "MoneyVox"
       }
      ]
     }
@@ -300,74 +318,69 @@
    "mouvements": {}
   },
   "science": {
-   "titre": "Une IA d'OpenAI résout un troisième problème du millénaire cette année, tandis que les découvertes s'enchaînent de la Lune aux trous noirs.",
+   "titre": "Le télescope James Webb et un bois transparent aussi résistant que l'aluminium dominent l'actualité scientifique.",
    "points": [
     {
-     "texte": "L'équipe d'OpenAI a confirmé la conjecture de Birch et Swinnerton-Dyer, liée aux courbes elliptiques, avec une preuve de près de 900 pages : c'est le troisième problème du millénaire résolu par l'IA cette année.",
+     "texte": "Le télescope James Webb a découvert le « Little Red Dot » le plus lointain jamais observé, datant de 400 à 500 millions d'années après le Big Bang, qui pourrait représenter un stade précoce des trous noirs géants. Une autre étude contredit l'idée que les planètes géantes empêchent la formation de mondes plus petits dans le même système.",
      "articles": [
       {
-       "titre": "AI claims another Millennium Prize Problem – the third this year",
-       "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "A long-standing myth about giant planets may finally be proved wrong",
+       "url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
       }
      ]
     },
     {
-     "texte": "Des échantillons lunaires d'Apollo 17, scellés depuis 1972, révèlent une signature soufrée inconnue sur Terre, qui pourrait témoigner d'une ancienne atmosphère de la Lune. L'analyse de près de 100 000 quasars suggère que des trous noirs supermassifs peuvent être éjectés du centre de leur galaxie après des collisions.",
+     "texte": "Des chercheurs suédois ont transformé du bois léger en un matériau solide, transparent et flexible, dont le rapport résistance/poids rivalise avec celui de l'aluminium.",
      "articles": [
       {
-       "titre": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-       "source": "ScienceDaily"
-      },
-      {
-       "titre": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-       "source": "ScienceDaily"
-      }
-     ]
-    },
-    {
-     "texte": "Une étude portant sur des centaines d'espèces de mammifères, dont le koala, remet en cause l'idée que les pupilles verticales servent à chasser la nuit. Une modélisation montre que l'intérieur de l'utérus serait aussi lumineux qu'un clair de lune, et des composés issus d'ascidies ont amélioré la mémoire de souris âgées.",
-     "articles": [
-      {
-       "titre": "How koalas are forcing us to rethink why some animals have cat-like pupils",
-       "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      },
-      {
-       "titre": "The inside of the human womb may be as bright as moonlight",
-       "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
-      },
-      {
-       "titre": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+       "titre": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
        "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "De nouvelles architectures d'ordinateurs quantiques entrent dans la course à l'utilité. Les centres de données sont soumis à des limites de bruit mesurées dans une bande de fréquences qui ne capte pas leur bourdonnement le plus gênant.",
+     "texte": "Certains gènes gardent la « mémoire » d'une sollicitation passée et réagissent plus vite ensuite, par exemple face à une chaleur extrême. Des chercheurs japonais ont testé un extrait de feuilles de fraisier, riches en polyphénols, comme piste préventive et thérapeutique contre Parkinson.",
      "articles": [
       {
-       "titre": "A flurry of new quantum computer designs has entered the race to usefulness",
-       "url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "Some genes have memories – and we are learning how to manipulate them",
+       "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
       },
       {
-       "titre": "Data centre regulations fail to capture the most annoying hum",
-       "url": "https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-       "source": "New Scientist"
+       "titre": "Les feuilles du fraisier ? Une piste préventive et thérapeutique pour contrer Parkinson",
+       "url": "https://www.futura-sciences.com/sante/actualites/parkinson-feuilles-fraisier-piste-preventive-therapeutique-contrer-parkinson-140182/#xtor%3DRSS-8",
+       "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Près de Stockholm, un homme qui cherchait des vers pour la pêche a déterré un chaudron de cuivre contenant jusqu'à 20 000 pièces d'argent du XIIe siècle.",
+     "texte": "Quanta Magazine revient sur une année où les mathématiques ont été bousculées par un afflux de démonstrations obtenues grâce à l'IA.",
      "articles": [
       {
-       "titre": "Il cherchait des vers pour la pêche près de Stockholm : il déterre un chaudron de cuivre contenant jusqu'à 20 000 pièces d'argent du XIIe siècle",
-       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-il-cherchait-vers-peche-pres-stockholm-il-deterre-chaudron-cuivre-contenant-jusqua-20-000-pieces-argent-xiie-siecle-prf21-140082/#xtor%3DRSS-8",
+       "titre": "The Year Mathematics Changed Forever",
+       "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+       "source": "Quanta Magazine"
+      }
+     ]
+    },
+    {
+     "texte": "Le retour d'un éléphanteau orphelin dans sa famille met en lumière l'intelligence et les liens familiaux des éléphants d'Afrique ; en France, des arbres millénaires accrochés aux falaises intriguent les chercheurs par leur longévité.",
+     "articles": [
+      {
+       "titre": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "En France, des arbres millénaires poussent à flanc de falaise : le secret de leur longévité intrigue les chercheurs",
+       "url": "https://www.futura-sciences.com/planete/actualites/arbre-france-arbres-millenaires-poussent-flanc-falaise-secret-leur-longevite-intrigue-chercheurs-139723/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
@@ -375,144 +388,174 @@
    ]
   },
   "spatial": {
-   "titre": "SpaceX réussit le premier double rattrapage de Starship, pendant que la NASA se mobilise pour réparer la Station spatiale internationale.",
+   "titre": "Une panne du système de refroidissement de l'ISS et la première fusée entièrement récupérable de SpaceX font l'actualité spatiale.",
    "points": [
     {
-     "texte": "SpaceX a rattrapé mardi l'étage supérieur de Starship au terme d'un vol orbital d'une journée, un peu plus de 22 heures après avoir récupéré le propulseur Super Heavy : une première historique.",
+     "texte": "Une pompe à ammoniac de l'un des deux principaux circuits de refroidissement de la Station spatiale internationale est tombée en panne lundi, obligeant à couper des équipements ; la NASA a ordonné des sorties extravéhiculaires d'urgence pour la remplacer.",
      "articles": [
       {
-       "titre": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-       "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+       "titre": "NASA orders emergency spacewalks to replace space station cooling system pump",
+       "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
        "source": "Spaceflight Now"
       }
      ]
     },
     {
-     "texte": "La Station spatiale internationale a perdu lundi l'une de ses deux boucles de refroidissement. La NASA prépare une série de sorties extravéhiculaires pour rétablir le système et remplacer un module de pompe.",
+     "texte": "SpaceX a récupéré tous les étages d'une fusée de classe orbitale, une première selon NASASpaceflight.",
      "articles": [
       {
-       "titre": "International Space Station down to one coolant loop after failure",
-       "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+       "titre": "Humanity now has its first Fully Recoverable Rocket",
+       "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
        "source": "NASASpaceflight"
+      }
+     ]
+    },
+    {
+     "texte": "Avec plus de 5 253 jours d'activité, le rover Curiosity devient le plus ancien rover en service sur Mars et prévoit de grimper encore plus haut sur sa montagne.",
+     "articles": [
+      {
+       "titre": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+       "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+       "source": "Space.com"
       },
       {
-       "titre": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+       "titre": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
        "source": "NASA"
       }
      ]
     },
     {
-     "texte": "Pour Artemis III, la fusée SLS est acheminée vers le pas de tir 39B du Kennedy Space Center pour un test de remplissage. La NASA a aussi consulté le légendaire directeur de vol d'Apollo, Gene Kranz, sur le contrôle des opérations de sa future base lunaire.",
+     "texte": "Le projet MoonFall de drones volants vers le pôle Sud de la Lune, inspiré de l'hélicoptère Ingenuity, avance au JPL ; l'avion supersonique silencieux X-59 de la NASA a effectué son 50e vol le 15 décembre.",
      "articles": [
       {
-       "titre": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+       "titre": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+       "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
        "source": "NASA"
       },
       {
-       "titre": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
-       "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+       "titre": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
+       "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
        "source": "Space.com"
       }
      ]
     },
     {
-     "texte": "En Europe, la start-up turinoise Space Industries a ouvert en octobre une usine de 20 millions d'euros, et Airbus Netherlands a achevé la première aile solaire Sparkwing destinée à l'orbite géostationnaire, pour le HummingSat de SWISSto12.",
+     "texte": "Les scientifiques ont détecté 100 nouveaux signaux d'ondes gravitationnelles qui renseignent sur les trous noirs.",
      "articles": [
       {
-       "titre": "Italian startup Space Industries maps growth plans for new factory",
-       "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-       "source": "SpaceNews"
-      },
-      {
-       "titre": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-       "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-       "source": "SpaceNews"
+       "titre": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+       "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+       "source": "Space.com"
       }
      ]
     }
    ]
   },
   "hotellerie": {
-   "titre": "Les transactions et refinancements d'hôtels s'enchaînent en fin d'année, de Londres à Berlin en passant par New York.",
+   "titre": "IHG s'offre Plum Guide pour entrer dans la location de luxe, au cœur d'une vague de transactions hôtelières.",
    "points": [
     {
-     "texte": "Larry Ellison cède sa marque d'hôtels de bien-être axée sur la longévité à Montage. Eurostars rachète le Regent Berlin, qui rouvrira fin 2027, et le Leicester Marriott change de mains ; à Jamestown, les prêteurs ont passé des millions en pertes pour conclure la vente d'un hôtel.",
+     "texte": "IHG rachète Plum Guide et ses 35 000 maisons et villas de luxe, pour étendre son programme de fidélité aux locations de vacances haut de gamme ; selon Skift, l'opération a pesé sur les investisseurs en capital-risque mais s'appuie sur les 160 millions de membres fidélité d'IHG et son partenariat avec Chase.",
      "articles": [
       {
-       "titre": "Larry Ellison Sells Longevity Wellness Hotel Brand to Montage",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN283emlSWnBoWWU0YUQtWEZmekpLd0w1QzBsdWQwNHhhQng1OXlCT0RLcE84SmlScDE4NG9GajE0Sm9lWjhlQUVULWZEdENYN01BM3V0RXlOc2FIZ180UFJiMHFINGJoR3ZyajJGOE1zMTNrZm42dzNQOXJkdkJsbjhzVGc1QlpWTURBSXpncktyV1Qxa2tweUJxYUwzZU5zcGFWVkx5enlQS0JFRzc0Unl3?oc=5",
-       "source": "Bloomberg.com"
+       "titre": "IHG Buys Plum Guide to Take Its Loyalty Program Into Luxury Vacation Rentals",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1M4S0dycnhJR2p3UWNyeGk5d3JaTTNFX1RhOTlyNjIxWEQxTGdMUTRhbWhaREdWYmdDQkFqNzNSQURIQTd1YXBfZGZMSTQxQ2liLUFwVHF1RlFNN0xNUGFzMTloelV6UktONEZhOHk0TlV4ZU1aaWNCSmdDSGJ1UnZjVGNiUmFPSHdGaXFRc3lNeWNzUnAtLTdYZmowOV9aTUFwMmx3NjhKdw?oc=5",
+       "source": "Skift"
       },
       {
-       "titre": "Regent Berlin : Eurostars rachète l'hôtel, retour fin 2027",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWV3MkJwY1lUeXp4NGJjZDFYWF9ydUR5am9JTWJEb1pzZHZINmNYUjdKcWJXUXRJTENPUzlfR3E0SU9hQzNCUTZaaDYycHRzcDdoWkNFemlDTDlGenlFeUpsR2RCZnYwVnR3ejI1RWdiaFJsUFNvcEl6cEloaUswQ1Rn?oc=5",
+       "titre": "Inside IHG’s Plum Guide Deal: Investor Markdowns and a Luxury Bet on Chase",
+       "url": "https://skift.com/2026/12/23/inside-ihgs-plum-guide-deal-investor-markdowns-and-a-luxury-bet-on-chase/",
+       "source": "Skift"
+      },
+      {
+       "titre": "35 000 maisons de luxe du lac de Côme aux Cotswolds : le groupe IHG (InterContinental) rachète Plum Guide",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByX19FQTZDYjlpTFFDY1FISlkyV0lId2ZMWTdGN1FPMHBXV1pSM1E4bWhCbk1lX0FYX19aREI5UVNhUTFidkZfTVpqalJYdVZjWjFDbHJYYkdQTXFZYkRDT2JuVThtM1ZkSjQ4R05aejVfSnp6M2tLZ1RXSQ?oc=5",
+       "source": "La Revue des Hôtels"
+      },
+      {
+       "titre": "Royaume-Uni | IHG acquiert Plum Guide et entre sur le marché des locations de luxe",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX1FYX3NabGpPcEpCZE0zUWdxLUFBbzhteXR5UDV5R2V2ZnZ6NGxud2Uwa2RQcHFKcUttREgxV2NITmM3c0ZsRlNjT3JDWE1IUHlqTUwyNXFZYkpQWmxRNWtoMjdUQURPanVvanRqQWVyb0s2SUI0ZS1WdndFeEFWY0ZsNA?oc=5",
        "source": "La Tribune de l'Hôtellerie"
-      },
-      {
-       "titre": "Leicester Marriott hotel sold in major investment deal",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmhfTGlhbGpRT09MWkNxUHpTemxXTVMybFZOMVBMUlpTSjVKRkhQWTEtX2psX1JzbUZRck5aaFlzbTNSemp6dUlrcm1RYm95VVVqazk0U0tBRzVrS0UwVUtMdktXbEp5cFBvOEY3ZUtTUmVWbF9UeUZrTnZqVDdKbklNbkIyS3BrRGFudWJzZzA?oc=5",
-       "source": "Place Midlands"
-      },
-      {
-       "titre": "Lenders write off millions to close sale of Jamestown hotel - Buffalo Business First",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2Y2Y1lOWmtUTldVbWR1akQ1TXRwTUZNckJ4OHlfcnhKS0hLeEFJaW5LYThwM01hZnpCQXBORmhxeURhQThROGlYMzdVck9lSTlvRG5JT0VjUWVJUUJNVVJSVGtEMGhGZ09pSVFwU1M3QWNWOFVGR1RkZHZ3OEZmZGxWbzQxaER0YWFULVRBaVpkbTRFaW1uR3Jyc3Q1dkprTENkQnY2SQ?oc=5",
-       "source": "The Business Journals"
       }
      ]
     },
     {
-     "texte": "Cheyne et Fattal refinancent quatre hôtels londoniens pour 517 millions de livres, et Gencom obtient un refinancement de 275 millions de dollars pour un hôtel de Billionaires' Row à New York.",
+     "texte": "Le fonds TPG rachète trois hôtels près de Disneyland Paris totalisant 1 185 chambres ; Accentro cède le Holiday Inn de Berlin à Art-Invest et Extendam vend le Mercure Paris Alésia, 4 étoiles de 91 chambres.",
      "articles": [
       {
-       "titre": "Cheyne et Fattal refinancent quatre hôtels londoniens pour 517 M£",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaXNoZ1h2aFZkXzFXUlhjaHM1Z0J6QmFBYUNWckFSaVhfMVNXOFg3ZnhqOURGMnZ0eXczWkJ1cmRvR3RfaEZxa3pfN0hDczVycWFncG5ZODZJbGJoc1ZVUTdBNkhMQkQ5dGQzV29VYUlwdlM3YVRGaTBiblFBOHdBdExRM0dDcWV4VWVUcFJZS3EzZnViOFRURHZyTTV1Vlo2ZlVHLWtEN05Xa3p0bk94SkhYbG5lV2s1YVluNm51b0VVUHZ1S0dhWXJRanBTQUhRRHRySVF0UHhvaENJenVoRktVUWRNc0NJZFE?oc=5",
-       "source": "Business Immo"
+       "titre": "Un château, un bateau pirate, 1 185 chambres : le fonds TPG rachète trois hôtels près de Disneyland Paris",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOejRkanA5UkFaVmhsU2JZcXpMYWhjVmx6OGw2cVJFVDNrdjEtTG0ycnd6TGR6eXQ3aDVSYTdFLU9RMW1obnFzZGR6ekVJMERfX3E5bG5maVRVdHFEWjBLSzdKZjVScWFraTlKNmdrbXRWQXROU19qNktrcE5xSGZVU2gzMVZyRDVmbDBFY1A5Z08yd2lnOC1leDl5UXk?oc=5",
+       "source": "La Revue des Hôtels"
       },
       {
-       "titre": "Gencom Secures $275M Refinancing for Billionaires’ Row Hotel",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNczE3SVJLNXRnYnZEZzZUdHZ5MkI1bTJObEUyMHFNdjVuRXVXX1VmYTdWVWdnWjRMQ3hGWThOY01ocFU4YURsQUJwYnJtWWZtWGdIcUNHYU9tTVlRNHhPQVl2LWdxRHBtR2phZ2xVNlNmUGpKaFpvNlJvRjJlUWNjelVfbVhveTVXYlBDdi1DWTl1Z2dqNkE?oc=5",
-       "source": "Commercial Observer"
+       "titre": "News | Accentro sells Berlin Holiday Inn to German investor Art-Invest",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMi1yZU02anZKYXdKRU5Zb2lyRG9uOFNOZWR5bDkwUXJJLTBRWTduQmo0WWowTkU3Vm9uNmhacThJX3ktcUJRR3VyaUVwME9PMmtNZnR0Q1B2TENOd3NJaWtOM3IzQnV6cGxxdmQ4bUZORFhPZm1WWjJIeTlNb1h5eS1rNllJQllVMS1wbmwxbUlhU1ZnZDNNYWVMeVl2RjlEV3k3X2FFUQ?oc=5",
+       "source": "CoStar"
+      },
+      {
+       "titre": "France | EXTENDAM cède le Mercure Paris Alésia, hôtel 4 étoiles de 91 chambres",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OTmJ5Zjh0MG5JSDZkbVhFeW41ZUFHaXJxaC00VVA4NFZJZExUOVlrTGw3dEZkVkdIenBmQUJ3OC15M1M4UGJhenZGZWEyVzhNNzFtYXVHbjBESXAyT0poYnRqRHFNY1JtUTNQdjRidlBKV19kOExUZnoyaUtyZw?oc=5",
+       "source": "La Tribune de l'Hôtellerie"
       }
      ]
     },
     {
-     "texte": "Selon l'AAA, 121,46 millions d'Américains devraient voyager pendant les fêtes de fin d'année, un chiffre qui se stabilise après deux années record. D'après PwC, les investisseurs de l'hôtellerie chercheront en 2027 à capter une plus grande part du voyage, au-delà de l'hébergement.",
+     "texte": "Larry Ellison vend la marque de bien-être Sensei à Montage, réduite à un seul resort ; en Inde, Chalet Hotels acquiert le Six Senses Vana pour 479 crores de roupies.",
      "articles": [
       {
-       "titre": "121.46M Americans expected to travel over year-end holiday period: AAA",
-       "url": "https://www.hoteldive.com/news/aaa-holiday-travel-forecast-2026/886544/",
-       "source": "Hotel Dive"
-      },
-      {
-       "titre": "Hospitality dealmakers look beyond lodging in 2027",
-       "url": "https://www.hoteldive.com/news/hospitality-dealmaker-trends-2027/886512/",
-       "source": "Hotel Dive"
-      }
-     ]
-    },
-    {
-     "texte": "Côté distribution, Skift souligne que les nuitées vendues ne suffisent plus à mesurer la dynamique des agences de voyage en ligne, un phénomène que l'IA agentique pourrait accélérer. Le capital-investissement mise sur les intermédiaires qui réservent plus de 60 % des croisières.",
-     "articles": [
-      {
-       "titre": "The Trouble With Room Nights as a Measure of OTA Momentum",
-       "url": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
+       "titre": "Larry Ellison to Sell Sensei to Montage as the Longevity Brand Shrinks to One Resort",
+       "url": "https://skift.com/2026/12/23/larry-ellison-to-sell-sensei-to-montage-as-the-longevity-brand-shrinks-to-one-resort/",
        "source": "Skift"
       },
       {
-       "titre": "Private Equity’s Latest Cruise Deal Shows Investors Want the Demand Without the Ships",
-       "url": "https://skift.com/2026/12/22/private-equity-investment-cruise-planners/",
-       "source": "Skift"
+       "titre": "Oracle billionaire Larry Ellison sells his longevity hotel brand Sensei to Montage",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VwZE96N0pvZUJiSDRVZEZzckgyNVQ5V2ZQVEV1OXotOFMyUnlsU0txbEg1aTkzdE9YaXRxVkRxZzlCRVFKNTBVcjQ3S1AtRHN4SjhMWVE5LUhyUmdycThaTERkaEd5MU45Z3I1R3lMRTN6dXd4UDRCLWNIVm9ZQ0tZd1hVVE9tdlVKR3ROZklIVG1ReUFaRmxUdjhpX1liMlpnNDh4ZXhsVVFoU2U0NWVYOUhIR193N3YxM0VNV0w3dVpM?oc=5",
+       "source": "Billionaires.Africa"
+      },
+      {
+       "titre": "Chalet Hotels Acquires Six Senses Vana for Rs 479 Cr",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU19xOF9ER0dQQ1VMb2pMR1dIVVhraDB6UDhsSFBnMUlQOU14X3E5UFJ3ckpIc1BENXhuTVd4RlBIV2p4ejBqdU00VFhQTEVlV21jUTZGaGFmV1IxX1g3Qy1jeVRRTWh1b3NHZEYtckdRLVlLTGNoTHF0ODhXbjB3X1B4WkZzZGtwTEpvVkR1b2otelpoWExET2pGQU5jbm1SSldURGxMUdIBrAFBVV95cUxOeU82UkJYTzRCYVFfeGRaZEFKMzYzZV9MaW1pSDZTV24tWFo4eEU2QVRmNDROb0xjZGZ5NkZyVFh6WVlHYTBJdmdodDkwLVhzTC1VZUtwT1dzandBd0xNdGxiYjhLUXlEWkFrNWNKSlJadWEtSjRmdDhoQUwzZmFPMFhnTEx6cTY4MFNwbUV5ZTUwWUQ2Tk5oZVBVU1RZeXdxMU8zVWR5Ykw0Mk1U?oc=5",
+       "source": "Rediff Money"
       }
      ]
     },
     {
-     "texte": "Au Mont-Saint-Michel, le groupe La Mère Poulard devient Annette & Victor et réunit ses 25 établissements sous une même bannière, un an après la vente de sa biscuiterie.",
+     "texte": "À Hong Kong, China Resources Long Land achète deux hôtels à Kwai Chung pour 439 millions de dollars HK afin de les convertir en logements étudiants ; aux États-Unis, un Hampton Inn de Lakeland (Floride) est vendu 10 millions de dollars et un Staybridge Suites de Naples change de mains.",
      "articles": [
       {
-       "titre": "Au Mont Saint-Michel, le Groupe La Mère Poulard devient Annette & Victor et mise tout sur l’hospitalité",
-       "url": "https://hospitality-on.com/fr/developpement/au-mont-saint-michel-le-groupe-la-mere-poulard-devient-annette-victor-et-mise-tout",
+       "titre": "CR Longdation buys two Kwai Chung hotels for $439m to convert into student housing",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTkZhNmQteHBTcnczTWdZTzJLNVBqcm1OLTJIY2hfWDhKVElhdWV6LW1aV0U0Wkk3R0pUaVIxMXF5a25BRWRDb3B1VjNOV2JuZU13OGxGc3NnZGhaM2FsWm4tdC1MWjJoaGJDLXhrVDRxUTJURkdHVTJ2UFpqYk53WFpFZjlocDdaSUhpa1dxMnlYMVBfbTBtXzlWX0hpTk83Z1hFdTBfbXdLd2VGUXhsaVdEU283Nk5VTWdIRUpTaExBdWRHNTdUbzBDekZnM0JrSEE?oc=5",
+       "source": "The Standard (HK)"
+      },
+      {
+       "titre": "News | Hampton Inn hotel in Lakeland, Florida, sells for $10 million",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUXdfYUVXLXpHN3pGaHk0elBMN3VnWnhSUmREc0FHR2Y1cXhWZDE0b08wcDl6U1pzQWVZWkFKOUp1d25veS1yS3oxc0Y2WVU4Z005ekJGX25hMGdxclg1TkFoQzR6MHBRNktHS05QeU14RmFzTHRPU2lBX2x6ZzVraHZnSFk4anREa2FVVVFEYUFRWGtJNVhOeUwyVjV3MGc?oc=5",
+       "source": "CoStar"
+      },
+      {
+       "titre": "News | Private investor acquires Staybridge Suites hotel in Naples",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDduSGhBMEQ5NklxS1RwRVhDSHBTRDdwLW5jNGR4NVpzZy1vSlFMR3dPU1dRSHpBV0RLWXpRM2h5UjRLaGlPeDdBS21zaWVwTTgxLXF2M3BaMHpBZTAwV2FSMUg5cmdFZGhPM3pZS29YaWtuNlQ2clVUR0oxaGc3QTJ4N0JWV2lyRThaTURqaXg0ZjF0ZlBJM2FjTjJtX3lQY3c?oc=5",
+       "source": "CoStar"
+      }
+     ]
+    },
+    {
+     "texte": "Le WTTC prévoit une hausse de 11,2 % des voyages d'affaires internationaux en 2027 ; Qantas suspend sept mois ses vols vers l'Inde malgré une demande en hausse, et Hospitality ON recense 1 074 mouvements du parc hôtelier en France et en Europe en 2026.",
+     "articles": [
+      {
+       "titre": "International business travel to grow 11.2% in 2027: report",
+       "url": "https://www.hoteldive.com/news/international-business-travel-growth-forecast-2027/886642/",
+       "source": "Hotel Dive"
+      },
+      {
+       "titre": "Why Is Qantas Cutting India Flights When Demand Is Rising?",
+       "url": "https://skift.com/2026/12/23/why-is-qantas-cutting-india-flights-when-demand-is-rising/",
+       "source": "Skift"
+      },
+      {
+       "titre": "Suivre les mouvements du parc hôtelier en France et en Europe : 1 074 adresses en 2026",
+       "url": "https://hospitality-on.com/fr/hotellerie/suivre-les-mouvements-du-parc-hotelier-en-france-et-en-europe-1-074-adresses-en-2026",
        "source": "Hospitality ON"
       }
      ]
