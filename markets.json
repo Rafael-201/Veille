@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:13:03Z",
+ "generated_at": "2026-12-24T06:17:34Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -59,7 +59,7 @@
    "change_pct": 1.11,
    "month_pct": 2.75,
    "date": "2026-12-23",
-   "currency": null
+   "currency": "EUR"
   },
   {
    "symbol": "^FCHI",
@@ -105,9 +105,9 @@
    "symbol": "^N225",
    "name": "Nikkei 225",
    "region": "asie",
-   "last": 60714.72,
-   "change_pct": 0.86,
-   "month_pct": 3.53,
+   "last": 60629.91,
+   "change_pct": 0.72,
+   "month_pct": 3.39,
    "date": "2026-12-24",
    "currency": "JPY"
   },
@@ -125,9 +125,9 @@
    "symbol": "000001.SS",
    "name": "Shanghai Composite",
    "region": "asie",
-   "last": 3577.64,
-   "change_pct": -0.03,
-   "month_pct": 0.82,
+   "last": 3575.52,
+   "change_pct": -0.09,
+   "month_pct": 0.77,
    "date": "2026-12-24",
    "currency": "CNY"
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:13:02Z",
+ "generated_at": "2026-12-24T06:17:34Z",
  "sources": [
   {
    "name": "CNBC",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 1
+   "archived": 2
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 10
   },
   {
    "name": "Marchés · Europe",
@@ -396,9 +396,9 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28JSE+OR+%22Nigerian+stocks%22+OR+EGX30+OR+%22African+markets%22+OR+%22South+African+rand%22%29+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 11
   }
  ]
