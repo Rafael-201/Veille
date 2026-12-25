@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:11:19Z",
+ "generated_at": "2026-12-25T06:20:15Z",
  "groupes": [
   {
    "id": "banques",
@@ -86,7 +86,7 @@
      ],
      "direct": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
      "source": "Banque centrale européenne",
-     "stale": false
+     "stale": true
     },
     {
      "id": "fed",
@@ -1693,10 +1693,10 @@
      "id": "btc",
      "nom": "Bitcoin",
      "detail": "$, cotation en continu",
-     "valeur": 49749.44,
+     "valeur": 49745.61,
      "date": "2026-12-25",
      "freq": "quotidien",
-     "var": 5.85,
+     "var": 5.84,
      "var_type": "pct",
      "unite": "$",
      "dec": 0,
@@ -1766,7 +1766,7 @@
       44984.32,
       47983.52,
       46998.79,
-      49749.44
+      49745.61
      ],
      "direct": "https://www.tradingview.com/symbols/BTCUSD/",
      "source": "Yahoo Finance",
@@ -2660,6 +2660,10 @@
  ],
  "erreurs": [
   {
+   "id": "bce",
+   "erreur": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR&cosd=2021-12-21 : The read operation timed out"
+  },
+  {
    "id": "bcrp",
    "erreur": "Expecting value: line 1 column 1 (char 0)"
   },
@@ -2677,40 +2681,40 @@
   }
  ],
  "durees": {
-  "spx": 0.2,
-  "fed": 0.4,
+  "spx": 0.1,
+  "fed": 0.2,
+  "ndx": 0.5,
+  "ust10": 0.5,
   "boe": 0.8,
-  "ndx": 0.8,
-  "bund": 1.2,
-  "ust10": 0.9,
+  "btp": 0.4,
   "us2s10": 0.0,
-  "btp": 0.5,
-  "sx5e": 0.6,
-  "infl_us": 0.3,
-  "infl_ea": 0.4,
-  "btp_bund": 0.8,
-  "oat": 0.4,
-  "smi": 0.6,
-  "infl_fr": 0.4,
-  "chomage_fr": 0.4,
-  "oat_bund": 0.8,
-  "vix": 0.6,
-  "bcrp": 0.7,
-  "usdpen": 0.6,
-  "pe10": 0.8,
-  "infl_pe": 0.4,
-  "eurusd": 0.7,
-  "eurchf": 0.7,
-  "bns": 4.5,
-  "usdjpy": 0.6,
-  "brent": 0.7,
-  "ttf": 0.7,
-  "or": 0.6,
-  "cuivre": 0.7,
-  "btc": 0.7,
-  "cac": 0.7,
-  "bvl": 0.7,
-  "bce": 29.9
+  "sx5e": 0.5,
+  "bund": 1.1,
+  "infl_us": 0.2,
+  "btp_bund": 0.6,
+  "infl_ea": 0.3,
+  "smi": 0.5,
+  "oat": 0.3,
+  "infl_fr": 0.3,
+  "chomage_fr": 0.3,
+  "oat_bund": 0.6,
+  "vix": 0.5,
+  "bcrp": 0.6,
+  "usdpen": 0.3,
+  "pe10": 0.4,
+  "infl_pe": 0.3,
+  "eurusd": 0.5,
+  "eurchf": 0.5,
+  "usdjpy": 0.5,
+  "bns": 3.8,
+  "brent": 0.5,
+  "ttf": 0.5,
+  "or": 0.5,
+  "cuivre": 0.5,
+  "btc": 0.5,
+  "cac": 0.5,
+  "bvl": 0.5,
+  "bce": 158.5
  },
- "duree_totale": 63
+ "duree_totale": 185
 }
