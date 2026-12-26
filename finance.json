@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:20:15Z",
+ "generated_at": "2026-12-26T06:00:04Z",
  "groupes": [
   {
    "id": "banques",
@@ -10,7 +10,7 @@
      "nom": "BCE",
      "detail": "Taux de la facilité de dépôt",
      "valeur": 2.75,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "freq": "quotidien",
      "var": 0.0,
      "var_type": "pb",
@@ -79,14 +79,14 @@
       2.5,
       2.5,
       2.5,
-      2.5,
+      2.75,
       2.75,
       2.75,
       2.75
      ],
      "direct": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
      "source": "Banque centrale européenne",
-     "stale": true
+     "stale": false
     },
     {
      "id": "fed",
@@ -336,7 +336,7 @@
      ],
      "direct": "https://www.snb.ch/fr/the-snb/mandates-goals/monetary-policy/decisions",
      "source": "Banque nationale suisse",
-     "stale": false
+     "stale": true
     }
    ]
   },
@@ -1693,15 +1693,14 @@
      "id": "btc",
      "nom": "Bitcoin",
      "detail": "$, cotation en continu",
-     "valeur": 49745.61,
-     "date": "2026-12-25",
+     "valeur": 48970.98,
+     "date": "2026-12-26",
      "freq": "quotidien",
-     "var": 5.84,
+     "var": -0.44,
      "var_type": "pct",
      "unite": "$",
      "dec": 0,
      "spark": [
-      82941.0,
       84011.97,
       81311.89,
       81074.19,
@@ -1766,7 +1765,8 @@
       44984.32,
       47983.52,
       46998.79,
-      49745.61
+      49187.5,
+      48970.98
      ],
      "direct": "https://www.tradingview.com/symbols/BTCUSD/",
      "source": "Yahoo Finance",
@@ -2121,7 +2121,7 @@
      "nom": "BCRP",
      "detail": "Taux de référence de la banque centrale",
      "valeur": 4.5,
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "freq": "quotidien",
      "var": 0.0,
      "var_type": "pb",
@@ -2166,7 +2166,7 @@
       4.25,
       4.25,
       4.25,
-      4.25,
+      4.5,
       4.5,
       4.5,
       4.5,
@@ -2197,23 +2197,20 @@
      ],
      "direct": "https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/resultados/PD12301MD/html",
      "source": "Banco Central de Reserva del Perú",
-     "stale": true
+     "stale": false
     },
     {
      "id": "pe10",
      "nom": "Bono 10 ans",
      "detail": "Obligation d'État en soles",
-     "valeur": 6.9015,
-     "date": "2026-12-18",
+     "valeur": 6.8462,
+     "date": "2026-12-23",
      "freq": "quotidien",
-     "var": -4.6,
+     "var": -2.0,
      "var_type": "pb",
      "unite": "%",
      "dec": 2,
      "spark": [
-      6.7805,
-      6.7493,
-      6.736,
       6.723,
       6.701,
       6.6841,
@@ -2276,25 +2273,27 @@
       6.9923,
       6.9759,
       6.9477,
-      6.9015
+      6.9015,
+      6.8831,
+      6.866,
+      6.8462
      ],
      "direct": "https://www.tradingview.com/symbols/TVC-PE10Y/",
      "source": "Banco Central de Reserva del Perú",
-     "stale": true
+     "stale": false
     },
     {
      "id": "usdpen",
      "nom": "USD/PEN",
      "detail": "Soles pour un dollar (interbancaire)",
-     "valeur": 3.4901,
-     "date": "2026-12-22",
+     "valeur": 3.4956,
+     "date": "2026-12-23",
      "freq": "quotidien",
-     "var": 0.39,
+     "var": 0.16,
      "var_type": "pct",
      "unite": "",
      "dec": 3,
      "spark": [
-      3.3637,
       3.3585,
       3.3551,
       3.3606,
@@ -2359,11 +2358,12 @@
       3.4706,
       3.4756,
       3.4767,
-      3.4901
+      3.4901,
+      3.4956
      ],
      "direct": "https://www.tradingview.com/symbols/USDPEN/",
      "source": "Banco Central de Reserva del Perú",
-     "stale": true
+     "stale": false
     },
     {
      "id": "bvl",
@@ -2487,7 +2487,7 @@
      ],
      "direct": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01271PM/html",
      "source": "Banco Central de Reserva del Perú",
-     "stale": true
+     "stale": false
     }
    ]
   }
@@ -2658,63 +2658,42 @@
    "unite": ""
   }
  ],
- "erreurs": [
-  {
-   "id": "bce",
-   "erreur": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR&cosd=2021-12-21 : The read operation timed out"
-  },
-  {
-   "id": "bcrp",
-   "erreur": "Expecting value: line 1 column 1 (char 0)"
-  },
-  {
-   "id": "pe10",
-   "erreur": "Expecting value: line 1 column 1 (char 0)"
-  },
-  {
-   "id": "usdpen",
-   "erreur": "Expecting value: line 1 column 1 (char 0)"
-  },
-  {
-   "id": "infl_pe",
-   "erreur": "Expecting value: line 1 column 1 (char 0)"
-  }
- ],
+ "erreurs": [],
  "durees": {
-  "spx": 0.1,
-  "fed": 0.2,
-  "ndx": 0.5,
-  "ust10": 0.5,
-  "boe": 0.8,
-  "btp": 0.4,
+  "spx": 0.3,
+  "fed": 0.3,
+  "boe": 0.9,
+  "ndx": 0.6,
+  "bund": 1.0,
+  "ust10": 0.9,
   "us2s10": 0.0,
-  "sx5e": 0.5,
-  "bund": 1.1,
-  "infl_us": 0.2,
-  "btp_bund": 0.6,
+  "btp": 0.4,
+  "sx5e": 0.7,
   "infl_ea": 0.3,
-  "smi": 0.5,
-  "oat": 0.3,
+  "bce": 1.6,
+  "infl_us": 0.3,
+  "btp_bund": 0.8,
+  "oat": 0.4,
   "infl_fr": 0.3,
   "chomage_fr": 0.3,
-  "oat_bund": 0.6,
-  "vix": 0.5,
-  "bcrp": 0.6,
-  "usdpen": 0.3,
-  "pe10": 0.4,
-  "infl_pe": 0.3,
-  "eurusd": 0.5,
-  "eurchf": 0.5,
-  "usdjpy": 0.5,
-  "bns": 3.8,
-  "brent": 0.5,
-  "ttf": 0.5,
-  "or": 0.5,
-  "cuivre": 0.5,
-  "btc": 0.5,
-  "cac": 0.5,
-  "bvl": 0.5,
-  "bce": 158.5
+  "smi": 0.7,
+  "oat_bund": 0.7,
+  "infl_pe": 0.4,
+  "vix": 0.7,
+  "usdpen": 0.9,
+  "bcrp": 1.2,
+  "pe10": 1.2,
+  "eurusd": 0.7,
+  "eurchf": 0.7,
+  "usdjpy": 0.7,
+  "brent": 0.6,
+  "ttf": 0.6,
+  "or": 0.7,
+  "bns": 7.2,
+  "cuivre": 0.7,
+  "btc": 0.6,
+  "cac": 0.6,
+  "bvl": 0.6
  },
- "duree_totale": 185
+ "duree_totale": 43
 }
