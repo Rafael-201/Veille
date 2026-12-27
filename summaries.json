@@ -1,27 +1,42 @@
 {
- "generated_at": "2026-12-26T06:16:59Z",
+ "generated_at": "2026-12-27T06:16:52Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "La trêve commerciale sino-américaine porte le rallye de fin d'année, pendant que Pékin prépare sa politique économique 2027.",
+   "titre": "Fin d'année calme : les Bourses européennes et asiatiques montent, Wall Street marque une pause",
    "points": [
     {
-     "texte": "La trêve commerciale entre les États-Unis et la Chine a relancé les valeurs technologiques à Wall Street et porté le FTSE 100 à un plus haut de deux semaines. Les valeurs tech ont ensuite reculé, mettant fin à quatre séances de hausse d'affilée, alors que les investisseurs se demandent si le rallye du père Noël va se prolonger.",
+     "texte": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël ; à Londres, le FTSE 100 a progressé grâce aux banques, mais les pertes du secteur de l'énergie ont limité la hausse.",
      "articles": [
       {
-       "titre": "Nasdaq 100 and S&P500: Tech Stocks Rise as China Trade Truce Eases Fears",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlNBa1pPV01ZQ19jZVlNWVZaS3B1TmZnM2FadVJPc3ZlWmV4YnVOclJ4dGc5U3AyX3RRZ3FkMGxYUkVGWm9KQ21xX09rTEF6MFZ2cFlKbjdsaWF1YWNhSk9pZlhCMGptLWc2QkhoSnNsN0dwRV9RVnYxTlpZSlFfd1dReVI3eVpfMWF6bTdSX3g4dkR5Q1NQd3o4NzNOSHNOMm9QaWxyMDRSTFQ0RkFCV1JGYUthZldwY1dZWnRR?oc=5",
-       "source": "FXEmpire"
+       "titre": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJkb3RtV3k4UDFxV2wySFBmS2sxSjBzTU1lbUU3ZmlUbFVWbkhDa0lLd2ZmOUZfazU0aDJ5MGFPMDlIX0cydGQzaEdGYVE2Y3JCNzN3Y2Uydk9qek9KSm55aTJ5cXpVMzZRaHBNdTctX2hyRnNKUmdxeFhXV08yc3hCRGdteHRIbDdaSFY1T0ZheEJvZFRzaUhWZjlfNjI1T0E?oc=5",
+       "source": "Mediaterranee"
       },
       {
-       "titre": "FTSE 100 Closes at Two-Week High as US-China Trade Truce Ignites Santa Rally on Wall Street",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sN3g5WjYwMzhlejRNMW90d3dDLVlBdFVEOGpzV0ZmMGhOWkw2cXlrM3cwLUpMUnY0U1ZyV05rRTVsakFyUk56TmNpMnN4dW9qT0JneWY1QjNJLUQwa0Rhd1ZqakpLc3FKSnJJMFNCZm9pelJlcFE?oc=5",
-       "source": "BigGo Finance"
+       "titre": "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KLXJUb2hweGxhRW5SUmJDblFpUktnYU1zU0NFenVaY1JOci13STZyS0gtdDBScmxObndITE9yYVZmZWU5WnJvZV9FQXBsWGlJbVFIWWZLYzZwOVE5N0dmYUQ2SQ?oc=5",
+       "source": "EduBourse"
       },
+      {
+       "titre": "FTSE 100 rises as banks rally; losses in energy cap gains",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QRTNZbllBLU9SVFJycEdCeWc1QVp6aUViODhQb19xaEtyMHM1MmtKaS1VdU1zczBfZHNNUHRqS0lCMnpvTm9IZEloMDh6a29KSnBKcFJtMkVlMDNfZGRJS1ZWNGRFNHpQN3JLVFlPUS1mODFIOWlHd280SQ?oc=5",
+       "source": "Bermuda Broadcasting Company"
+      }
+     ]
+    },
+    {
+     "texte": "À Wall Street, la baisse des valeurs technologiques a mis fin à quatre séances de hausse, tandis que les valeurs « value » battent les valeurs de croissance par l'écart le plus large depuis des décennies.",
+     "articles": [
       {
        "titre": "Tech stocks fall and help break Wall Street's 4-day winning streak",
        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLUNXSS1sZlhjaklLM0xDWWNScTJDTElPUFNzLVlCajVRQnFfLU8xQVhWT1Z0WW1XZW15UU52OS1ZbXlXRFpGaG05N1NpR3BxR0s2UDVFTWFPUTlaajBBWnhqMkZPVWI4ZGZTVTBibUFjdGV3eGpQSXdlWUoxbEFfV1lBOUlxaVU5VnRHUnM1NHRzUkdGeUt5UHVEREFSeHpBbzFwQ0cwLTZxcEdvZ2dDdUNjY196dTB3SVNoZzg1OUNxa19uN183T2JUX3NmdVVMTlJqMm9DM1I5ZmctRF80Z3FmRExKdzZlMkhjYVNnbW0?oc=5",
        "source": "Bluefield Daily Telegraph"
+      },
+      {
+       "titre": "Wall Street’s value stocks beat growth by widest margin in decades",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
+       "source": "Financial Times"
       },
       {
        "titre": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
@@ -31,155 +46,62 @@
      ]
     },
     {
-     "texte": "Pékin prévoit d'encadrer en 2027 les capacités de production dans le solaire et les batteries au lithium pour lutter contre une concurrence « désordonnée », et promet d'accélérer les dépenses publiques. Les actions chinoises ont pourtant effacé tout le rebond suscité fin novembre par un geste de soutien des autorités.",
+     "texte": "En Asie, le Sensex a bondi de 1 502 points et le Nifty a atteint 25 819 grâce aux achats de fonds étrangers et à la baisse du pétrole ; les achats étrangers d'actions japonaises sont au plus haut depuis 13 ans, et l'association chinoise des valeurs mobilières propose de coordonner fonds de stabilisation et liquidités de la banque centrale.",
      "articles": [
+      {
+       "titre": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
+       "source": "DD News"
+      },
+      {
+       "titre": "Foreign buying of Japanese stocks hits 13-year high, Nikkei Asia reports",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobGtNS2RsYndWOHRwUHktSmRGbHFUZ0VqZFhBMlE2NG04RVJQM3pnNlczbzI2VENER2xVOUd3N05ma19SSGExWXBHRnl3NVgxMVE?oc=5",
+       "source": "Digg"
+      },
+      {
+       "titre": "China’s Stock Market Group Calls for Coordinated Support: Report",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Foreign Ownership Share of KOSPI Falls to Lowest in 8 Months... What Lies Ahead in the New Year?",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zZ3N0NGd4emdoS25IMVNHX0gzWUhYaWVzSlRnNXZGRVBKMmJzX2pibVRTWnoxQ3VMWk9WZ24zQUpoWmtPbGtvYjV3czZyeWVnblFLSVVhalgwS1FvejJSMk1PUzh3d0Q4TWQtV0N3?oc=5",
+       "source": "news.sbs.co.kr"
+      }
+     ]
+    },
+    {
+     "texte": "Politiques économiques : le président colombien Abelardo de la Espriella vise une baisse de 40 % des dépenses bureaucratiques, la Chine prévoit d'encadrer en 2027 les capacités de production solaire et de batteries, et le Botswana cherche à augmenter sa part dans De Beers face aux diamants de synthèse.",
+     "articles": [
+      {
+       "titre": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+       "source": "Bloomberg Markets"
+      },
       {
        "titre": "China Plans Controls for Solar, Battery Output Capacity in 2027",
        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
        "source": "Bloomberg Markets"
       },
       {
-       "titre": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
-       "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+       "titre": "Botswana Minister on De Beers and Diamond Outlook",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
        "source": "Bloomberg Markets"
       }
      ]
     },
     {
-     "texte": "En Asie, les Bourses japonaise et chinoise ont reculé dans le sillage des valeurs technologiques américaines. En Inde, le Sensex a perdu 1 475 points sur la semaine, et les courtiers coréens abaissent discrètement leurs prévisions pour le KOSPI en 2027.",
+     "texte": "Risques géopolitiques et cyber : un navire de l'US Navy a été repéré au large de Cuba, Kyiv a subi une attaque de missiles après la trêve de Noël, et le cabinet d'avocats d'affaires Darrois Villey Maillot Brochier a été victime d'une cyberattaque.",
      "articles": [
       {
-       "titre": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3VpUERhc1N0MEFWWi1JUkVWY1RsTDBRNl9TYjVnM0JLa05yS01kSEhvMDduWERNVzdRVVNNVmcyS1lIdWR3NjUwa1o2ZVlMcm8xcDVHZjJYX1gzbWVwcVcybDRmZHZrcVlfOGlJTHdlMkVNWGhMS281RU9XUGd4ZlAzcWFvX19qWGVHMVBpU1FodUF6TjJvWg?oc=5",
-       "source": "Seattle Post-Intelligencer"
-      },
-      {
-       "titre": "Japan's Nikkei slips as tech shares track declines for US peers",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd1pVR0pOZHZPVTljY3B1TlAwMHB4dTRwQ0VhLUZnckZCNVlmMXNsU1oxalJhMVJVNmVjU2xLcGpmYWhsUFJnWUQ4bDdXcnhrNXVFVGEyV3V4UTRuc1JURWZpTzFnYVFDRXpoLXFGTFZKTDNRT2dyd0RXWnZ6OXlxN213Qk54WkoyTklEM216NXZkSjhZNzF2MDRNUGV5VlByWE95b2Nfb2xlVWFRYi1FVFRRSdIBuAFBVV95cUxQSUNqSjBGRENnbG9WS0dRU090NnZSRVZWVFFzODFBVHo4dVlJVHBZU3VERXAtUTlqY0lhckUtY0NDUDVpMEQwX0Vfb0RZcFdRUloyZUt6UWFvQjNwdkQ1WUFrX1pqU0w4VXNjV1FBQnNvazRJby1FZm1SbW80bkFfRTJ0OEFCRXBGUGR4SlVTN0VyMC1HbUJvaHhyRUpmcWlJWHJjVHFSazNNZ2FUV3NvSGs4VEFyWFVU?oc=5",
-       "source": "NST Online"
-      },
-      {
-       "titre": "Stock Market Weekly: Sensex Falls 1,475 Points, Nifty Slips",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpYWHJDcUV5SGpZWnhNb0gzcG44YnR4cDFWUFpIaUVLNEJEUnc1dGxGN0hHV3BuRnlud3VScDJrbmstbDdaUk1kRmdlNjBxV2dIYjM1b1p6Y1pnOEM2OG05MkM3aG5tWThFOF9tdldMVk5wcE1SY0tOUHYzd3BiRFVvQXNRVElFSVBFV2ZKRjJXLVZWbUN6OXJaU21xUGVGRWdlMXVn?oc=5",
-       "source": "HDFC Sky"
-      },
-      {
-       "titre": "“Deep in the Red as the Year Ends”... Brokerages Quietly Lower Next Year’s KOSPI Outlook",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ySUNaTjdIT3ltenRGMVVYdTlzSTNldUhKUDZJSVp0Uk1Ubm4zd29QTWhBczJoQWxXRU5NdFpRMVQ1LUpZZ2puQ2Z5dTkzVXM?oc=5",
-       "source": "매일경제"
-      }
-     ]
-    },
-    {
-     "texte": "En Europe, la Bourse de Paris a progressé lors d'une séance écourtée avant de reculer face aux tensions avec l'Iran ; L'Echo dresse le bilan des gagnants et perdants des marchés européens en 2026.",
-     "articles": [
-      {
-       "titre": "La Bourse de Paris en hausse, pour une séance écourtée",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcklvLXNvUEpUQkptUS11amNHa1FiSlBNanNraU9jNFBHQXAzOVNZVzk3NE9UVFNkRHRKTWJrTEp4ZmxCMFh6ZXZSb3EzN0JTbmNrQnpfa1ptRE9lY3BnVFpTLTZGaVc0RGJLMDNjdnA2N0FJTjhJekdpWU5pT3pXYVlDcnpocFRZYVB1MDFnX3BSQU5tWkUwOF80eXc0T2RJa1RTaTJJUkZ0aXkyT2lLLU9uS3l2VktvQ1dqNk1nOTIwZHFpSWZody1kYzllaWFzVFpzTGFJSHJqZ0t2QU5sYmpRQzdxVGc?oc=5",
-       "source": "Bourse Direct"
-      },
-      {
-       "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
-       "source": "Bourse Direct"
-      },
-      {
-       "titre": "Qui sont les gagnants, les perdants (et les surprises) des marchés européens en 2026?",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZC1PaDFKZmJBUGRSZGpFRXdnNmhlLXU1M1RCMnVYclhEZ0ljdEdTYjI0SHNHeUp6TElFcWE3RHJmRkJJRDFsX2x6RUViaWtsN1JESDRqV0RJYTV0aUpVUFlnM25qTUhzc0tMN0N2anRLZFRxSWttRDZsY0xGV3JuTlFYb2hzeDJydjhKWXhUSGk5b3NmQURMbEVRNUgxcGcyWmx4WTk2QVQ4MUROajc5SExMMW9YSWJlbUxONEpKenlLV3otREJ2ZlZMTXpwbTV2Wmo0VUMtdjc?oc=5",
-       "source": "L'Echo"
-      }
-     ]
-    },
-    {
-     "texte": "Ailleurs, Javier Milei se félicite d'une inflation argentine passée de 211 % à environ 32 % sur un an, et le cuivre, tombé à un plus bas d'un an mi-décembre, fait face à un déficit d'investissement minier de 332 milliards de dollars d'ici 2050.",
-     "articles": [
-      {
-       "titre": "Argentine: Javier Milei prédit une \"fin inévitable\" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027",
-       "url": "https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html",
-       "source": "BFM Business"
-      },
-      {
-       "titre": "Copper faces a $332 billion mining investment gap even as prices slide",
-       "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+       "titre": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+       "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
        "source": "CNBC"
-      }
-     ]
-    }
-   ],
-   "sujets": [
-    {
-     "titre": "Rallye de fin d'année",
-     "resume": "La trêve Chine–USA soutient Wall Street et Londres.",
-     "texte": "La trêve commerciale sino-américaine a porté les valeurs technologiques et le FTSE 100 à un plus haut de deux semaines. Les valeurs tech ont ensuite mis fin à quatre séances de hausse à Wall Street.",
-     "articles": [
-      {
-       "titre": "Nasdaq 100 and S&P500: Tech Stocks Rise as China Trade Truce Eases Fears",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlNBa1pPV01ZQ19jZVlNWVZaS3B1TmZnM2FadVJPc3ZlWmV4YnVOclJ4dGc5U3AyX3RRZ3FkMGxYUkVGWm9KQ21xX09rTEF6MFZ2cFlKbjdsaWF1YWNhSk9pZlhCMGptLWc2QkhoSnNsN0dwRV9RVnYxTlpZSlFfd1dReVI3eVpfMWF6bTdSX3g4dkR5Q1NQd3o4NzNOSHNOMm9QaWxyMDRSTFQ0RkFCV1JGYUthZldwY1dZWnRR?oc=5",
-       "source": "FXEmpire"
       },
       {
-       "titre": "FTSE 100 Closes at Two-Week High as US-China Trade Truce Ignites Santa Rally on Wall Street",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sN3g5WjYwMzhlejRNMW90d3dDLVlBdFVEOGpzV0ZmMGhOWkw2cXlrM3cwLUpMUnY0U1ZyV05rRTVsakFyUk56TmNpMnN4dW9qT0JneWY1QjNJLUQwa0Rhd1ZqakpLc3FKSnJJMFNCZm9pelJlcFE?oc=5",
-       "source": "BigGo Finance"
-      },
-      {
-       "titre": "Tech stocks fall and help break Wall Street's 4-day winning streak",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLUNXSS1sZlhjaklLM0xDWWNScTJDTElPUFNzLVlCajVRQnFfLU8xQVhWT1Z0WW1XZW15UU52OS1ZbXlXRFpGaG05N1NpR3BxR0s2UDVFTWFPUTlaajBBWnhqMkZPVWI4ZGZTVTBibUFjdGV3eGpQSXdlWUoxbEFfV1lBOUlxaVU5VnRHUnM1NHRzUkdGeUt5UHVEREFSeHpBbzFwQ0cwLTZxcEdvZ2dDdUNjY196dTB3SVNoZzg1OUNxa19uN183T2JUX3NmdVVMTlJqMm9DM1I5ZmctRF80Z3FmRExKdzZlMkhjYVNnbW0?oc=5",
-       "source": "Bluefield Daily Telegraph"
-      },
-      {
-       "titre": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-       "source": "Investor's Business Daily"
-      }
-     ]
-    },
-    {
-     "titre": "Marchés asiatiques",
-     "resume": "Japon, Chine, Inde et Corée terminent l'année en repli.",
-     "texte": "Le Nikkei et les actions chinoises ont suivi le recul de la tech américaine, le Sensex a perdu 1 475 points sur la semaine. Les courtiers abaissent leurs prévisions pour le KOSPI.",
-     "articles": [
-      {
-       "titre": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3VpUERhc1N0MEFWWi1JUkVWY1RsTDBRNl9TYjVnM0JLa05yS01kSEhvMDduWERNVzdRVVNNVmcyS1lIdWR3NjUwa1o2ZVlMcm8xcDVHZjJYX1gzbWVwcVcybDRmZHZrcVlfOGlJTHdlMkVNWGhMS281RU9XUGd4ZlAzcWFvX19qWGVHMVBpU1FodUF6TjJvWg?oc=5",
-       "source": "Seattle Post-Intelligencer"
-      },
-      {
-       "titre": "Japan's Nikkei slips as tech shares track declines for US peers",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd1pVR0pOZHZPVTljY3B1TlAwMHB4dTRwQ0VhLUZnckZCNVlmMXNsU1oxalJhMVJVNmVjU2xLcGpmYWhsUFJnWUQ4bDdXcnhrNXVFVGEyV3V4UTRuc1JURWZpTzFnYVFDRXpoLXFGTFZKTDNRT2dyd0RXWnZ6OXlxN213Qk54WkoyTklEM216NXZkSjhZNzF2MDRNUGV5VlByWE95b2Nfb2xlVWFRYi1FVFRRSdIBuAFBVV95cUxQSUNqSjBGRENnbG9WS0dRU090NnZSRVZWVFFzODFBVHo4dVlJVHBZU3VERXAtUTlqY0lhckUtY0NDUDVpMEQwX0Vfb0RZcFdRUloyZUt6UWFvQjNwdkQ1WUFrX1pqU0w4VXNjV1FBQnNvazRJby1FZm1SbW80bkFfRTJ0OEFCRXBGUGR4SlVTN0VyMC1HbUJvaHhyRUpmcWlJWHJjVHFSazNNZ2FUV3NvSGs4VEFyWFVU?oc=5",
-       "source": "NST Online"
-      },
-      {
-       "titre": "Stock Market Weekly: Sensex Falls 1,475 Points, Nifty Slips",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpYWHJDcUV5SGpZWnhNb0gzcG44YnR4cDFWUFpIaUVLNEJEUnc1dGxGN0hHV3BuRnlud3VScDJrbmstbDdaUk1kRmdlNjBxV2dIYjM1b1p6Y1pnOEM2OG05MkM3aG5tWThFOF9tdldMVk5wcE1SY0tOUHYzd3BiRFVvQXNRVElFSVBFV2ZKRjJXLVZWbUN6OXJaU21xUGVGRWdlMXVn?oc=5",
-       "source": "HDFC Sky"
-      },
-      {
-       "titre": "“Deep in the Red as the Year Ends”... Brokerages Quietly Lower Next Year’s KOSPI Outlook",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ySUNaTjdIT3ltenRGMVVYdTlzSTNldUhKUDZJSVp0Uk1Ubm4zd29QTWhBczJoQWxXRU5NdFpRMVQ1LUpZZ2puQ2Z5dTkzVXM?oc=5",
-       "source": "매일경제"
-      },
-      {
-       "titre": "Multibagger rewards: 93 stocks more than double in 2026 even as Sensex, Nifty struggle to swing into green",
-       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWVVOZFFaVTZOQ0xrM0VJajVwb2h3WnJQb2RkdGpvaU0xRG5lWUhDeUV2ODRkaFh3Y3hObWZ2R0V0T0tDNmZOR2RiZnhXY2x5d0xMNVBnYmo4LUdXeXoxbENRbUlfNlZ6d1NPVDc1dFRtYlJjY0lBY21ZQzNsVlhwdld0OVVPd0I4NkJLQVdkQzYxdU1YRk1Scl9VSmM4Wjd0MDhVMlpqbFdrSmVPRXBCeDBZWFIyZ0U4Zk5STGdpOFhWQnFpUkRtNW1ZWEJzcTg5RE1VeGhJTEN0eXN2Uk9zeHlNUFQzeGlxdUkzNzZfekpIUmMtX2dLdWowVkVsUUNRekRBU3lTQXRFOGVRdUYycTlGLWtJZTNSRGFMbHluWndkaWpV0gGqAkFVX3lxTFA3aHNKaXBMYktZSVRrZmVybkhXeHZ2Y21aQ2twUTVhM3JGeG8taFBnTk5kVWRmcW9EM3BHWlE0RV9pVkZudlVxR1pCRV9JV01TeUxfWDJBOEhMRENfRFRZNUk4WFRUSC1KT2NMVE5tOFBydll5NTVxc3hqd3h6R1F6WGRiRmRGdjFCTHBDaU8xTldBNVhBZXZkZWNMeXZCZVhsdmhUcGd1bjVaR2V0RVAweVlfcUVMQ25TVE04US1DV005SjVoYm1RYUFySUhud2pqYWxJQWxZUjBrQzVNTm1obURoUHQySE5seFlBTk5FeTBTMXlqU1hZeTFfUUkzRDVKRTlqdHpJQ2c5aUFJZUY3X0gxMW1fcUJlVHV1cGNMUDItR3R2VFNSdGc?oc=5",
-       "source": "The Economic Times"
-      }
-     ]
-    },
-    {
-     "titre": "Pays émergents",
-     "resume": "Trêve commerciale, tensions dans le Golfe et peso sous 20.",
-     "texte": "La trêve entre Washington et Pékin a soutenu les actions émergentes, tandis que les Bourses du Golfe restent mitigées face aux attaques contre le transport maritime. Le peso mexicain s'échange autour de 19,85 pour un dollar.",
-     "articles": [
-      {
-       "titre": "US-China trade truce lifts emerging market stocks",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-       "source": "The Economic Times"
+       "titre": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+       "source": "Bloomberg Markets"
       },
       {
        "titre": "Gulf stocks mixed as shipping attacks and regional tensions weigh on sentiment",
@@ -187,97 +109,160 @@
        "source": "Investify"
       },
       {
-       "titre": "Mexican Peso Holds Below 20 Per Dollar on December 25, 2026",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4a2MyeXE3a3ZoNHhaYUlOaDhxRHZCYjItQlhmVTNndkduVENXX24yOVlDQnlpNmJYeEQyVTdQTVJjdXNJRnI3VENaRUIxWGlJTm5MZjhPaDVPamYxM1JDc0xBbkxvUlE?oc=5",
-       "source": "cwibc.co.id"
+       "titre": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+       "url": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
+       "source": "Libération Économie"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "titre": "Wall Street",
+     "resume": "Fin de la série de hausses, la value domine.",
+     "texte": "Les valeurs technologiques ont fait reculer Wall Street après quatre séances de hausse ; les valeurs « value » battent la croissance par un écart inédit depuis des décennies.",
+     "articles": [
+      {
+       "titre": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLUNXSS1sZlhjaklLM0xDWWNScTJDTElPUFNzLVlCajVRQnFfLU8xQVhWT1Z0WW1XZW15UU52OS1ZbXlXRFpGaG05N1NpR3BxR0s2UDVFTWFPUTlaajBBWnhqMkZPVWI4ZGZTVTBibUFjdGV3eGpQSXdlWUoxbEFfV1lBOUlxaVU5VnRHUnM1NHRzUkdGeUt5UHVEREFSeHpBbzFwQ0cwLTZxcEdvZ2dDdUNjY196dTB3SVNoZzg1OUNxa19uN183T2JUX3NmdVVMTlJqMm9DM1I5ZmctRF80Z3FmRExKdzZlMkhjYVNnbW0?oc=5",
+       "source": "Bluefield Daily Telegraph"
       },
       {
-       "titre": "Mexican Peso Trades at 19.8510 Per Dollar on Christmas Day",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UQ241dmN4RUdOcVF6d2RpTWI1TTNqTzNVek9CWWdrMzVISEhQT29pb21jNjVUeDFRVmRHY3Y2TWR5WkY3ZmtTLS1tdHNEZklZa1hfNnoxaDZDenVuUHdabGpDRVFCSFk?oc=5",
-       "source": "bsinews.id"
+       "titre": "Wall Street’s value stocks beat growth by widest margin in decades",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
+       "source": "Financial Times"
       },
       {
-       "titre": "Mexican Peso Trades at 19.8510 per Dollar on Christmas",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fNi1oQ0ktZWtmbk50VVFsZDJsTjF6Q2tPZUQ4MVZ1SkxBTFpXczdtZTRXTnpnWHhnX3lxVmVtQkRLUU0xUXh1LWlPSEtjTk5CUmdYVWFhSG05VVIweEFmQ3JBOXVYQQ?oc=5",
-       "source": "Limapagi"
+       "titre": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+       "source": "Investor's Business Daily"
       }
      ]
     },
     {
-     "titre": "Politique économique chinoise",
-     "resume": "Pékin encadre le solaire et accélère ses dépenses.",
-     "texte": "La Chine veut contrôler les capacités de production du solaire et des batteries au lithium en 2027 et accélérer ses dépenses budgétaires. Les actions chinoises ont effacé le rebond lié au soutien des autorités.",
+     "titre": "Bourses européennes",
+     "resume": "Le CAC 40 gagne 2,79 % la semaine de Noël.",
+     "texte": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël ; le FTSE 100 a monté grâce aux banques malgré l'énergie.",
      "articles": [
       {
-       "titre": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-       "source": "Bloomberg Markets"
+       "titre": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJkb3RtV3k4UDFxV2wySFBmS2sxSjBzTU1lbUU3ZmlUbFVWbkhDa0lLd2ZmOUZfazU0aDJ5MGFPMDlIX0cydGQzaEdGYVE2Y3JCNzN3Y2Uydk9qek9KSm55aTJ5cXpVMzZRaHBNdTctX2hyRnNKUmdxeFhXV08yc3hCRGdteHRIbDdaSFY1T0ZheEJvZFRzaUhWZjlfNjI1T0E?oc=5",
+       "source": "Mediaterranee"
       },
       {
-       "titre": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
-       "source": "Bloomberg Markets"
+       "titre": "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KLXJUb2hweGxhRW5SUmJDblFpUktnYU1zU0NFenVaY1JOci13STZyS0gtdDBScmxObndITE9yYVZmZWU5WnJvZV9FQXBsWGlJbVFIWWZLYzZwOVE5N0dmYUQ2SQ?oc=5",
+       "source": "EduBourse"
       },
       {
-       "titre": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+       "titre": "FTSE 100 rises as banks rally; losses in energy cap gains",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QRTNZbllBLU9SVFJycEdCeWc1QVp6aUViODhQb19xaEtyMHM1MmtKaS1VdU1zczBfZHNNUHRqS0lCMnpvTm9IZEloMDh6a29KSnBKcFJtMkVlMDNfZGRJS1ZWNGRFNHpQN3JLVFlPUS1mODFIOWlHd280SQ?oc=5",
+       "source": "Bermuda Broadcasting Company"
+      }
+     ]
+    },
+    {
+     "titre": "Asie : Chine, Japon, Corée",
+     "resume": "Afflux étrangers au Japon, soutien du marché en Chine.",
+     "texte": "Les achats étrangers d'actions japonaises sont au plus haut depuis 13 ans, la part étrangère du KOSPI au plus bas depuis 8 mois, et la Chine réfléchit à un soutien coordonné de son marché.",
+     "articles": [
+      {
+       "titre": "Foreign buying of Japanese stocks hits 13-year high, Nikkei Asia reports",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobGtNS2RsYndWOHRwUHktSmRGbHFUZ0VqZFhBMlE2NG04RVJQM3pnNlczbzI2VENER2xVOUd3N05ma19SSGExWXBHRnl3NVgxMVE?oc=5",
+       "source": "Digg"
+      },
+      {
+       "titre": "Foreign Ownership Share of KOSPI Falls to Lowest in 8 Months... What Lies Ahead in the New Year?",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zZ3N0NGd4emdoS25IMVNHX0gzWUhYaWVzSlRnNXZGRVBKMmJzX2pibVRTWnoxQ3VMWk9WZ24zQUpoWmtPbGtvYjV3czZyeWVnblFLSVVhalgwS1FvejJSMk1PUzh3d0Q4TWQtV0N3?oc=5",
+       "source": "news.sbs.co.kr"
+      },
+      {
+       "titre": "China’s Stock Market Group Calls for Coordinated Support: Report",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
        "source": "Bloomberg Markets"
       }
      ]
     },
     {
-     "titre": "Bourse de Paris",
-     "resume": "Paris hésite entre séance écourtée et tensions avec l'Iran.",
-     "texte": "La Bourse de Paris a progressé lors d'une séance écourtée puis reculé face aux tensions avec l'Iran. L'Echo fait le bilan des marchés européens en 2026.",
+     "titre": "Marchés indiens",
+     "resume": "Le Sensex rebondit de 1 502 points.",
+     "texte": "Le Sensex a bondi de 1 502 points et le Nifty a atteint 25 819 grâce aux achats étrangers et à la baisse du pétrole, après une semaine de baisse de 1 475 points.",
      "articles": [
       {
-       "titre": "La Bourse de Paris en hausse, pour une séance écourtée",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcklvLXNvUEpUQkptUS11amNHa1FiSlBNanNraU9jNFBHQXAzOVNZVzk3NE9UVFNkRHRKTWJrTEp4ZmxCMFh6ZXZSb3EzN0JTbmNrQnpfa1ptRE9lY3BnVFpTLTZGaVc0RGJLMDNjdnA2N0FJTjhJekdpWU5pT3pXYVlDcnpocFRZYVB1MDFnX3BSQU5tWkUwOF80eXc0T2RJa1RTaTJJUkZ0aXkyT2lLLU9uS3l2VktvQ1dqNk1nOTIwZHFpSWZody1kYzllaWFzVFpzTGFJSHJqZ0t2QU5sYmpRQzdxVGc?oc=5",
-       "source": "Bourse Direct"
+       "titre": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
+       "source": "DD News"
       },
       {
-       "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
-       "source": "Bourse Direct"
+       "titre": "Stock Market Weekly: Sensex Falls 1,475 Points, Nifty Slips",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpYWHJDcUV5SGpZWnhNb0gzcG44YnR4cDFWUFpIaUVLNEJEUnc1dGxGN0hHV3BuRnlud3VScDJrbmstbDdaUk1kRmdlNjBxV2dIYjM1b1p6Y1pnOEM2OG05MkM3aG5tWThFOF9tdldMVk5wcE1SY0tOUHYzd3BiRFVvQXNRVElFSVBFV2ZKRjJXLVZWbUN6OXJaU21xUGVGRWdlMXVn?oc=5",
+       "source": "HDFC Sky"
       },
       {
-       "titre": "Qui sont les gagnants, les perdants (et les surprises) des marchés européens en 2026?",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZC1PaDFKZmJBUGRSZGpFRXdnNmhlLXU1M1RCMnVYclhEZ0ljdEdTYjI0SHNHeUp6TElFcWE3RHJmRkJJRDFsX2x6RUViaWtsN1JESDRqV0RJYTV0aUpVUFlnM25qTUhzc0tMN0N2anRLZFRxSWttRDZsY0xGV3JuTlFYb2hzeDJydjhKWXhUSGk5b3NmQURMbEVRNUgxcGcyWmx4WTk2QVQ4MUROajc5SExMMW9YSWJlbUxONEpKenlLV3otREJ2ZlZMTXpwbTV2Wmo0VUMtdjc?oc=5",
-       "source": "L'Echo"
+       "titre": "Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this",
+       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMzBPZzdCTGVrYWwyTFRrV3NqdXNUQTA5MC14NUpzaWtMbmZqU0QyclA0NzJ0N3NmSDZtNDhqQUsyRUR2d25jVE9Jd3JFTHk4V0pIYmd2Smw3QS1iNDl1TTFtOGtaOHhSblM3Z0dZVFlhUkZ4aHF4WF9nWHhPUW9YWEZrR2hQZm91cTVZUkRWT2FJUW40M1Vpa3pIRzhxVjRzb1JfVk1pWW5JX1R4QUVTTl9GWUg5NXhJRVZyeGZQUFRlWEU1MkRCeHJJd1N3ZTliRldBTG00NXdObHZMaUZyOWJILVZmdHV0eWgyZ2N2bUFSaDlOTTNFamZGYUd0MUl5a3dpY2JEZU9Oa09rSUFr0gGUAkFVX3lxTFBhNmtFOEJaZEtldVJLOW02V2R6anBrb0hsQVdZd2kzMGtWNWw3UUtJeFc3NFpWN0VtdDlRUDRQbEpxWjhxNTJzbmNCS1ozQ3BXYmUtazZiWWYtazh0OUZzaU84a1lqcFcxZ2xpaHIxeTVYVG9PNmV3M05aVGdkekQ2WlE5UmVicnFNSkNRLXdvZ2xFY1BReS1OaUhkbkJFMlFrbHotZU82YXdvRTVJTlZ1Uzd1cWY1TWRPeENlaVJickFlRzMxeS1Eam5yb3dmZERidkVKbGlJTEJCdmFUT3VwZnBqNTJRci1nQVJ6SnBydDdCNmtCT1dXQjdwOUpFRG5zQll3WG1oRTJZMWc1X3NhUzdVdQ?oc=5",
+       "source": "The Economic Times"
       }
      ]
     },
     {
-     "titre": "Cyberattaques",
-     "resume": "L'IA accélère les attaques ; le portail japonais Mynaportal visé.",
-     "texte": "L'IA accélère les cyberattaques, même si les pirates gardent des méthodes connues. Au Japon, le portail gouvernemental Mynaportal a été mis hors ligne après une cyberattaque.",
+     "titre": "Géopolitique",
+     "resume": "Cuba, Ukraine et Golfe pèsent sur le sentiment.",
+     "texte": "Un navire américain a été repéré au large de Cuba, Kyiv a été visée par des missiles après la trêve de Noël, et les attaques contre la navigation pèsent sur les Bourses du Golfe.",
      "articles": [
       {
-       "titre": "AI is accelerating cyberattacks. The playbook looks familiar",
-       "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+       "titre": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+       "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
        "source": "CNBC"
       },
       {
-       "titre": "Japon : le principal portail numérique gouvernemental visé par une cyberattaque",
-       "url": "https://www.liberation.fr/economie/economie-numerique/japon-le-principal-portail-numerique-gouvernemental-vise-par-une-cyberattaque-20261225_FTTQD5WBCBDRHH2ECE6ERWKLGA/",
-       "source": "Libération Économie"
+       "titre": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+       "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Gulf stocks mixed as shipping attacks and regional tensions weigh on sentiment",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVhXWnByVDJCZ240SDk5Wkt0S2dZbUFGclVxeU8telBHWEhvZDNPOEp1RzlvVGtocUViOWxtbzVJV09VcWw2WFB5TTJVc1d3RzUwejJEdmhGU09WWWJ4YWFROXZpWndqQ0RkMjc4a3N3S0lETUUwQ0NlYmM4WFptT3ZmLWpWMHdxWm54YnNlY3pudDR6WGdmTE5WZE43ZmdQOWFXMkxYLUtob2pOZlYyUnFWTlZyNEVRdmh5amVB?oc=5",
+       "source": "Investify"
       }
      ]
     },
     {
-     "titre": "Revente des cadeaux",
-     "resume": "Les annonces de seconde main explosent après Noël.",
-     "texte": "Les plateformes de petites annonces voient affluer les cadeaux revendus dès le lendemain du réveillon, sur fond de pouvoir d'achat en berne.",
+     "titre": "Peso mexicain",
+     "resume": "Le peso reste sous 20 pour un dollar.",
+     "texte": "Le peso mexicain termine l'année sous 20 pesos pour un dollar, les perspectives de Banxico le maintenant sous pression.",
      "articles": [
       {
-       "titre": "Plus d’un million de cadeaux à revendre sur leboncoin chaque année: les sites de petites annonces submergés après les fêtes, et 2026 ne devrait pas faire exception",
-       "url": "https://www.bfmtv.com/economie/consommation/plus-d-un-million-de-cadeaux-a-revendre-sur-leboncoin-chaque-annee-les-sites-de-petites-annonces-submerges-apres-les-fetes-et-2026-ne-devrait-pas-faire-exception_AV-202612250266.html",
-       "source": "BFM Business"
+       "titre": "Mexican Peso Holds Below 20 Per Dollar Entering Year-End",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbUVnNEk1QnNXUHVuZVNCSmg5VmwzdjJFb09nY2Z0WEpEMnd2a2dPQVRld0tJVGlBX3BHanFSMDVYMWNUX0NwWV9WTkpVSmdXb1ZPNExHdFJYcGJoMUVvVUNzb3lnaFhBNWxRanNLRlVVczRFTDloVnhQRDNTRW9mQUd3MkZXS2hCYVJKdjc3Mm1sMUpKMlkyWWNsaWhTaXZ2?oc=5",
+       "source": "Dosya Haber"
       },
       {
-       "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d’achat en berne",
-       "url": "https://www.liberation.fr/economie/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-dachat-en-berne-20261225_EB22QX6BJNDEHBO5TQZEB6BIGM/",
+       "titre": "Mexican Peso Trades at 19.84 per Dollar on December 25",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CcWZoN0d3UjVxQ0hxOUZsMVRFSmVTWG44YzRETi1XbmJoQ1JiaDduU1RGS1E1Z3dtVnVsdmd3Q3ZZT0tFUjRQb1pPanVHRElzVzdZRHR0dmFoSkExZ1ZHNW9JR2FnbElEMnk1VWlyQTF1MzJ5N2VF?oc=5",
+       "source": "BeritaJejaring.co.id"
+      },
+      {
+       "titre": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYm9mRjV0UF9VdDhRc1N0VTN4dzR5dE9sZ3ZiT3dnZnU2dGpHR2NiTkRMcHBmZEVfaktMdTNDbmFVcVliY2t6QndKajc5dlVUOUhqTlNKaUVZczdjVXBsX3VkRXhvZmJyV2FPN05wcDBaMG9yb0lYT21mc0xlTjhsV2VBaUlUSTlTTWlpemRTZWQ1NmxiUjJEWHZQbWh5ZmlhdHVzVTF2a3BmajQ?oc=5",
+       "source": "Forex.com"
+      }
+     ]
+    },
+    {
+     "titre": "Cyberrisques",
+     "resume": "Cyberattaque contre Darrois, l'IA inquiète la banque Syz.",
+     "texte": "Le cabinet Darrois Villey Maillot Brochier a été attaqué par des cybercriminels ; la banque suisse Syz cite une cyberattaque dopée à l'IA contre une banque centrale parmi ses scénarios pour 2027.",
+     "articles": [
+      {
+       "titre": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+       "url": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
        "source": "Libération Économie"
+      },
+      {
+       "titre": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s’inquiète d’une cyberattaque contre une grande banque centrale via l’intelligence artificielle",
+       "url": "https://www.bfmtv.com/economie/une-banque-suisse-identifie-10-scenarios-susceptibles-de-bouleverser-les-marches-financiers-en-2027-et-s-inquiete-d-une-cyberattaque-contre-une-grande-banque-centrale-via-l-intelligence-artificielle_AV-202612260170.html",
+       "source": "BFM Business"
       }
      ]
     }
@@ -285,54 +270,59 @@
    "mouvements": {}
   },
   "science": {
-   "titre": "Alimentation, cerveau et océan arctique : les études santé et climat dominent l'actualité scientifique.",
+   "titre": "Une preuve par IA de l'hypothèse de Riemann généralisée et un test de selles contre le cancer colorectal",
    "points": [
     {
-     "texte": "Une vaste étude de Harvard montre que tous les aliments ultra-transformés, comme le pain de mie complet ou les céréales, ne se valent pas pour la santé.",
+     "texte": "Mathématiques : Levent Alpöge a utilisé l'IA pour produire une preuve revendiquée de l'hypothèse de Riemann généralisée, un problème ouvert depuis plus de 165 ans, mais aucun humain ne comprend encore cette preuve.",
      "articles": [
       {
-       "titre": "Pain de mie, céréales : tous les aliments ultra-transformés ne se valent pas pour votre santé, selon Harvard",
-       "url": "https://www.futura-sciences.com/sante/actualites/alimentation-ultra-transformee-pain-mie-cereales-tous-aliments-ultra-transformes-ne-valent-pas-votre-sante-selon-harvard-140207/#xtor%3DRSS-8",
-       "source": "Futura"
+       "titre": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+       "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "Après 65 ans, l'opération de la cataracte est associée à un risque de démence réduit d'environ 30 %, selon un suivi de plus de 3 000 personnes.",
+     "texte": "Médecine : un outil d'apprentissage automatique fondé sur les bactéries intestinales détecte 90 % des cancers colorectaux à partir d'un test de selles, et des chercheurs ont découvert que la machinerie qui fait battre le cœur empêche aussi ses cellules musculaires de se régénérer.",
      "articles": [
       {
-       "titre": "Après 65 ans, l'opération de la cataracte est associée à un risque de démence réduit d'environ 30 %, selon un suivi de plus de 3 000 personnes",
-       "url": "https://www.futura-sciences.com/sante/actualites/yeux-apres-65-ans-operation-cataracte-associee-risque-demence-reduit-environ-30-selon-suivi-plus-3-000-personnes-prf21-140059/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Le réchauffement des eaux et le recul de la banquise ont fait de l'est du Groenland une zone d'alimentation pour quelque 16 000 baleines à fanons ; l'explorateur Matthieu Tordeur documente de son côté les paysages qui disparaissent, du Groenland à l'Antarctique.",
-     "articles": [
-      {
-       "titre": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+       "titre": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "Matthieu Tordeur, l'explorateur qui documente les terres qui disparaissent",
-       "url": "https://www.futura-sciences.com/planete/actualites/paysages-matthieu-tordeur-explorateur-documente-terres-disparaissent-138341/#xtor%3DRSS-8",
+       "titre": "Scientists discover a surprising reason why your heart can’t heal itself",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+       "source": "ScienceDaily"
+      }
+     ]
+    },
+    {
+     "texte": "Archéologie : les habitants de l'Italie exploitaient l'olivier il y a plus de 6 000 ans, et un squelette de 6 500 ans exhumé à Ur, resté 85 ans sans étiquette dans un musée américain, a été identifié.",
+     "articles": [
+      {
+       "titre": "Il y a plus de 6 000 ans, les habitants de l’Italie exploitaient déjà les oliviers : leur histoire commence bien avant celle des grandes civilisations méditerranéennes",
+       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-il-y-plus-6-000-ans-habitants-italie-exploitaient-deja-oliviers-leur-histoire-commence-bien-avant-celle-grandes-civilisations-mediterraneennes-140364/#xtor%3DRSS-8",
+       "source": "Futura"
+      },
+      {
+       "titre": "Pendant 85 ans, cette caisse est restée au sous-sol d'un musée américain sans aucune étiquette : elle contenait un squelette de 6 500 ans exhumé à Ur",
+       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-pendant-85-ans-cette-caisse-restee-sous-sol-musee-americain-aucune-etiquette-elle-contenait-squelette-6-500-ans-exhume-ur-prf21-140101/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
     },
     {
-     "texte": "Hubble a photographié une galaxie spirale dont le centre tourne perpendiculairement au reste du disque, peut-être à cause d'une ancienne fusion de galaxies ; Futura revient aussi sur le séisme chilien de 1960, le plus puissant jamais mesuré.",
+     "texte": "Cas cliniques et histoire : des morceaux de rate ont été découverts dans la poitrine d'un homme de 77 ans, 27 ans après un accident, et l'étude de Dallas de 1966 a montré que trois semaines au lit font perdre plus de capacités physiques que 30 ans de vieillissement.",
      "articles": [
       {
-       "titre": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-       "source": "ScienceDaily"
+       "titre": "Patient bizarre : 27 ans après un grave accident de voiture, les médecins découvrent que des morceaux de sa rate vivent dans sa poitrine",
+       "url": "https://www.futura-sciences.com/sante/actualites/anatomie-patient-bizarre-27-ans-apres-grave-accident-voiture-medecins-decouvrent-morceaux-rate-vivent-poitrine-140416/#xtor%3DRSS-8",
+       "source": "Futura"
       },
       {
-       "titre": "En 1960, le plus puissant séisme jamais mesuré soulève une île de près de 6 mètres et déclenche un tsunami jusqu’au Japon. Deux jours après, un volcan entre en éruption",
-       "url": "https://www.futura-sciences.com/planete/actualites/terre-1960-plus-puissant-seisme-jamais-mesure-souleve-ile-pres-6-metres-declenche-tsunami-jusquau-japon-deux-jours-apres-volcan-eruption-140449/#xtor%3DRSS-8",
+       "titre": "En 1966, cinq jeunes hommes passent trois semaines au lit : ils perdent plus de capacités physiques qu’en 30 ans de vieillissement",
+       "url": "https://www.futura-sciences.com/sante/actualites/coeur-1966-cinq-jeunes-hommes-passent-trois-semaines-lit-ils-perdent-plus-capacites-physiques-quen-30-ans-vieillissement-140404/#xtor%3DRSS-8",
        "source": "Futura"
       }
      ]
@@ -340,124 +330,109 @@
    ]
   },
   "spatial": {
-   "titre": "Une actualité spatiale calme pendant les fêtes, entre robotique d'exploration et images de l'ISS.",
+   "titre": "Lancement Starlink depuis la Californie et ciel de fin d'année animé",
    "points": [
     {
-     "texte": "Des chercheurs ont mis au point une sonde capable de s'enfouir seule, inspirée du mouvement des vers des sables de « Dune », pour explorer le sous-sol et les fonds marins.",
+     "texte": "SpaceX a lancé samedi une Falcon 9 depuis Vandenberg avec 27 satellites Starlink, après un report dû à un avion entré dans la zone et une pause pour les fêtes.",
      "articles": [
       {
-       "titre": "Scientists make Dune sandworms a reality for underground and undersea exploration",
-       "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+       "titre": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+       "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+       "source": "Spaceflight Now"
+      }
+     ]
+    },
+    {
+     "texte": "La Lune, Jupiter et Mars forment un alignement visible dans la nuit du 26 au 27 décembre.",
+     "articles": [
+      {
+       "titre": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+       "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
        "source": "Space.com"
       }
      ]
     },
     {
-     "texte": "Quatre ingénieurs de vol de l'Expédition 75 ont posé pour un portrait de fêtes dans le module Unity de la Station spatiale internationale.",
+     "texte": "La pleine Lune de janvier 2027, dite « Lune du loup », est attendue : Space.com détaille quand et comment l'observer.",
      "articles": [
       {
-       "titre": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
-       "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+       "titre": "January full moon 2027: When, where and how to see the Wolf Moon",
+       "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
        "source": "Space.com"
       }
      ]
     },
     {
-     "texte": "La NASA a publié ses images astronomiques des 25 et 26 décembre, dont la région de formation d'étoiles S106, et Space.com rappelle que la sonde Huygens a été larguée vers Titan par Cassini le 25 décembre 2004.",
+     "texte": "Histoire et images : il y a 52 ans, le 26 décembre 1974, l'URSS lançait la station Salyut 4 ; l'image astronomique du jour de la NASA montre des Géminides au-dessus de la cascade de Mangyu.",
      "articles": [
       {
-       "titre": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-       "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-       "source": "NASA"
-      },
-      {
-       "titre": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-       "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-       "source": "NASA"
-      },
-      {
-       "titre": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+       "titre": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
        "source": "Space.com"
+      },
+      {
+       "titre": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+       "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+       "source": "NASA"
       }
      ]
     }
    ]
   },
   "hotellerie": {
-   "titre": "Les transactions dominent l'hôtellerie : vente du Memling à Kinshasa et rachat du Six Senses Vana par Chalet Hotels.",
+   "titre": "Transactions : l'hôtel Memling de Kinshasa vendu, trois hôtels près de Disneyland Paris rachetés",
    "points": [
     {
-     "texte": "L'emblématique hôtel Memling de Kinshasa, ex-Sabena, a été vendu à des investisseurs locaux.",
+     "texte": "L'hôtel Memling de Kinshasa, ancien établissement emblématique de la Sabena, a été vendu.",
      "articles": [
-      {
-       "titre": "RDC: l’emblématique hôtel Memling de Kinshasa vendu à des investisseurs locaux",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0VIVXdmVnVkQTVZTUV3cWRFZDd2WEdjNFhEV3RCR3hjY1VUbm9CZjhDT3d1STRUbG5sc3Q4RmxxN3lqWGt4Ui1iQ1FJRUMwNGFrWDhzejl4RFQ1MkdIMUprNFdCTzBWM2NsYzZwcW85U0VSUDRGQ2JMSkpnN2Ffd2RldE9pcGl0UzRGTDROeGVRNjNQRDYzRWtsUF95OTkyazFN?oc=5",
-       "source": "ACP | Agence Congolaise de Presse"
-      },
-      {
-       "titre": "Kinshasa : l'hôtel Memling, ex-Sabena, a été vendu",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2NoazYwNjR5OVA2OFJUTnhfWm5MUno4Z25rbi01ME9RLVJUMmJqZjdlQ2FNQkJKU0NPRkpKX0IyejJlbGM3MDdKOFNXZld4NDFjQncxWjdwSzc3UVVzdlZkWmlPMjZESVluMnFGT1VtNUFVa2dfYkF6VXR6YTZxNGxJM2dGWHRtUkpKWVlGOVBrZGlHcENieHVR?oc=5",
-       "source": "La Tribune de l'Hôtellerie"
-      },
       {
        "titre": "L’hôtel Memling (ex-Sabena) à Kinshasa a été vendu",
        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHhJekwyVXpzU3RHRXpjX0tKQllHLXRwYW5OaTRXTEJDWFgzZjdZUl9zcE12Z2FpYjFhSm0xMmp4a184Y3ZZR2hNdHZpNm1aTk5lNHl6NHdrTGVxRHpnUDhzQWJYUlEwUXA3c294TjlPMEZ5dTFRZzVybG5oOGVtbkczV2thVFBrZGV2VFJJck5kNXhzaUpfbEkzeDZWTGI3SFh6VDJJQnhBRVVMbUZtMHJGaGVEcHNhVlow?oc=5",
        "source": "L'Echo"
-      }
-     ]
-    },
-    {
-     "texte": "En Inde, Chalet Hotels rachète le Six Senses Vana de Dehradun pour 479 crores de roupies.",
-     "articles": [
-      {
-       "titre": "Chalet Hotels Buys Six Senses Vana for Rs 479 Cr",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5KbURUcklFeF94OTdwdE1fUXo0dkw5R2V5Vi12c0dhUjE3T2N5V01iV1VTUEo3THQtQzNOOWlVZmt5cy1yOHVnSld5ZU5mSVZ0Y0g0SUNRR2lyN0ZBZTRFU3pNdEZfRE56Wm9LNnlLbGotTko1ZzNfWDBxZkxndVQzTHBWZ3laVndMX1dxdmV6Smc4Wll2YnBhaThXaUE?oc=5",
-       "source": "TechnoSports Media Group"
       },
       {
-       "titre": "Chalet Hotels to acquire Six Senses Vana in Dehradun for ₹479 crore",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNllwYlZQX3diVkdGYThMTFBvRjRWaDlYSUg3SXNPMWh5RHR4N040T2lSRFJLMVZqTnVMUWpHNEVhUDZJc050WjRlUVRWOXRqMzFXZUU0YmJrWHZJS3BHRFdGVnNPZlF1ZVRTM0ZLb05vZWw1enY4QlBVWkd3V1I3N3E1ZzM4N1QwS2x0d1o0Q0tzVzZsR0hZRVR3cGxnb3ozbG9LN2xuU2IxX0k?oc=5",
-       "source": "Travel Trade Journal"
+       "titre": "L'hôtel Memling de Kinshasa, lieu emblématique de la Sabena, a été vendu",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWVFFX09kSTBPLXJJdUxJblU1cEE5ZEI2QmxrMUpWOThkTXVzckZIai1OUlpSWTFzemZzMUZmWHAyMDJYamtLbFItcGlaZjhqR04yWjZfVW10cERvelA2bzhDVE1MZ090eTNpTmJkRTNTcUVVRG5NelJKN1lPUzJtSWF3SEIxcnRQOWNSNk5DdndoVm1jX3I1dEo5eldsOVpNWGtweGgtaGttVXRjYUZqa3BaY2dQVXJ6bS1aYV9vcnVQNEMyaEQ5SHNwZ2M2LW5sSC04ekhzVXVud0pOQ0E?oc=5",
+       "source": "La Libre.be"
       }
      ]
     },
     {
-     "texte": "Le fonds Apollo a demandé à un groupe hôtelier irlandais d'étudier la cession d'actifs.",
+     "texte": "TPG AG Europe Real Estate et QuinSpark ont acquis trois hôtels situés près de Disneyland Paris.",
      "articles": [
       {
-       "titre": "Apollo tells Irish hotel group to explore sale of assets",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcFdvelFpcng2X3V1cFdOU0ljalhQSmJOZ24wUnZDZGd6d3FiekNFVzRHVjVIb0VUcUZMSS1EQUVvT1JYbG9HS2w5dUo2ZWpJbVJMak4zbGRkY0VYZnhDczk1OUlrWldsU3RuSHZIeUdGZDVjWk9aVHh6Zm1oMy1PV0pGVTlybnpYOU5tZmo5T0x0cGtpR0N5bGhhQThqVXhG?oc=5",
-       "source": "Business Post"
+       "titre": "TPG AG Europe Real Estate And QuinSpark Acquire Three Hotels Near Disneyland Paris",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMm9HOUc5U3pMNlQ1dHRrME1CMTUtdlpHSG1ieWtmbW41Y0M3ck1JelhUckhqb28wVktpVTJMTkdQcTdmSEV4SWlqSzlxVW94aE4xYzIwejlUZzNKZEFhVnF5Q0pwTG40Z0I0RHhkWDZEbXdEeERkMjNrODMxRHhXOWpmNkZJazhEZDRCYWotNjk2MkhEV2p3MnYtNDhWdHdnVFBjZw?oc=5",
+       "source": "Pulse 2.0"
       }
      ]
     },
     {
-     "texte": "Malgré la pression sur le pouvoir d'achat, vols chers et hôtels complets sont au rendez-vous selon Daily Nation ; Travel Pulse revient sur la fusion de Sandals et l'effet de la Coupe du monde sur l'hôtellerie parmi les faits marquants de 2026.",
+     "texte": "Au Kenya, les trois villes-stations du programme Vision 2030 restent bloquées par des problèmes d'acquisition de terrains.",
      "articles": [
       {
-       "titre": "What tough times? Expensive flights, hotels sold out despite cost-of-living squeeze",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTlLT1FVV3hvZ1VKT3JkOXhNanFqc1BoSTI1VlF3dXRfQml4aTBSRGFrNlJYNlFqUUdnbzBCNlhWcEU3bDRUYnJDME5mUlhiQ29nZkVtazk0ZV9GcjFSaWluTC0zMERobFYydDhnT2VWd2FYMV9RRHo1c21OLVF0UlNnSGYyMHBDbTR1QjJFZDdtckwxQ1V1MHRteUpfVHlTajE5dVh6ampxSjlGTnhnYVFBa1FXaV9rLXNSVFlaUkE?oc=5",
-       "source": "Daily Nation"
-      },
-      {
-       "titre": "Sandals Merger, World Cup’s Hotel Impact and The Top Hospitality News From 2026",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblN1eW1WWURWMUdJaV9sRE5kQlplQnJiTDRrRHpnaWJfd053Z3o4T04xWDlvYVEzNElQWGNYNjVuVXM3d296T3VwRWRORExWQmJZVVhHYmRoMURRTGQxd01xOHJlcEJxaTQ5NDQ1X0hLZmRiRENzajI3NDA5M09Wakt4REg0aXltZUhaS2dmd295bC1BQU1wcjQ1N2xEU1dJODBPMUFPRGwyU2JUYktNX2JDUUotTE5DYW1mSlhqQmVwdUp4LVRDUA?oc=5",
-       "source": "Travel Pulse"
+       "titre": "Kenya's three Vision 2030 Resort cities remain stalled over land acquisition",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1FiQ211OGhvRHZ3dzJjcmR1bWV2eTBsZ0sxZEQwTHpYRV9iSGZCWVJ6cWV6X1dqMnVJSUZaQy1teGc1QlliVEYzMVJSb2JQWm5WVG9PVnB5OHo1OFVwTU13X294ZEdPaDZDRGxJZENEYmR2QXl2LW1ZLVRHQ2ZLUmlUZnM1SHVIeVdtTF9EN3pFTXp6LXhaSGhhOWdlVWZxMm5JZ3B2LUtHWm1nUW1Bc3ZWWi1NWk51RDhmNQ?oc=5",
+       "source": "Mjengo Hub"
       }
      ]
     },
     {
-     "texte": "Franck Gervais, PDG de Pierre & Vacances-Center Parcs, détaille la stratégie des quatre marques du groupe, tandis que Hospitality Net voit dans des opérateurs comme Bob W et KABIN le signe d'un retour des hôtels lifestyle.",
+     "texte": "Tendances : Skift identifie cinq dilemmes pour les groupes hôteliers de luxe en 2027 (marques, propriété, revenus, IA), les hôtels lifestyle reviennent avec des opérateurs comme Bob W et KABIN, et selon Duve les services sur mesure représentent 44,3 % des achats d'upsell.",
      "articles": [
       {
-       "titre": "Franck Gervais (Pierre & Vacances-Center Parcs) : \"On veut redonner vie à un lieu de patrimoine\"",
-       "url": "https://hospitality-on.com/fr/hotellerie/franck-gervais-pierre-vacances-center-parcs-veut-redonner-vie-un-lieu-de-patrimoine",
-       "source": "Hospitality ON"
+       "titre": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
+       "url": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
+       "source": "Skift"
       },
       {
        "titre": "Lifestyle hotels are so back",
        "url": "https://www.hospitalitynet.org/opinion/4136028/lifestyle-hotels-are-so-back",
+       "source": "Hospitality Net"
+      },
+      {
+       "titre": "The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch",
+       "url": "https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch",
        "source": "Hospitality Net"
       }
      ]
