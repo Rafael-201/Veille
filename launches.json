@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-26T06:17:24Z",
+ "generated_at": "2026-12-27T05:51:56Z",
  "launches": [
   {
-   "name": "Long March 4B | Unknown Payload",
+   "name": "Long March 4B | Yaogan 56-04 to 09",
    "net": "2026-12-26T11:40:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "mission_type": "Unknown",
+   "mission_type": "Government/Top Secret",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T20:00:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "net": "2026-12-26T22:28:02Z",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -24,10 +24,10 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
   },
   {
-   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07",
+   "net": "2026-12-27T00:51:00Z",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "China Rocket Co. Ltd.",
    "pad": "Haiyang offshore launch location",
    "location": "Haiyang Oriental Spaceport",
@@ -68,17 +68,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
   },
   {
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "TBD",
-   "status_label": "To Be Determined",
-   "provider": "Russian Space Forces",
-   "pad": "Unknown Pad",
-   "location": "Plesetsk Cosmodrome, Russian Federation",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg"
-  },
-  {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net": "2027-01-02T17:38:00Z",
    "status": "Go",
@@ -88,6 +77,17 @@
    "location": "Vandenberg SFB, CA, USA",
    "mission_type": "Communications",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
+  },
+  {
+   "name": "H3-30 | IGS Optical Time Diversification 1",
+   "net": "2027-01-10T23:00:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "Mitsubishi Heavy Industries",
+   "pad": "Yoshinobu Launch Complex LP-2",
+   "location": "Tanegashima Space Center, Japan",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg"
   }
  ]
 }

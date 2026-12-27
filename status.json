@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:17:24Z",
+ "generated_at": "2026-12-27T05:51:56Z",
  "sources": [
   {
    "name": "CNBC",
@@ -19,7 +19,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 14
+   "archived": 13
   },
   {
    "name": "MarketWatch",
@@ -29,7 +29,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 7
   },
   {
    "name": "Les Echos",
@@ -39,7 +39,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 6
+   "archived": 4
   },
   {
    "name": "BFM Business",
@@ -49,7 +49,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 9
   },
   {
    "name": "BCE",
@@ -79,7 +79,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 14
+   "archived": 12
   },
   {
    "name": "Le Parisien Économie",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 15
   },
   {
    "name": "Libération Économie",
@@ -109,7 +109,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 503: Backend is unhealthy",
-   "archived": 3
+   "archived": 0
   },
   {
    "name": "ScienceDaily",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 6
+   "archived": 5
   },
   {
    "name": "Futura",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "SpaceNews",
@@ -157,9 +157,9 @@
    "topic": null,
    "url": "https://spacenews.com/feed/",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null,
-   "archived": 2
+   "archived": 0
   },
   {
    "name": "NASASpaceflight",
@@ -167,9 +167,9 @@
    "topic": null,
    "url": "https://www.nasaspaceflight.com/feed/",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null,
-   "archived": 3
+   "archived": 2
   },
   {
    "name": "Spaceflight Now",
@@ -209,7 +209,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 7
   },
   {
    "name": "Hospitality ON",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 6
+   "archived": 5
   },
   {
    "name": "Hotel Dive",
@@ -227,9 +227,9 @@
    "topic": null,
    "url": "https://www.hoteldive.com/feeds/news/",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null,
-   "archived": 4
+   "archived": 2
   },
   {
    "name": "Hospitality Net",
@@ -239,7 +239,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 9
   },
   {
    "name": "Skift",
@@ -249,7 +249,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 6
   },
   {
    "name": "Transactions · Amérique du Nord",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 6
   },
   {
    "name": "Transactions · Amérique latine",
@@ -289,7 +289,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 7
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 10
   },
   {
    "name": "Marchés · Amérique latine",
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 9
   },
   {
    "name": "Marchés · Europe",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "Marchés · Europe (FR)",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 6
   },
   {
    "name": "Marchés · Asie-Pacifique",
@@ -389,7 +389,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 15
+   "archived": 12
   },
   {
    "name": "Marchés · Afrique",
