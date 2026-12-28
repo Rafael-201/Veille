@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:17:26Z",
+ "generated_at": "2026-12-28T06:16:21Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -59,7 +59,7 @@
    "change_pct": 0.25,
    "month_pct": 3.01,
    "date": "2026-12-24",
-   "currency": "EUR"
+   "currency": null
   },
   {
    "symbol": "^FCHI",
@@ -95,40 +95,40 @@
    "symbol": "^TASI.SR",
    "name": "Tadawul (TASI)",
    "region": "moyen-orient",
-   "last": 9829.78,
-   "change_pct": -0.09,
-   "month_pct": -0.09,
-   "date": "2026-12-24",
+   "last": 9765.0,
+   "change_pct": -0.66,
+   "month_pct": -0.66,
+   "date": "2026-12-27",
    "currency": "SAR"
   },
   {
    "symbol": "^N225",
    "name": "Nikkei 225",
    "region": "asie",
-   "last": 60245.04,
-   "change_pct": -0.61,
-   "month_pct": 5.67,
-   "date": "2026-12-25",
+   "last": 59953.27,
+   "change_pct": -0.48,
+   "month_pct": 2.12,
+   "date": "2026-12-28",
    "currency": "JPY"
   },
   {
    "symbol": "^HSI",
    "name": "Hang Seng",
    "region": "asie",
-   "last": 22697.41,
-   "change_pct": 0.46,
-   "month_pct": 2.15,
-   "date": "2026-12-24",
+   "last": 22420.62,
+   "change_pct": -1.22,
+   "month_pct": -1.21,
+   "date": "2026-12-28",
    "currency": "HKD"
   },
   {
    "symbol": "000001.SS",
    "name": "Shanghai Composite",
    "region": "asie",
-   "last": 3557.74,
-   "change_pct": -0.73,
-   "month_pct": 2.34,
-   "date": "2026-12-25",
+   "last": 3547.97,
+   "change_pct": -0.27,
+   "month_pct": -1.62,
+   "date": "2026-12-28",
    "currency": "CNY"
   },
   {
@@ -145,10 +145,10 @@
    "symbol": "^CASE30",
    "name": "EGX 30",
    "region": "afrique",
-   "last": 50760.8,
-   "change_pct": -0.09,
-   "month_pct": -0.09,
-   "date": "2026-12-24",
+   "last": 50716.6,
+   "change_pct": -0.18,
+   "month_pct": -0.18,
+   "date": "2026-12-27",
    "currency": "EGP"
   }
  ]

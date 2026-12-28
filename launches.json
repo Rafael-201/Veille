@@ -1,46 +1,13 @@
 {
- "generated_at": "2026-12-27T06:17:26Z",
+ "generated_at": "2026-12-28T06:16:21Z",
  "launches": [
   {
-   "name": "Long March 4B | Yaogan 56-04 to 09",
-   "net": "2026-12-26T11:40:00Z",
+   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "net": "2026-12-27T13:56:00Z",
    "status": "Success",
    "status_label": "Launch Successful",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
-  },
-  {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T22:28:02Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "mission_type": "Communications",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
-  },
-  {
-   "name": "Smart Dragon 3 | Geely Constellation Group 07",
-   "net": "2026-12-27T00:51:00Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "China Rocket Co. Ltd.",
-   "pad": "Haiyang offshore launch location",
-   "location": "Haiyang Oriental Spaceport",
-   "mission_type": "Communications",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg"
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:15:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
    "provider": "Rocket Lab",
-   "pad": "Unknown Pad",
+   "pad": "Rocket Lab Launch Complex 1A",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "mission_type": "Earth Science",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
@@ -88,6 +55,39 @@
    "location": "Tanegashima Space Center, Japan",
    "mission_type": "Government/Top Secret",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg"
+  },
+  {
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2027-01-16T14:00:00Z",
+   "status": "TBC",
+   "status_label": "To Be Confirmed",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Commercial LC-2",
+   "location": "Wenchang Space Launch Site, People's Republic of China",
+   "mission_type": "Communications",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
+  },
+  {
+   "name": "Atlas V N22 | Starliner-1",
+   "net": "2027-01-19T19:35:00Z",
+   "status": "TBC",
+   "status_label": "To Be Confirmed",
+   "provider": "United Launch Alliance",
+   "pad": "Space Launch Complex 41",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "mission_type": "Human Exploration",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg"
+  },
+  {
+   "name": "KAIROS | JSDF SDA Demonstration satellite",
+   "net": "2027-01-22T06:00:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "Space One",
+   "pad": "Space One Launch Pad",
+   "location": "Spaceport Kii, Japan",
+   "mission_type": "Space Situational Awareness",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_image_20240216144656.jpeg"
   }
  ]
 }
