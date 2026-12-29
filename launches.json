@@ -1,22 +1,11 @@
 {
- "generated_at": "2026-12-28T06:45:05Z",
+ "generated_at": "2026-12-29T06:17:04Z",
  "launches": [
-  {
-   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
-   "net": "2026-12-27T13:56:00Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "Rocket Lab",
-   "pad": "Rocket Lab Launch Complex 1A",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "mission_type": "Earth Science",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
-  },
   {
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
+   "status": "Success",
+   "status_label": "Launch Successful",
    "provider": "Avio S.p.A",
    "pad": "Ariane Launch Area 1 (ELV)",
    "location": "Guiana Space Centre, French Guiana",
@@ -88,6 +77,17 @@
    "location": "Spaceport Kii, Japan",
    "mission_type": "Space Situational Awareness",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_image_20240216144656.jpeg"
+  },
+  {
+   "name": "Electron | Aspera",
+   "net": "2027-01-29T00:00:00Z",
+   "status": "TBD",
+   "status_label": "To Be Determined",
+   "provider": "Rocket Lab",
+   "pad": "Unknown Pad",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "mission_type": "Astrophysics",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:45:05Z",
+ "generated_at": "2026-12-29T06:17:03Z",
  "sources": [
   {
    "name": "CNBC",
@@ -29,7 +29,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 9
   },
   {
    "name": "Les Echos",
@@ -39,7 +39,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 6
   },
   {
    "name": "BFM Business",
@@ -49,7 +49,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 10
   },
   {
    "name": "BCE",
@@ -57,9 +57,9 @@
    "topic": null,
    "url": "https://www.ecb.europa.eu/rss/press.html",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null,
-   "archived": 1
+   "archived": 0
   },
   {
    "name": "CNBC Résultats",
@@ -79,7 +79,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 11
   },
   {
    "name": "Le Parisien Économie",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 9
   },
   {
    "name": "Nature",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 4
+   "archived": 5
   },
   {
    "name": "Futura",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "SpaceNews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 4
+   "archived": 3
   },
   {
    "name": "Space.com",
@@ -209,7 +209,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 6
+   "archived": 7
   },
   {
    "name": "Hospitality ON",
@@ -217,9 +217,9 @@
    "topic": null,
    "url": "https://hospitality-on.com/fr/rss.xml",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null,
-   "archived": 3
+   "archived": 2
   },
   {
    "name": "Hotel Dive",
@@ -269,7 +269,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "archived": 3
+   "archived": 1
   },
   {
    "name": "Transactions · Europe",
@@ -279,7 +279,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 5
   },
   {
    "name": "Transactions · Europe (FR)",
@@ -297,9 +297,9 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Dubai+OR+%22Abu+Dhabi%22+OR+Saudi+OR+UAE+OR+Qatar+OR+Oman+OR+Bahrain+OR+%22Middle+East%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "count": 3,
+   "count": 0,
    "error": null,
-   "archived": 4
+   "archived": 1
   },
   {
    "name": "Transactions · Asie-Pacifique",
@@ -317,9 +317,9 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Africa+OR+Morocco+OR+Egypt+OR+Kenya+OR+Nigeria+OR+Tanzania+OR+Mauritius+OR+%22South+Africa%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null,
-   "archived": 2
+   "archived": 1
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -336,9 +336,9 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22Wall+Street%22+OR+%22S%26P+500%22+OR+Nasdaq+OR+%22Dow+Jones%22+OR+TSX%29+stocks+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 11
   },
   {
@@ -346,10 +346,10 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28Ibovespa+OR+Bovespa+OR+%22Mexican+peso%22+OR+%22Latin+American+stocks%22+OR+Merval+OR+%22Brazil+stocks%22%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 9
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 7
   },
   {
    "name": "Marchés · Europe",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 13
   },
   {
    "name": "Marchés · Europe (FR)",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 7
   },
   {
    "name": "Marchés · Asie-Pacifique",
@@ -399,7 +399,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 8
   }
  ]
 }
