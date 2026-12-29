@@ -1,72 +1,77 @@
 {
- "generated_at": "2026-12-28T06:18:40Z",
+ "generated_at": "2026-12-29T06:19:29Z",
  "auteur": "Claude",
  "rubriques": {
   "finance": {
-   "titre": "Trump laisse passer la loi sur les puces vers la Chine et attaque la Fed, tandis que les tensions avec l'Iran pèsent sur les marchés du Golfe",
+   "titre": "Les Bourses finissent l'année en hausse, malgré les frappes américaines sur Cuba et le durcissement des restrictions sur les puces vers la Chine",
    "points": [
     {
-     "texte": "Donald Trump a annoncé qu'il ne signerait pas la loi durcissant les restrictions d'exportation de puces d'IA vers la Chine, adoptée par le Congrès, mais qu'il la laisserait entrer en vigueur le 2 janvier. À Singapour, Megaspeed, ancien client de Nvidia, est poursuivi pour le transfert de 576 serveurs d'une valeur de 161,84 millions de dollars, présentés comme des produits du crime.",
+     "texte": "Les actions progressent portées par la tech, tandis que les Treasuries et le dollar reculent. En Asie, les Bourses avancent malgré les frappes américaines sur Cuba ; l'Australie gagne 0,57 % et le Sensex et le Nifty rebondissent après un début de séance en baisse.",
      "articles": [
       {
-       "titre": "Donald Trump dit qu'il ne signera pas la loi de restriction des exportations de puces américaines, adoptée par le Congrès (mais il la laissera quand même entrer en vigueur le 2 janvier)",
-       "url": "https://www.bfmtv.com/economie/international/donald-trump-dit-qu-il-ne-signera-pas-la-loi-de-restriction-des-exportations-de-puces-americaines-adoptee-par-le-congres-mais-il-la-laissera-quand-meme-entrer-en-vigueur-le-2-janvier_AD-202612280057.html",
-       "source": "BFM Business"
+       "titre": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+       "source": "Bloomberg.com"
       },
       {
-       "titre": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-       "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
-       "source": "Bloomberg Markets"
+       "titre": "Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGNPb21WU3RzeW8yRTJ6TmdhdkU5dUxNUmY1dzNhYi1YM3hTdjV4ODlKNmtDWmVjRXVrQXRrbFZrbnRLN0dkUVNQNnl0QThhUUhvencybFg3aXlIbnJaaVRhZEVtcGhYNEZDd21fcVNaVGdEaVZQYzZMWHB3eEFoNG41QnBiVDJLdVdfM2EtYi1BTlNJNTZOdEFBbG9LRjJlR3VKRnJqWlbSAa4BQVVfeXFMTnc5aHRXY3Zyekota1dzMEVSblpBYWJ6UzU0elhaaTlQRjBEUnVnWlotTW9NaDUzVU1jR3JmMXNZaHpMdkRQeXdNSXlSM2t5NXlQZm5IZklwbXJ3TUlycU1sTndRY3pRZmdweXNOLWxNU25hSTRVX0RpX09RS2NKdkdyeVpaQ2s0UU5zazktMU5hUV9OeFZDWTVHU3Vvc1RWaTN0aGlJS21vMWxsbEtR?oc=5",
+       "source": "ABC News - Breaking News, Latest News and Videos"
       },
       {
-       "titre": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-       "source": "CNBC"
+       "titre": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaU9pSUx1N0xwYTZhVmw2WTJ3WmFSSTNYcmRRU0hqYnUtLUJtRnJPR0JxMnNma0pnTi02dFpDSWRyRHRnYnZyLU9HaGNuRXNoZHNwUDBVazdweG4xdzhUdURneEhVc083MS1pQmZ2dmxLVjJkS1JVSzRUd0EyYU1adl9ERXY2RzZIeEUteDZzNVF6dDZLdkoteEp4ZlpYQTBOSjA2bldwRW82aXliNm1nR09RRHM1QQ?oc=5",
+       "source": "Investing.com"
       },
       {
-       "titre": "Megaspeed Has Until February on Criminal Charges",
-       "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
-       "source": "Bloomberg Markets"
+       "titre": "Sensex, Nifty rebound after falling in early trade | Business News",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWk4Z3ZVV3o5QjhiWmNiMTUybl9XaFVTLWtKenllTG1vV3hRcTgtXzhySzFOVUhXYVpDUlJ1RFdGbFRiR2hKUm40aDVJZ0hNM1J4eFJMOUFWUXZQdDNPSlR0N3lZUHEzblNEMHNTWjNTRWtTNTZ5a2gtdko5RFg1aHZHRWVYMktkdWcyTGxGYVc4TVdjZVBtM1NLUi1rRlBkWHJUNEZqNU5Sckc1V3Br0gG0AUFVX3lxTE9MNlFGLXZSTVNRQ1hKU2lLQkxJREJnd3N1S21jczBJS1dzQU50NVk4c2dOaVNGR3p5aktRUVhEM0VSS2sxTUNQUmRjN01VcnViTnNEbXlKV3AxYmVsaTVMaFRVSXdzdUZSV2Nfd1M0S0RGYnJQQXVOdUM3Sk12SHBuMTA2cXE2eFNpTDlkeDNrdzA2djB5ZF9MM25NeGlFZU9iMjQtdzhsc0lFbTRueDROcUJKUA?oc=5",
+       "source": "Hindustan Times"
       }
      ]
     },
     {
-     "texte": "Donald Trump a qualifié la Réserve fédérale de « plus grand et plus dangereux ennemi » des États-Unis, devant la Russie ou la Chine. En Israël, le gouverneur de la Banque centrale Amir Yaron a annoncé son départ d'ici mars, près de deux ans avant la fin de son mandat. Malgré quatre rencontres entre Trump et Xi Jinping en 2026, les droits de douane américains n'ont pas freiné les exportations chinoises.",
+     "texte": "L'Europe termine une année compliquée sur l'une des meilleures performances mondiales. AXA et Thales finissent 2026 sur un nouveau plus haut et la pharma a porté la Bourse suisse à des records, Sandoz en tête du SMI ; le CAC 40 a gagné 2,79 % en une semaine.",
      "articles": [
       {
-       "titre": "Donald Trump cible à nouveau la Réserve fédérale américaine, qu'il qualifie d'\"ennemi\" pire que la Russie ou la Chine",
-       "url": "https://www.bfmtv.com/economie/international/donald-trump-s-en-prend-a-nouveau-a-la-reserve-federale-americaine-qu-il-qualifie-d-ennemi-pire-que-la-russie-ou-la-chine_AD-202612280037.html",
-       "source": "BFM Business"
-      },
-      {
-       "titre": "Israël : le gouverneur de la Banque centrale démissionne",
-       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/israel-le-gouverneur-de-la-banque-centrale-demissionne-2269529",
+       "titre": "Bourse : l'Europe termine en fanfare une année compliquée",
+       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/bourse-leurope-termine-en-fanfare-une-annee-compliquee-2269632",
        "source": "Les Echos"
       },
       {
-       "titre": "Donald Trump a rencontré Xi Jinping quatre fois en 2026 mais n'en a rien tiré d'avantageux: les droits de douane américains n'ont pas permis de freiner la Chine qui aborde 2027 en position de force",
-       "url": "https://www.bfmtv.com/economie/donald-trump-a-rencontre-xi-jinping-quatre-fois-en-2026-mais-n-en-a-rien-tire-d-avantageux-les-droits-de-douane-americains-n-ont-pas-permis-de-freiner-la-chine-qui-aborde-2027-en-position-de-force_AV-202612280021.html",
-       "source": "BFM Business"
+       "titre": "AXA et Thales, le « fighting spirit » de la Saint-Sylvestre",
+       "url": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/axa-et-thales-le-fighting-spirit-de-la-saint-sylvestre-2269626",
+       "source": "Les Echos"
+      },
+      {
+       "titre": "La pharma a porté la bourse suisse vers des records: Sandoz s’affiche en tête des performances du SMI, Partners Group en queue de peloton",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNR085aHVMLTl6SWVqWW9pcEU0cFFyMzJiak4xUEJheEo5MWtCVlFQa2RPaWZBQ1FucjI2Ul9qM25rVGJhNkk1dkx6eDVtX2NjUFlzNXcwYXJibDM0dURfT0V4S19QdWRpSFJSdERwd0w3MHhhd2RodlpMQWI2WnB1LWZSRmxEeVhfSFE0a2RrNnNyZzh0MDdDdHl4T3hubzUzNkZBZUpUcTM5eVRxMG85c0hiTkJrVWtlRndiSHZCY0lLb2p5Um9GOWlPQ0paaEVkUXhpclZUdmVoT2RaY0E0Y3UtNmlNbmdZTUhBaXdCZ0lLNUZfZGVVVmlacG55ajZvZWwzN0NB?oc=5",
+       "source": "Le Temps"
+      },
+      {
+       "titre": "CAC 40 : +2,79 % en une semaine, et après ?",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ2o1SFpTX2ZvR3JJcVNGRTYzN2RObWZueWp4MHpHQm9vUnJmSHQ5RVJUZTFzdXFQc3pJX3d2a20xQlNET0wyc3BIaE9ta0FoYTVWUkNrQUR1bGlzQVE3ODMyWTJ1LWhocVNvVWNQYVRRLVllRGtfdnAtOWNTY3RjM1RNc0ZEN2FWUEFGeGptOVVyUUczNi1TUEFLazdIczZ4SGc?oc=5",
+       "source": "https://www.leconseilpatrimoine.fr/"
       }
      ]
     },
     {
-     "texte": "Les attaques de pétroliers, les hostilités entre l'Arabie saoudite et les Houthis et les risques liés à l'Iran font reculer la plupart des Bourses du Golfe, dont Aramco et Ma'aden à Riyad ; le CAC 40 a aussi reculé face aux tensions avec l'Iran. Des raffineurs asiatiques cherchent à mieux se protéger dans leurs contrats d'approvisionnement pour 2027 après la guerre entre les États-Unis et l'Iran.",
+     "texte": "Les frappes américaines sur Cuba pèsent sur le sentiment de marché et affaiblissent le peso mexicain ; la Chine les juge contraires au droit international. Donald Trump affirme que les États-Unis ont le « contrôle total » d'Ormuz, où des dizaines de navires ont été attaqués depuis le 14 décembre, et des raffineurs asiatiques renégocient leurs contrats pétroliers pour 2027.",
      "articles": [
       {
-       "titre": "Mideast Stocks: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQjJoYTlTQm9EYndlWkVHelk3T1l6WnRTNHdIa0h4Z2h0LU5tWTNxQzhDT0JiM2Zkc1B5aDFwam5NbkRfZkFsaDBYNWpjTzM4SThWQWlHMDliMW12UGtQTTB2NU9id09mZlRpci16d1dvZ0VDTXdsTEFEbjJNSzdsWVhYcHdTaEtOMDJGUTNPSFhacVl4VDhMQU40bHZ3Q0tEOEI4dDd5ZHVCbGpsVFlwY21IckhrN3ZjQWxpdEJnOFdpUlMyd0tNOTZpY055V3dDaXkyenR5aXZjSVRRTUJfcjVSN2Q?oc=5",
-       "source": "Zawya"
+       "titre": "Mexican Peso weakens as US strikes on Cuba turns market mood sour",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDBjMkVDc2h3U21HclFlVnVqU3RveWdlVUtnUC1ESWFTOHRneDBpa1hHYWJjZHN1cEdING9XdUtDWXg4eS15aWY2Rkllc2dQNk9tb3ZTZmhLNWRRSHpMVm9hWWtEaUFzMHQ0cHNfbFRRS0xXRHdpblJwRnpmM1Y3dVBld1dzM2JXRm8zZlRkanRPblhlNGZ4VEZOUnhmT2VmcDlRcUVWcXRia0pB?oc=5",
+       "source": "FXStreet"
       },
       {
-       "titre": "Wide losses pressure Saudi stocks Aramco and Ma'aden among the declining shares",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmtDbWtrZWdsX2ZWWFlWb2JIdXZ2bl9CS2swLVV5V0JISjRKSUlUbGVvUlFJM0VCQ3MyQ0xOb0hITlBOM1lBaDZDRlJOYnpTVTFNUE5ZVEREeGNjSGNFS09pZFFXTzZhbUhHNHR3N0tyYXpySG94ZGNaTUNZUG10ZXRVc2dLLXdiUkR2UUJFWWJJc2RmNFZLeFAycV9Ic0Y2cGtwT0xPbVZfdERwX29WTnA2Q3FETFJ3Q1NWRXoxVVVNMGRKMXZ0WWFudnpuSDk1?oc=5",
-       "source": "المتداول العربي"
+       "titre": "China States Opposition to US Strikes on Cuba",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
+       "source": "Bloomberg Markets"
       },
       {
-       "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
-       "source": "Bourse Direct"
+       "titre": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+       "source": "CNBC"
       },
       {
        "titre": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
@@ -76,93 +81,160 @@
      ]
     },
     {
-     "texte": "En fin d'année, le Dax pourrait viser un record dans des échanges calmes et le FTSE 100 a fermé pour Noël à 10 946,32 points après six séances de hausse. À Wall Street, les valeurs « value » battent les valeurs de croissance de leur plus large écart depuis des décennies, tandis qu'en Asie les actions et les contrats à terme américains reculent et que le pétrole monte.",
+     "texte": "Donald Trump laissera devenir loi, sans la signer, la législation qui restreint l'accès de la Chine aux puces d'IA, ce qui met à l'épreuve la trêve commerciale prolongée de six mois. À Singapour, Megaspeed, ancien client de Nvidia, est poursuivi pour le transfert de 576 serveurs d'une valeur de 161,84 millions de dollars.",
      "articles": [
       {
-       "titre": "Dax could head toward record high in quiet trading",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHlITmhZZ0NwZ01hS3g1WEF2LVRzOTdVU3FJc1ZENVFJS0lvTlg0dzNqZVNCWWFLRlRqTHlybFgyMl9jeUhHem5FSjdsN0tJeGk5SjU4VmNLREM3RHZDeXRGZU1hOWNVVzJZd3Z4dGxQeDl5M3hIY1cwazd1aTFNRE1WTjB2M0xyNVB0VWtLenBoN0paVE9sZ2RDcl9kSnZITWRaNzlB?oc=5",
-       "source": "marketscreener.com"
+       "titre": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+       "source": "Bloomberg Markets"
       },
       {
-       "titre": "FTSE 100 Closed for Christmas at 10,946.32 After Six-Day Rally: When the London Market Reopens",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTEFnazJoa1JheG1YQURRTFpYQnhfOEVIRWhmZVY5S3VmQlc0LVBUclYxQlMtd3lYMFhVekpsSTdMMVRYUVh2YXBlakVGSk5fTzlVNFV0UkM0OVoyYU1kVE5PZlc2MlBHUVExVGpqcGQxMVU2UlFrbEprdXp5ekY2eGNqQVNtVTJDM2tENWRzQ3BfSUZQRmY3VWNMT2xXUHVrZ21fNzc2blJjcm5Ud2xyTl9DUzJoZGkyMnU4Z1V2b0tDX0hVeWxOa2lUbjctdw?oc=5",
-       "source": "BBN Times"
+       "titre": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+       "source": "CNBC"
       },
       {
-       "titre": "Wall Street’s value stocks beat growth by widest margin in decades",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
-       "source": "Financial Times"
+       "titre": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
+       "source": "WSJ"
       },
       {
-       "titre": "Asian shares and US futures slip, while oil prices rise as tumultuous year winds down",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXZUNWVhcDR0alNvYzV0T0RaLWFtYlFzRnJlSHZIRkxOMVhuSld1RG9XbThGaWhFZWZpal8yWXhUYjRDRGdpN0NJaU1jaHhUM1VtaDQyZzJINjFDaG4tLWxfNlZ0WTdHYndjbG14RmRMbWlXMTl6TXBTYk53ekFVZmM5R3d1MUUwdnhtYnI1enBuQ1U1UEhDcTFlenRuXzh2TVJtdzdRb2lPWDV3TVNlUUdGUFFyMVRJRzdBbNIBygFBVV95cUxQMWFGdVV4U21XWkk2R05BOGJXd0tMSTE0NTcxYWl5WTR6MDAzQXUxR2stN2Q4azk2azRCcUFDUFJodFUycTJWU1QzOC1rWkp2NmpvbVBCOVVNMklJRDMyNFdjWHZCaS1OOFNESmNnQi1fTV9WU3VHTDFBU1kzYVBsRzBQV3FEQXpjaS03a0FXQl9fbzduRGstclI1YW5MSWNvczZNc3gwNVdFT0xBcWdXbjFMZFNnMUlvTDU2SlotSVlKWU9mRUlwd25B?oc=5",
-       "source": "DT Next"
+       "titre": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+       "source": "CNBC"
       }
      ]
     },
     {
-     "texte": "Crédit Mutuel Arkéa, Delubac, Ardian : les cyberattaques se sont multipliées contre les banques françaises en 2026. Mistral AI a reconnu un « accès non autorisé de tiers » à « une part très mineure de son infrastructure ».",
+     "texte": "Kingdom Holding, la société du prince saoudien Alwaleed bin Talal, a vendu pour environ 2 milliards de dollars de participations internationales. Au Royaume-Uni, les offres sur des sociétés du FTSE atteignent 147 milliards de livres, et Casino Guichard-Perrachon va quitter la Bourse de Paris.",
      "articles": [
       {
-       "titre": "Cyberattaques : 2026, l'année noire pour la sécurité des banques en France",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/cyberattaques-2026-lannee-noire-pour-la-securite-des-banques-en-france-2269534",
-       "source": "Les Echos"
+       "titre": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+       "source": "Bloomberg Markets"
       },
       {
-       "titre": "Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque",
-       "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/",
-       "source": "Libération Économie"
+       "titre": "Burnham urged to block sale of British defence giant as FTSE bids hit £147bn",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFpIeGlBMm5NQmFrTVZBOW9GNmJVa3p0WVZJbDJPbGhuWndpaHdzYlRIRDd3LXFRZk9SRmFEc2Y4WDlIZVBad3Q4OW5lb3RyczZ3bm5MdEVJVlhqNXV3TmpLb3JmMnNISDVjenhMQXN3QUtKcFh4RmhaZ1NtU0R1OUowWmVRT2ZTRkppYlI3QXp3RmRtQTZhb2F2a2FiaVYwNDM0?oc=5",
+       "source": "The Telegraph"
+      },
+      {
+       "titre": "Saint-Etienne. Casino Guichard-Perrachon va quitter la Bourse de Paris",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0E0bHNBVV9aVmZaS0pORk5iaVlkYkNEdk1ScEdTTVg5ck1NSGFGTmVPNEx5V3FSRFYyUFBHQ0VZamdFYmxZZGNwblBWbW80UXdfc0Y5VVdXbTlzYnFUb2YyQzdFNTNZWmF1cGtkTGZRQVVwXzNEcExWdGl3M0hiWlpMZXZ1dVB0elpUdkFCLWwtV20zNUk3Sy1iejJseUZFY3JkNnFRMFJnRmQxa3NwRFdUeWpjb0JBcDRoakxMQQ?oc=5",
+       "source": "mesinfos"
       }
      ]
     }
    ],
    "sujets": [
     {
-     "titre": "Golfe et Iran",
-     "resume": "Les tensions régionales font reculer les Bourses du Golfe et Paris.",
-     "texte": "Attaques de pétroliers, hostilités entre l'Arabie saoudite et les Houthis et risques iraniens pèsent sur les marchés du Golfe et sur Paris. Des raffineurs asiatiques renégocient leurs contrats pétroliers pour 2027.",
+     "titre": "Bourses de fin d'année",
+     "resume": "Wall Street, l'Asie et l'Europe terminent 2026 en hausse.",
+     "texte": "Les actions avancent portées par la tech, Treasuries et dollar en repli. L'Europe signe l'une des meilleures performances mondiales et Wall Street a résisté aux vents contraires de 2026.",
      "articles": [
       {
-       "titre": "Mideast Stocks: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQjJoYTlTQm9EYndlWkVHelk3T1l6WnRTNHdIa0h4Z2h0LU5tWTNxQzhDT0JiM2Zkc1B5aDFwam5NbkRfZkFsaDBYNWpjTzM4SThWQWlHMDliMW12UGtQTTB2NU9id09mZlRpci16d1dvZ0VDTXdsTEFEbjJNSzdsWVhYcHdTaEtOMDJGUTNPSFhacVl4VDhMQU40bHZ3Q0tEOEI4dDd5ZHVCbGpsVFlwY21IckhrN3ZjQWxpdEJnOFdpUlMyd0tNOTZpY055V3dDaXkyenR5aXZjSVRRTUJfcjVSN2Q?oc=5",
-       "source": "Zawya"
+       "titre": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+       "source": "Bloomberg.com"
       },
       {
-       "titre": "Wide losses pressure Saudi stocks Aramco and Ma'aden among the declining shares",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmtDbWtrZWdsX2ZWWFlWb2JIdXZ2bl9CS2swLVV5V0JISjRKSUlUbGVvUlFJM0VCQ3MyQ0xOb0hITlBOM1lBaDZDRlJOYnpTVTFNUE5ZVEREeGNjSGNFS09pZFFXTzZhbUhHNHR3N0tyYXpySG94ZGNaTUNZUG10ZXRVc2dLLXdiUkR2UUJFWWJJc2RmNFZLeFAycV9Ic0Y2cGtwT0xPbVZfdERwX29WTnA2Q3FETFJ3Q1NWRXoxVVVNMGRKMXZ0WWFudnpuSDk1?oc=5",
-       "source": "المتداول العربي"
+       "titre": "Bourse : l'Europe termine en fanfare une année compliquée",
+       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/bourse-leurope-termine-en-fanfare-une-annee-compliquee-2269632",
+       "source": "Les Echos"
       },
       {
-       "titre": "Gulf Stocks Fall As Regional Tensions Continue",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHB0dmtGcHA1UmtnYlo3ZnFILVpjbXQyWkRNVUh1TFB3WkRDMTJCMThxQ0tqdTdmWmttTktwWUJRYUxPOG52UUhYX2dmMDY3Z3VMOE5WNnBDbTc3b0V4T3VNdEJUVnplencwS2lLY1ZvbEtEdjVtckhGMlV0MWNYRA?oc=5",
-       "source": "Finimize"
+       "titre": "2026, l'année où Wall Street a évité le naufrage",
+       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/2026-lannee-ou-wall-street-a-evite-le-naufrage-2269606",
+       "source": "Les Echos"
       },
       {
-       "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
-       "source": "Bourse Direct"
+       "titre": "AXA et Thales, le « fighting spirit » de la Saint-Sylvestre",
+       "url": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/axa-et-thales-le-fighting-spirit-de-la-saint-sylvestre-2269626",
+       "source": "Les Echos"
       },
       {
-       "titre": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+       "titre": "La pharma a porté la bourse suisse vers des records: Sandoz s’affiche en tête des performances du SMI, Partners Group en queue de peloton",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNR085aHVMLTl6SWVqWW9pcEU0cFFyMzJiak4xUEJheEo5MWtCVlFQa2RPaWZBQ1FucjI2Ul9qM25rVGJhNkk1dkx6eDVtX2NjUFlzNXcwYXJibDM0dURfT0V4S19QdWRpSFJSdERwd0w3MHhhd2RodlpMQWI2WnB1LWZSRmxEeVhfSFE0a2RrNnNyZzh0MDdDdHl4T3hubzUzNkZBZUpUcTM5eVRxMG85c0hiTkJrVWtlRndiSHZCY0lLb2p5Um9GOWlPQ0paaEVkUXhpclZUdmVoT2RaY0E0Y3UtNmlNbmdZTUhBaXdCZ0lLNUZfZGVVVmlacG55ajZvZWwzN0NB?oc=5",
+       "source": "Le Temps"
+      },
+      {
+       "titre": "CAC 40 : +2,79 % en une semaine, et après ?",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ2o1SFpTX2ZvR3JJcVNGRTYzN2RObWZueWp4MHpHQm9vUnJmSHQ5RVJUZTFzdXFQc3pJX3d2a20xQlNET0wyc3BIaE9ta0FoYTVWUkNrQUR1bGlzQVE3ODMyWTJ1LWhocVNvVWNQYVRRLVllRGtfdnAtOWNTY3RjM1RNc0ZEN2FWUEFGeGptOVVyUUczNi1TUEFLazdIczZ4SGc?oc=5",
+       "source": "https://www.leconseilpatrimoine.fr/"
+      },
+      {
+       "titre": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaU9pSUx1N0xwYTZhVmw2WTJ3WmFSSTNYcmRRU0hqYnUtLUJtRnJPR0JxMnNma0pnTi02dFpDSWRyRHRnYnZyLU9HaGNuRXNoZHNwUDBVazdweG4xdzhUdURneEhVc083MS1pQmZ2dmxLVjJkS1JVSzRUd0EyYU1adl9ERXY2RzZIeEUteDZzNVF6dDZLdkoteEp4ZlpYQTBOSjA2bldwRW82aXliNm1nR09RRHM1QQ?oc=5",
+       "source": "Investing.com"
+      },
+      {
+       "titre": "Sensex, Nifty rebound after falling in early trade | Business News",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWk4Z3ZVV3o5QjhiWmNiMTUybl9XaFVTLWtKenllTG1vV3hRcTgtXzhySzFOVUhXYVpDUlJ1RFdGbFRiR2hKUm40aDVJZ0hNM1J4eFJMOUFWUXZQdDNPSlR0N3lZUHEzblNEMHNTWjNTRWtTNTZ5a2gtdko5RFg1aHZHRWVYMktkdWcyTGxGYVc4TVdjZVBtM1NLUi1rRlBkWHJUNEZqNU5Sckc1V3Br0gG0AUFVX3lxTE9MNlFGLXZSTVNRQ1hKU2lLQkxJREJnd3N1S21jczBJS1dzQU50NVk4c2dOaVNGR3p5aktRUVhEM0VSS2sxTUNQUmRjN01VcnViTnNEbXlKV3AxYmVsaTVMaFRVSXdzdUZSV2Nfd1M0S0RGYnJQQXVOdUM3Sk12SHBuMTA2cXE2eFNpTDlkeDNrdzA2djB5ZF9MM25NeGlFZU9iMjQtdzhsc0lFbTRueDROcUJKUA?oc=5",
+       "source": "Hindustan Times"
+      },
+      {
+       "titre": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+       "source": "Bloomberg.com"
+      },
+      {
+       "titre": "Asian shares and US futures slip, while oil prices rise as tumultuous year winds down",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXZUNWVhcDR0alNvYzV0T0RaLWFtYlFzRnJlSHZIRkxOMVhuSld1RG9XbThGaWhFZWZpal8yWXhUYjRDRGdpN0NJaU1jaHhUM1VtaDQyZzJINjFDaG4tLWxfNlZ0WTdHYndjbG14RmRMbWlXMTl6TXBTYk53ekFVZmM5R3d1MUUwdnhtYnI1enBuQ1U1UEhDcTFlenRuXzh2TVJtdzdRb2lPWDV3TVNlUUdGUFFyMVRJRzdBbNIBygFBVV95cUxQMWFGdVV4U21XWkk2R05BOGJXd0tMSTE0NTcxYWl5WTR6MDAzQXUxR2stN2Q4azk2azRCcUFDUFJodFUycTJWU1QzOC1rWkp2NmpvbVBCOVVNMklJRDMyNFdjWHZCaS1OOFNESmNnQi1fTV9WU3VHTDFBU1kzYVBsRzBQV3FEQXpjaS03a0FXQl9fbzduRGstclI1YW5MSWNvczZNc3gwNVdFT0xBcWdXbjFMZFNnMUlvTDU2SlotSVlKWU9mRUlwd25B?oc=5",
+       "source": "DT Next"
+      },
+      {
+       "titre": "Le Nikkei finit en baisse de 0,49%",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSS1MOGVpNU1XU0w0MER6MVd2RHU3TmFXdGo0U3otYnNDMmpnN1dERnZyZXd2TWlhdzVKZENJdFVucDVDUEdQVmRHakZzZWNtcVpzQ1ZsSW5oYVB1bndMUWY0ajRkTDhYenpWLUdtcERzWjdqbXhsWjBYTDhkMmw2dEVJUnBXeGVQOElEWGI0MGZxZ1kxbXZlT2M3V0Y3aHNCUmsyTVBn?oc=5",
+       "source": "Investir Les Echos"
+      }
+     ]
+    },
+    {
+     "titre": "Frappes sur Cuba",
+     "resume": "Les frappes américaines sur Cuba assombrissent le climat des marchés.",
+     "texte": "Les frappes américaines sur Cuba pèsent sur le sentiment et affaiblissent le peso mexicain. La Chine et le Brésil appellent à l'arrêt immédiat des opérations militaires.",
+     "articles": [
+      {
+       "titre": "Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGNPb21WU3RzeW8yRTJ6TmdhdkU5dUxNUmY1dzNhYi1YM3hTdjV4ODlKNmtDWmVjRXVrQXRrbFZrbnRLN0dkUVNQNnl0QThhUUhvencybFg3aXlIbnJaaVRhZEVtcGhYNEZDd21fcVNaVGdEaVZQYzZMWHB3eEFoNG41QnBiVDJLdVdfM2EtYi1BTlNJNTZOdEFBbG9LRjJlR3VKRnJqWlbSAa4BQVVfeXFMTnc5aHRXY3Zyekota1dzMEVSblpBYWJ6UzU0elhaaTlQRjBEUnVnWlotTW9NaDUzVU1jR3JmMXNZaHpMdkRQeXdNSXlSM2t5NXlQZm5IZklwbXJ3TUlycU1sTndRY3pRZmdweXNOLWxNU25hSTRVX0RpX09RS2NKdkdyeVpaQ2s0UU5zazktMU5hUV9OeFZDWTVHU3Vvc1RWaTN0aGlJS21vMWxsbEtR?oc=5",
+       "source": "ABC News - Breaking News, Latest News and Videos"
+      },
+      {
+       "titre": "China States Opposition to US Strikes on Cuba",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
        "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "US strikes on Cuba sour market sentiment, weigh on Mexican Peso",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaU8zelQ2N2s4OVdBRmFtbGZQNF9SdjB4cDlHcWN0OGkyQ0FrV0l3Yk9TRnU0WENLckxYdU1rcnhqZmQ1Rk1vLW9tbnVMU1N5S0tVT01vQmltclVWcVBveGVKT1hkTFVwZVlFQ2FrdTI4c0xnaVBrMWJaYmtFQzFLVkRRbzRoMGlNczMxYk5YeGtDTVJ4VS1aUXNaeExzM3A4eTFVNktmWXp3dmw0aW5yZ1hRenpHallsZC1OeDVCTnJzRkZrNE50YzN0dnk?oc=5",
+       "source": "www.tmgm.com"
+      },
+      {
+       "titre": "Mexican Peso weakens as US strikes on Cuba turns market mood sour",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDBjMkVDc2h3U21HclFlVnVqU3RveWdlVUtnUC1ESWFTOHRneDBpa1hHYWJjZHN1cEdING9XdUtDWXg4eS15aWY2Rkllc2dQNk9tb3ZTZmhLNWRRSHpMVm9hWWtEaUFzMHQ0cHNfbFRRS0xXRHdpblJwRnpmM1Y3dVBld1dzM2JXRm8zZlRkanRPblhlNGZ4VEZOUnhmT2VmcDlRcUVWcXRia0pB?oc=5",
+       "source": "FXStreet"
       }
      ]
     },
     {
      "titre": "Puces et Chine",
-     "resume": "Trump laisse passer la loi limitant les puces vers la Chine.",
-     "texte": "La loi durcissant les exportations de puces d'IA entrera en vigueur le 2 janvier sans la signature de Trump. Singapour poursuit Megaspeed pour 576 serveurs Nvidia ; les droits de douane n'ont pas freiné les exportations chinoises.",
+     "resume": "Washington durcit l'accès de la Chine aux puces d'IA.",
+     "texte": "Donald Trump laissera devenir loi la restriction sur les puces d'IA vers la Chine, test pour la trêve commerciale. Singapour poursuit Megaspeed pour le transfert de serveurs Nvidia.",
      "articles": [
-      {
-       "titre": "Donald Trump dit qu'il ne signera pas la loi de restriction des exportations de puces américaines, adoptée par le Congrès (mais il la laissera quand même entrer en vigueur le 2 janvier)",
-       "url": "https://www.bfmtv.com/economie/international/donald-trump-dit-qu-il-ne-signera-pas-la-loi-de-restriction-des-exportations-de-puces-americaines-adoptee-par-le-congres-mais-il-la-laissera-quand-meme-entrer-en-vigueur-le-2-janvier_AD-202612280057.html",
-       "source": "BFM Business"
-      },
       {
        "titre": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
        "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
        "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+       "source": "CNBC"
+      },
+      {
+       "titre": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
+       "source": "WSJ"
       },
       {
        "titre": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -173,87 +245,55 @@
        "titre": "Megaspeed Has Until February on Criminal Charges",
        "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
        "source": "Bloomberg Markets"
-      },
-      {
-       "titre": "Donald Trump a rencontré Xi Jinping quatre fois en 2026 mais n'en a rien tiré d'avantageux: les droits de douane américains n'ont pas permis de freiner la Chine qui aborde 2027 en position de force",
-       "url": "https://www.bfmtv.com/economie/donald-trump-a-rencontre-xi-jinping-quatre-fois-en-2026-mais-n-en-a-rien-tire-d-avantageux-les-droits-de-douane-americains-n-ont-pas-permis-de-freiner-la-chine-qui-aborde-2027-en-position-de-force_AV-202612280021.html",
-       "source": "BFM Business"
       }
      ]
     },
     {
-     "titre": "Bourses de fin d'année",
-     "resume": "Dax près d'un record, FTSE en hausse, Asie en léger repli.",
-     "texte": "Le Dax pourrait viser un record et le FTSE 100 a clôturé à 10 946,32 points après six séances de hausse. Le Sensex a bondi de 1 502 points et un rapport chinois propose de coordonner le soutien au marché actions.",
+     "titre": "Iran et Ormuz",
+     "resume": "Ormuz et les négociations avec l'Iran restent au centre.",
+     "texte": "Washington revendique le contrôle d'Ormuz tandis que l'Iran conditionne les pourparlers. Les Bourses du Golfe pèsent les chances d'un accord et les raffineurs asiatiques sécurisent leurs approvisionnements.",
      "articles": [
       {
-       "titre": "Dax could head toward record high in quiet trading",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHlITmhZZ0NwZ01hS3g1WEF2LVRzOTdVU3FJc1ZENVFJS0lvTlg0dzNqZVNCWWFLRlRqTHlybFgyMl9jeUhHem5FSjdsN0tJeGk5SjU4VmNLREM3RHZDeXRGZU1hOWNVVzJZd3Z4dGxQeDl5M3hIY1cwazd1aTFNRE1WTjB2M0xyNVB0VWtLenBoN0paVE9sZ2RDcl9kSnZITWRaNzlB?oc=5",
-       "source": "marketscreener.com"
+       "titre": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+       "source": "CNBC"
       },
       {
-       "titre": "FTSE 100 Closed for Christmas at 10,946.32 After Six-Day Rally: When the London Market Reopens",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTEFnazJoa1JheG1YQURRTFpYQnhfOEVIRWhmZVY5S3VmQlc0LVBUclYxQlMtd3lYMFhVekpsSTdMMVRYUVh2YXBlakVGSk5fTzlVNFV0UkM0OVoyYU1kVE5PZlc2MlBHUVExVGpqcGQxMVU2UlFrbEprdXp5ekY2eGNqQVNtVTJDM2tENWRzQ3BfSUZQRmY3VWNMT2xXUHVrZ21fNzc2blJjcm5Ud2xyTl9DUzJoZGkyMnU4Z1V2b0tDX0hVeWxOa2lUbjctdw?oc=5",
-       "source": "BBN Times"
+       "titre": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWtueUJ0bVNsSmJWT2Rhc0M4UUY2Q1oxdnpFV2FyWXpaT1BoMW9vb0RMWlJwUXI0QnJYLXRxdGI0eWVVY1RVOU1kNFVfdFBNTUl3Q1o5VnpyQWV2bnZYUWFPZTl4bzRNMEJ0QnZGSHhxRHJoSGo4SHFsdVNWb21nX1VjcGxfbFNMcE83dUtPVEY4UzQ5aDV4SWpMTlhNX2syc2pNZFRFMVp5VFXSAVZBVV95cUxNRG9pUWFsS092V3BGUHB0V3hrcHlJd29tZkNTdTdUV2oyOEhaelFjZTVZYUptdmktOGhIYllKcGhTNFNCNkk1dUhHcGJ2emRNeGdqeTBRQQ?oc=5",
+       "source": "Business Recorder"
       },
       {
-       "titre": "FTSE 100 rises as banks rally; losses in energy cap gains",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QRTNZbllBLU9SVFJycEdCeWc1QVp6aUViODhQb19xaEtyMHM1MmtKaS1VdU1zczBfZHNNUHRqS0lCMnpvTm9IZEloMDh6a29KSnBKcFJtMkVlMDNfZGRJS1ZWNGRFNHpQN3JLVFlPUS1mODFIOWlHd280SQ?oc=5",
-       "source": "Bermuda Broadcasting Company"
-      },
-      {
-       "titre": "Wall Street’s value stocks beat growth by widest margin in decades",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
-       "source": "Financial Times"
-      },
-      {
-       "titre": "Asian shares and US futures slip, while oil prices rise as tumultuous year winds down",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXZUNWVhcDR0alNvYzV0T0RaLWFtYlFzRnJlSHZIRkxOMVhuSld1RG9XbThGaWhFZWZpal8yWXhUYjRDRGdpN0NJaU1jaHhUM1VtaDQyZzJINjFDaG4tLWxfNlZ0WTdHYndjbG14RmRMbWlXMTl6TXBTYk53ekFVZmM5R3d1MUUwdnhtYnI1enBuQ1U1UEhDcTFlenRuXzh2TVJtdzdRb2lPWDV3TVNlUUdGUFFyMVRJRzdBbNIBygFBVV95cUxQMWFGdVV4U21XWkk2R05BOGJXd0tMSTE0NTcxYWl5WTR6MDAzQXUxR2stN2Q4azk2azRCcUFDUFJodFUycTJWU1QzOC1rWkp2NmpvbVBCOVVNMklJRDMyNFdjWHZCaS1OOFNESmNnQi1fTV9WU3VHTDFBU1kzYVBsRzBQV3FEQXpjaS03a0FXQl9fbzduRGstclI1YW5MSWNvczZNc3gwNVdFT0xBcWdXbjFMZFNnMUlvTDU2SlotSVlKWU9mRUlwd25B?oc=5",
-       "source": "DT Next"
-      },
-      {
-       "titre": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
-       "source": "DD News"
-      },
-      {
-       "titre": "China’s Stock Market Group Calls for Coordinated Support: Report",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+       "titre": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
        "source": "Bloomberg Markets"
+      },
+      {
+       "titre": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+       "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+       "source": "CNBC"
       }
      ]
     },
     {
-     "titre": "Banques centrales",
-     "resume": "Trump attaque la Fed, le gouverneur de la Banque d'Israël démissionne.",
-     "texte": "Donald Trump qualifie la Fed de « plus grand et plus dangereux ennemi » des États-Unis. Amir Yaron quittera la Banque centrale d'Israël d'ici mars, près de deux ans en avance.",
+     "titre": "Cessions et sorties de cote",
+     "resume": "Kingdom Holding cède 2 milliards, Casino quitte la Bourse.",
+     "texte": "Kingdom Holding a vendu environ 2 milliards de dollars d'actions internationales. Les offres sur le FTSE atteignent 147 milliards de livres et Casino va quitter la Bourse de Paris.",
      "articles": [
       {
-       "titre": "Donald Trump cible à nouveau la Réserve fédérale américaine, qu'il qualifie d'\"ennemi\" pire que la Russie ou la Chine",
-       "url": "https://www.bfmtv.com/economie/international/donald-trump-s-en-prend-a-nouveau-a-la-reserve-federale-americaine-qu-il-qualifie-d-ennemi-pire-que-la-russie-ou-la-chine_AD-202612280037.html",
-       "source": "BFM Business"
+       "titre": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+       "source": "Bloomberg Markets"
       },
       {
-       "titre": "Israël : le gouverneur de la Banque centrale démissionne",
-       "url": "https://www.lesechos.fr/finance-marches/marches-financiers/israel-le-gouverneur-de-la-banque-centrale-demissionne-2269529",
-       "source": "Les Echos"
-      }
-     ]
-    },
-    {
-     "titre": "Cyberattaques",
-     "resume": "Banques françaises et Mistral AI visées par des pirates.",
-     "texte": "Les cyberattaques contre les banques françaises se sont multipliées en 2026, de Crédit Mutuel Arkéa à Ardian. Mistral AI reconnaît un accès non autorisé à une petite part de son infrastructure.",
-     "articles": [
-      {
-       "titre": "Cyberattaques : 2026, l'année noire pour la sécurité des banques en France",
-       "url": "https://www.lesechos.fr/finance-marches/banque-assurances/cyberattaques-2026-lannee-noire-pour-la-securite-des-banques-en-france-2269534",
-       "source": "Les Echos"
+       "titre": "Burnham urged to block sale of British defence giant as FTSE bids hit £147bn",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFpIeGlBMm5NQmFrTVZBOW9GNmJVa3p0WVZJbDJPbGhuWndpaHdzYlRIRDd3LXFRZk9SRmFEc2Y4WDlIZVBad3Q4OW5lb3RyczZ3bm5MdEVJVlhqNXV3TmpLb3JmMnNISDVjenhMQXN3QUtKcFh4RmhaZ1NtU0R1OUowWmVRT2ZTRkppYlI3QXp3RmRtQTZhb2F2a2FiaVYwNDM0?oc=5",
+       "source": "The Telegraph"
       },
       {
-       "titre": "Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque",
-       "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/",
-       "source": "Libération Économie"
+       "titre": "Saint-Etienne. Casino Guichard-Perrachon va quitter la Bourse de Paris",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0E0bHNBVV9aVmZaS0pORk5iaVlkYkNEdk1ScEdTTVg5ck1NSGFGTmVPNEx5V3FSRFYyUFBHQ0VZamdFYmxZZGNwblBWbW80UXdfc0Y5VVdXbTlzYnFUb2YyQzdFNTNZWmF1cGtkTGZRQVVwXzNEcExWdGl3M0hiWlpMZXZ1dVB0elpUdkFCLWwtV20zNUk3Sy1iejJseUZFY3JkNnFRMFJnRmQxa3NwRFdUeWpjb0JBcDRoakxMQQ?oc=5",
+       "source": "mesinfos"
       }
      ]
     }
@@ -261,36 +301,46 @@
    "mouvements": {}
   },
   "science": {
-   "titre": "Un substitut au sel qui réduit le risque d'AVC et les avancées contre le cancer dominent l'actualité scientifique",
+   "titre": "Un os de Dénisovien inédit et un possible océan passé sur Hauméa dominent l'actualité scientifique",
    "points": [
     {
-     "texte": "Dans un essai clinique mené sur près de 21 000 personnes suivies cinq ans, remplacer le sel de table par un substitut a réduit de 14 % le risque d'AVC. Des chercheurs constatent que cette solution simple pour mieux contrôler la tension reste très peu utilisée.",
+     "texte": "Des scientifiques ont découvert dans une grotte du sud-ouest de la Chine le premier os d'avant-bras dénisovien connu, vieux de 140 000 ans, qui mêle traits néandertaliens et modernes. En Angleterre, un silex ramassé sur une plage s'est révélé être un outil taillé il y a plusieurs dizaines de milliers d'années.",
      "articles": [
       {
-       "titre": "Ni régime ni médicament : changer simplement de sel a réduit de 14 % le risque d'AVC chez 21 000 personnes suivies cinq ans",
-       "url": "https://www.futura-sciences.com/sante/actualites/hypertension-ni-regime-ni-medicament-changer-simplement-sel-reduit-14-risque-avc-chez-21-000-personnes-suivies-cinq-ans-prf21-140066/#xtor%3DRSS-8",
+       "titre": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+       "source": "ScienceDaily"
+      },
+      {
+       "titre": "Un garçon garde pendant trois ans dans sa chambre un silex ramassé sur une plage anglaise : le conservateur d'un musée a su tout de suite qui l'avait taillé",
+       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-garcon-garde-pendant-trois-ans-chambre-silex-ramasse-plage-anglaise-conservateur-musee-su-tout-suite-avait-taille-prf21-140282/#xtor%3DRSS-8",
+       "source": "Futura"
+      }
+     ]
+    },
+    {
+     "texte": "Vingt ans d'observations de Hubble suggèrent qu'un océan d'eau liquide a pu exister au cœur de Hauméa, planète naine en forme d'œuf au-delà de Neptune. Des simulations montrent qu'une matière noire ondulatoire pourrait laisser des empreintes dans la lumière d'objets lointains.",
+     "articles": [
+      {
+       "titre": "Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrange planète naine en forme d’œuf aux confins du Système solaire",
+       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/#xtor%3DRSS-8",
        "source": "Futura"
       },
       {
-       "titre": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+       "titre": "Strange distortions in cosmic light could unmask dark matter",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
        "source": "ScienceDaily"
       }
      ]
     },
     {
-     "texte": "Vaccin sur mesure, tumeur qui disparaît sans chirurgie : les progrès réalisés en 2026 pourraient marquer un tournant dans la lutte contre le cancer.",
+     "texte": "Près de 1,7 million d'espèces animales ont désormais leur « code-barres » ADN dans un registre numérique, utile pour suivre la perte de biodiversité. Sur une île australienne débarrassée de ses rats en 2019, un oiseau incapable de voler, tombé à 9 couples dans les années 1970, dépasse les 1 600 individus.",
      "articles": [
       {
-       "titre": "Vaccin sur mesure, tumeur qui disparaît sans chirurgie… Les progrès réalisés en 2026 pourraient marquer un tournant dans notre manière de combattre le cancer",
-       "url": "https://www.futura-sciences.com/sante/actualites/cancer-vaccin-mesure-tumeur-disparait-chirurgie-progres-realises-2026-pourraient-marquer-tournant-notre-maniere-combattre-cancer-140332/#xtor%3DRSS-8",
-       "source": "Futura"
-      }
-     ]
-    },
-    {
-     "texte": "Sur une île volcanique australienne débarrassée de ses rats en 2019, un oiseau incapable de voler, tombé à 9 couples dans les années 1970, dépasse désormais les 1 600 individus.",
-     "articles": [
+       "titre": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+       "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "source": "New Scientist"
+      },
       {
        "titre": "En 2019, cette île australienne élimine ses rats : cinq ans plus tard, un oiseau incapable de voler, tombé à 9 couples dans les années 1970, dépasse les 1 600 individus",
        "url": "https://www.futura-sciences.com/planete/actualites/cette-ile-australienne-elimine-rats-cinq-ans-plus-tard-oiseau-incapable-voler-tombe-9-couples-annees-1970-depasse-1-600-individus-prf21-140104/#xtor%3DRSS-8",
@@ -299,26 +349,16 @@
      ]
     },
     {
-     "texte": "Dans le sud de l'Espagne, des tombes vieilles de 3 800 ans montrent que de grands monuments funéraires collectifs ont été utilisés bien plus longtemps qu'on ne le pensait. Des scientifiques alertent aussi sur les momies vendues en ligne, qui pourraient abriter des spores fongiques dangereuses et des produits d'embaumement toxiques.",
+     "texte": "Des premières expériences suggèrent que la zéaxanthine, complément courant pour la vue, pourrait rendre l'immunothérapie anticancéreuse plus efficace. Aux États-Unis, des approbations de psychédéliques contre l'anxiété et la dépression résistantes sont attendues en 2027.",
      "articles": [
       {
-       "titre": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+       "titre": "A common eye health supplement could supercharge cancer treatments",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
        "source": "ScienceDaily"
       },
       {
-       "titre": "The mummy’s curse may be real, but it’s not supernatural",
-       "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
-       "source": "ScienceDaily"
-      }
-     ]
-    },
-    {
-     "texte": "L'intelligence artificielle a fait d'importants progrès dans le cassage du chiffrement qui protège Internet, ce qui interroge sur la sécurité des données en 2027.",
-     "articles": [
-      {
-       "titre": "AI vs encryption – will our data be safe in 2027?",
-       "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+       "titre": "Landmark approvals of psychedelic drugs expected in 2027",
+       "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
        "source": "New Scientist"
       }
      ]
@@ -326,31 +366,16 @@
    ]
   },
   "spatial": {
-   "titre": "Les sorties dans l'espace pour réparer le refroidissement de l'ISS et la préparation d'Artemis III font l'actualité spatiale",
+   "titre": "Artemis III franchit une étape avec le déploiement du SLS sur le pas de tir 39B",
    "points": [
     {
-     "texte": "Les astronautes Anil Menon (NASA) et Joshua Kutryk (Agence spatiale canadienne) ont libéré un collier bloqué puis remplacé le module de pompe défaillant du système de refroidissement de la Station spatiale internationale, le 27 décembre. Une troisième sortie est prévue mardi pour achever la réparation.",
+     "texte": "La NASA a amené le « short stack » du lanceur SLS d'Artemis III sur le pas de tir 39B du centre Kennedy le 28 décembre pour un test de remplissage.",
      "articles": [
       {
-       "titre": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
-       "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
-       "source": "Spaceflight Now"
-      },
-      {
-       "titre": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-       "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
-       "source": "Spaceflight Now"
-      },
-      {
-       "titre": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
-       "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+       "titre": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+       "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
        "source": "Space.com"
-      }
-     ]
-    },
-    {
-     "texte": "La NASA s'apprête à tester au pas de tir 39B le « Short Stack » du lanceur SLS de la mission Artemis III.",
-     "articles": [
+      },
       {
        "titre": "SLS Short Stack primed for 39B testing ahead of Artemis III",
        "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
@@ -359,31 +384,36 @@
      ]
     },
     {
-     "texte": "Couronne lunaire et halos au-dessus du Manitoba, Géminides au-dessus de la cascade de Mangyu : les images astronomiques de fin d'année se succèdent, et Space.com publie ses six astrophotos de lecteurs préférées de 2026.",
+     "texte": "Avio a mis en orbite six satellites radar italiens lors du troisième vol de son Vega C, déployant une constellation entièrement italienne.",
      "articles": [
       {
-       "titre": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-       "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-       "source": "NASA"
-      },
-      {
-       "titre": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-       "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-       "source": "NASA"
-      },
-      {
-       "titre": "Our 6 favorite astrophotos of 2026, captured by you",
-       "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-       "source": "Space.com"
+       "titre": "Avio’s Vega C launches all-Italian radar constellation",
+       "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+       "source": "NASASpaceflight"
       }
      ]
     },
     {
-     "texte": "Le 27 décembre 1984, la célèbre météorite martienne Allan Hills 84001 était découverte en Antarctique.",
+     "texte": "La NASA aborde 2027 avec 40 % des nations du monde signataires des accords Artemis pour une exploration spatiale pacifique et responsable.",
      "articles": [
       {
-       "titre": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+       "titre": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+       "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+       "source": "NASA"
+      }
+     ]
+    },
+    {
+     "texte": "Les « Little Red Dots » du télescope James Webb ont marqué la recherche en 2026, et des agents d'IA, aidés par des chercheurs, ont remporté un grand concours de cosmologie avec un modèle d'analyse d'images du ciel profond.",
+     "articles": [
+      {
+       "titre": "2026: The year of the James Webb Space Telescope's Little Red Dots",
+       "url": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
+       "source": "Space.com"
+      },
+      {
+       "titre": "AI agents helped researchers beat human competitors in top cosmology contest",
+       "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
        "source": "Space.com"
       }
      ]
@@ -391,25 +421,75 @@
    ]
   },
   "hotellerie": {
-   "titre": "Les transactions hôtelières de luxe se poursuivent, de Berlin à l'Inde",
+   "titre": "Transactions de luxe et monuments londoniens convertis en hôtels dominent l'actualité hôtelière",
    "points": [
     {
-     "texte": "Eurostars a acquis l'ancien Regent de Berlin, dont la réouverture en hôtel de luxe est visée pour 2027.",
+     "texte": "Chalet Hotels acquiert le Six Senses Vana pour 479 crores de roupies.",
      "articles": [
       {
-       "titre": "Eurostars Acquires Former Regent Berlin as Luxury Hotel Targets 2027 Reopening",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNallqc19vektqQ1cyUTF4RURQa05Ed2F5WTF5d1VQX19HLUc4cTBwWGNnZHdpVV9tNGY0dEV4M3hkdU9MdVRMWnJGVUpibGpKQS1Cd1ZHbjB2Yl9Rc0VOMGQyOWlBZmtPclNjTHJnNjFEM2x5QUlRMjdjeEN0Z3gwak5BMnlZazVCRmJzcFY0WFFfaG4tTmV2WGhTMHlSdVc4X05MazJfMVZ6ckVBM1l0cUNMcTl1SWJGOTlSQXl1YWhJWndTOEE?oc=5",
-       "source": "Travel And Tour World"
+       "titre": "Chalet Hotels Acquires Six Senses Vana for Rs 479 Crore",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtQ3pLbFBrSzBHVWF1ZHE0OGV4Rk5GLW5leFZ1VUNDdmVfUmpEcHJNSnNqQ3p4ZlBCS2EwLW1rYTE0bEEzcmJjajc3dzVoekFjRUNNY2dRVW5lZTlHdFdkckZsOVJQcTkzTlA3cXZlMA?oc=5",
+       "source": "TradeFlock"
       }
      ]
     },
     {
-     "texte": "En Inde, l'hôtel Six Senses Vana doit être vendu pour 48 millions d'euros.",
+     "texte": "À Londres, l'État a cédé un bail de 250 ans sur l'Admiralty Arch pour 60 millions de livres afin d'en faire un hôtel ; la BT Tower, vendue 275 millions de livres à un groupe hôtelier américain, doit rouvrir son dernier étage tournant au public.",
      "articles": [
       {
-       "titre": "Same tunic for all, no phones at the table: India’s Six Senses Vana hotel is to be sold for €48 million",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLTnBnZy02eXM5SDVZNEJpa3JROGk4eF9oSXNpNkNadnozc3Rycm8wcmtNVUJIblVvdDNuRW5SeUxPeXZSVC1qelhUUDBoVEtnbnI2d2ZZRm5XdW9iRDBqTW0zX3ZNajVTSmZsc0J6NEdaZ0U2ZEpYR3VxdWI?oc=5",
-       "source": "La Revue des Hôtels"
+       "titre": "The government sold a 250-year lease on Admiralty Arch for £60 million, and hotel guests will soon be able to sleep above the royal gateway while state processions pass underneath",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfVXNob3l4YVFDTnVCd1I0bVhwakhZN002cWhRcjdGX1M3Nm5NQVhocFprMjlLMUZhc3BxWDZQcFppMjZEOXZuLVU0TXhGamtCQkRyREJMTDRrV2FpLVJlejdrS2ZuYTE0MzI1WU96OHQ?oc=5",
+       "source": "British Heritage Travel"
+      },
+      {
+       "titre": "In 2024, BT sold its famous London tower to an American hotel group for £275 million. Its public galleries closed after a bomb in 1971, and the new owner plans to let visitors back up to the revolving top floor.",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMG0xLUxHUFIwWmpLLVQ1dl8xSk94VFBJRHF6UGZwYlUxX0FiSnZjRHU3QlhYRXZhbzN0dUh6LXhYMkxBVmllejluWGdLLUZRX0E1dGpVV0Rxdkk1VjFhUDJsX09xU0xwSm5za09mNUNJYWVpYnZNeDJFakhKYmZzTG5sZlRHbEE?oc=5",
+       "source": "British Heritage Travel"
+      }
+     ]
+    },
+    {
+     "texte": "Koos Bekker cède 146 millions d'euros d'actions Naspers et Prosus pour financer ses hôtels de luxe. En Australie, Kyron Capital Group vend le Fairfield City Central et l'Eaglehawk Hotel.",
+     "articles": [
+      {
+       "titre": "Afrique du Sud | Koos Bekker cède 146 M€ d’actions Naspers et Prosus pour financer ses hôtels de luxe",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13Sm9zTEhyMkNyWHFaZ0hvaWluc2laenNmU2dCTE8wTnQ2R0ZxM2NlRjJRZ1BjR1NCSndBak5NZW5VbnFuMWFOMk5OMFgwR3ZkN0tnUlRadmwteFNIR3pMbnNyYlZXenRNZ3gzaE9Yd0hQRjU0aUlUWW5UZE54Qzg?oc=5",
+       "source": "La Tribune de l'Hôtellerie"
+      },
+      {
+       "titre": "Kyron Capital Group Sells Fairfield City Central and Eaglehawk Hotel, Exchanges Contracts on Tweed Mall Above Book Value",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORm55Y3hRZE5nTUdYdVlROVY2clI2VlIzQ1ZMX05SRnF0ZmVMdjBlOFlZUVJFZm1JSWZ2RVppS3NhMGpMT1FEWXVyclN0NWRvNFZBdE9MNEw1S0J5VzY4Vmg1Mjl3STRGeEFqTzEyNTdoQ3kyendDcUZwQnJmTkVSejdVUFcxT0JZZ2lOeVg5NmQ0SFRHdUVTNkpMTTZVMTZHYy03RTJ5Znhta3lJdzdIc1NCY2hvRDRVV1hybHlFTmo0Z09uQ0U1WUF2X2dDRWZUaWRYRmpmTG0wd3RTOFlOR3AyaGxkbUVwRDAzNEw0ZU1OTGc?oc=5",
+       "source": "Kalkine"
+      }
+     ]
+    },
+    {
+     "texte": "Les frappes américaines sur Cuba perturbent les vols dans les Caraïbes, où le tourisme vers l'île s'est effondré. Les compagnies aériennes ont traversé 2026 grâce à des tarifs plus élevés plutôt qu'à davantage de passagers.",
+     "articles": [
+      {
+       "titre": "U.S. Strikes on Cuba Disrupt Flights Across the Caribbean",
+       "url": "https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela/",
+       "source": "Skift"
+      },
+      {
+       "titre": "What a Year of War and Sky-High Costs Revealed About Air Travel",
+       "url": "https://skift.com/2026/12/28/what-a-year-of-war-and-sky-high-costs-revealed-about-air-travel/",
+       "source": "Skift"
+      }
+     ]
+    },
+    {
+     "texte": "Au Vermont, le Trapp Family Lodge a réduit de 30 % le volume d'appels avec l'IA de Canary. En Crète, l'Agreco Farm de Grecotel a remporté le prix Best F&B des Hospitality Awards face à Hilton, IHG ou Hyatt.",
+     "articles": [
+      {
+       "titre": "AI Brings Modern Guest Communication to a Historic Resort",
+       "url": "https://www.hospitalitynet.org/casestudy/4136003/ai-brings-modern-guest-communication-to-a-historic-resort",
+       "source": "Hospitality Net"
+      },
+      {
+       "titre": "Agreco Farm, la ferme crétoise de Grecotel primée aux Hospitality Awards",
+       "url": "https://hospitality-on.com/fr/hotellerie/agreco-farm-la-ferme-cretoise-de-grecotel-primee-aux-hospitality-awards",
+       "source": "Hospitality ON"
       }
      ]
     }
