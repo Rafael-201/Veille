@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:17:03Z",
+ "generated_at": "2026-12-29T06:19:56Z",
  "sources": [
   {
    "name": "CNBC",
@@ -359,7 +359,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "Marchés · Europe (FR)",
