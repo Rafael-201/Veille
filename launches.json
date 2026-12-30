@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-29T07:14:57Z",
+ "generated_at": "2026-12-30T06:16:15Z",
  "launches": [
-  {
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-28T09:44:25Z",
-   "status": "Success",
-   "status_label": "Launch Successful",
-   "provider": "Avio S.p.A",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "mission_type": "Earth Science",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg"
-  },
-  {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:20:00Z",
-   "status": "Go",
-   "status_label": "Go for Launch",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "mission_type": "Government/Top Secret",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
-  },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net": "2027-01-02T17:38:00Z",
@@ -35,6 +13,17 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
   },
   {
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2027-01-04T00:11:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
+  },
+  {
    "name": "H3-30 | IGS Optical Time Diversification 1",
    "net": "2027-01-10T23:00:00Z",
    "status": "Go",
@@ -44,6 +33,17 @@
    "location": "Tanegashima Space Center, Japan",
    "mission_type": "Government/Top Secret",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-159",
+   "net": "2027-01-12T18:20:00Z",
+   "status": "Go",
+   "status_label": "Go for Launch",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "mission_type": "Government/Top Secret",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
   },
   {
    "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -59,8 +59,8 @@
   {
    "name": "Atlas V N22 | Starliner-1",
    "net": "2027-01-19T19:35:00Z",
-   "status": "TBC",
-   "status_label": "To Be Confirmed",
+   "status": "Go",
+   "status_label": "Go for Launch",
    "provider": "United Launch Alliance",
    "pad": "Space Launch Complex 41",
    "location": "Cape Canaveral SFS, FL, USA",

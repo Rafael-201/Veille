@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:14:57Z",
+ "generated_at": "2026-12-30T06:16:15Z",
  "sources": [
   {
    "name": "CNBC",
@@ -9,7 +9,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 13
   },
   {
    "name": "Bloomberg Markets",
@@ -29,7 +29,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 11
   },
   {
    "name": "Les Echos",
@@ -39,7 +39,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 10
   },
   {
    "name": "BFM Business",
@@ -49,7 +49,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 10
   },
   {
    "name": "BCE",
@@ -106,9 +106,9 @@
    "cat": "science",
    "topic": null,
    "url": "https://www.nature.com/nature.rss",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 503: Backend is unhealthy",
+   "error": null,
    "archived": 0
   },
   {
@@ -119,7 +119,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 12
   },
   {
    "name": "Quanta Magazine",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 8
   },
   {
    "name": "Futura",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "SpaceNews",
@@ -167,9 +167,9 @@
    "topic": null,
    "url": "https://www.nasaspaceflight.com/feed/",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null,
-   "archived": 2
+   "archived": 4
   },
   {
    "name": "Spaceflight Now",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 6
   },
   {
    "name": "Space.com",
@@ -209,7 +209,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 9
   },
   {
    "name": "Hospitality ON",
@@ -217,9 +217,9 @@
    "topic": null,
    "url": "https://hospitality-on.com/fr/rss.xml",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null,
-   "archived": 2
+   "archived": 5
   },
   {
    "name": "Hotel Dive",
@@ -239,7 +239,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 9
   },
   {
    "name": "Skift",
@@ -249,17 +249,17 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 6
   },
   {
    "name": "Transactions · Amérique du Nord",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28US+OR+%22New+York%22+OR+Florida+OR+California+OR+Texas+OR+Canada%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 4
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "archived": 2
   },
   {
    "name": "Transactions · Amérique latine",
@@ -279,17 +279,17 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 6
+   "archived": 7
   },
   {
    "name": "Transactions · Europe (FR)",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=h%C3%B4tel+%28rach%C3%A8te+OR+rachat+OR+acquiert+OR+cession+OR+c%C3%A8de+OR+vendu+OR+%22acquisition%22%29+when%3A7d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 6
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "archived": 4
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -299,16 +299,16 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "archived": 1
+   "archived": 0
   },
   {
    "name": "Transactions · Asie-Pacifique",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Japan+OR+China+OR+Singapore+OR+India+OR+Thailand+OR+Australia+OR+Vietnam+OR+Indonesia+OR+Bali+OR+Maldives+OR+%22Hong+Kong%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "archived": 0
   },
   {
@@ -327,9 +327,9 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=h%C3%B4tel+%28rachat+OR+acquiert+OR+cession+OR+rach%C3%A8te%29+%28Maroc+OR+S%C3%A9n%C3%A9gal+OR+%22C%C3%B4te+d%27Ivoire%22+OR+Tunisie+OR+Afrique%29+when%3A30d&hl=fr&gl=FR&ceid=FR%3Afr",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": null,
-   "archived": 1
+   "archived": 3
   },
   {
    "name": "Marchés · Amérique du Nord",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 11
   },
   {
    "name": "Marchés · Amérique latine",
@@ -366,10 +366,10 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22CAC+40%22+OR+%22Bourse+de+Paris%22+OR+%22Bourse+suisse%22+OR+%22SMI%22+OR+%22march%C3%A9s+europ%C3%A9ens%22%29+when%3A2d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 12
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "archived": 11
   },
   {
    "name": "Marchés · Moyen-Orient",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 9
   },
   {
    "name": "Marchés · Asie-Pacifique",
@@ -396,10 +396,10 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28JSE+OR+%22Nigerian+stocks%22+OR+EGX30+OR+%22African+markets%22+OR+%22South+African+rand%22%29+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 9
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "archived": 7
   }
  ]
 }
