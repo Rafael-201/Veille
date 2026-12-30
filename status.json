@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:16:15Z",
+ "generated_at": "2026-12-30T06:18:49Z",
  "sources": [
   {
    "name": "CNBC",
@@ -256,10 +256,10 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28US+OR+%22New+York%22+OR+Florida+OR+California+OR+Texas+OR+Canada%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 2
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 4
   },
   {
    "name": "Transactions · Amérique latine",
@@ -286,9 +286,9 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=h%C3%B4tel+%28rach%C3%A8te+OR+rachat+OR+acquiert+OR+cession+OR+c%C3%A8de+OR+vendu+OR+%22acquisition%22%29+when%3A7d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 4
   },
   {
@@ -306,9 +306,9 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Japan+OR+China+OR+Singapore+OR+India+OR+Thailand+OR+Australia+OR+Vietnam+OR+Indonesia+OR+Bali+OR+Maldives+OR+%22Hong+Kong%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "error": null,
    "archived": 0
   },
   {
@@ -366,10 +366,10 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22CAC+40%22+OR+%22Bourse+de+Paris%22+OR+%22Bourse+suisse%22+OR+%22SMI%22+OR+%22march%C3%A9s+europ%C3%A9ens%22%29+when%3A2d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 11
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 13
   },
   {
    "name": "Marchés · Moyen-Orient",
@@ -396,10 +396,10 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28JSE+OR+%22Nigerian+stocks%22+OR+EGX30+OR+%22African+markets%22+OR+%22South+African+rand%22%29+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 7
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 10
   }
  ]
 }
