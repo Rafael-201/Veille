@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:16:07Z",
+ "generated_at": "2026-12-31T06:19:20Z",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -59,7 +59,7 @@
    "change_pct": 0.23,
    "month_pct": 3.6,
    "date": "2026-12-30",
-   "currency": null
+   "currency": "EUR"
   },
   {
    "symbol": "^FCHI",
@@ -125,9 +125,9 @@
    "symbol": "000001.SS",
    "name": "Shanghai Composite",
    "region": "asie",
-   "last": 3603.18,
-   "change_pct": 0.55,
-   "month_pct": -1.94,
+   "last": 3605.37,
+   "change_pct": 0.61,
+   "month_pct": -1.88,
    "date": "2026-12-31",
    "currency": "CNY"
   },

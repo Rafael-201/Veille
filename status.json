@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:16:07Z",
+ "generated_at": "2026-12-31T06:19:20Z",
  "sources": [
   {
    "name": "CNBC",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 13
+   "archived": 12
   },
   {
    "name": "Libération Économie",
@@ -266,10 +266,10 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Mexico+OR+Brazil+OR+Caribbean+OR+%22Latin+America%22+OR+Colombia+OR+Chile+OR+Argentina+OR+Peru+OR+%22Costa+Rica%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 1
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 2
   },
   {
    "name": "Transactions · Europe",
@@ -356,10 +356,10 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22European+shares%22+OR+%22Stoxx+600%22+OR+FTSE+OR+DAX+OR+%22European+stocks%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 9
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 11
   },
   {
    "name": "Marchés · Europe (FR)",
@@ -396,10 +396,10 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28JSE+OR+%22Nigerian+stocks%22+OR+EGX30+OR+%22African+markets%22+OR+%22South+African+rand%22%29+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 9
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 12
   }
  ]
 }
