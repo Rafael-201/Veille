@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:31:32Z",
+ "generated_at": "2027-01-01T06:16:00Z",
  "sources": [
   {
    "name": "CNBC",
@@ -9,7 +9,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 10
   },
   {
    "name": "Bloomberg Markets",
@@ -29,7 +29,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 8
   },
   {
    "name": "Les Echos",
@@ -49,7 +49,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 13
   },
   {
    "name": "BCE",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 15
   },
   {
    "name": "Libération Économie",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 10
+   "archived": 12
   },
   {
    "name": "Futura",
@@ -149,7 +149,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 12
   },
   {
    "name": "SpaceNews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 5
+   "archived": 3
   },
   {
    "name": "Space.com",
@@ -209,7 +209,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 11
+   "archived": 12
   },
   {
    "name": "Hospitality ON",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 8
   },
   {
    "name": "Hotel Dive",
@@ -239,7 +239,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 9
+   "archived": 12
   },
   {
    "name": "Skift",
@@ -249,7 +249,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 10
   },
   {
    "name": "Transactions · Amérique du Nord",
@@ -259,16 +259,16 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 7
+   "archived": 8
   },
   {
    "name": "Transactions · Amérique latine",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Mexico+OR+Brazil+OR+Caribbean+OR+%22Latin+America%22+OR+Colombia+OR+Chile+OR+Argentina+OR+Peru+OR+%22Costa+Rica%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 2
   },
   {
@@ -286,10 +286,10 @@
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=h%C3%B4tel+%28rach%C3%A8te+OR+rachat+OR+acquiert+OR+cession+OR+c%C3%A8de+OR+vendu+OR+%22acquisition%22%29+when%3A7d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 4
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "archived": 3
   },
   {
    "name": "Transactions · Moyen-Orient",
@@ -317,9 +317,9 @@
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=hotel+%28acquires+OR+acquisition+OR+acquired+OR+sells+OR+sold+OR+buys+OR+%22sale+of%22%29+%28Africa+OR+Morocco+OR+Egypt+OR+Kenya+OR+Nigeria+OR+Tanzania+OR+Mauritius+OR+%22South+Africa%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null,
-   "archived": 1
+   "archived": 2
   },
   {
    "name": "Transactions · Afrique (FR)",
@@ -329,7 +329,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 3
+   "archived": 4
   },
   {
    "name": "Marchés · Amérique du Nord",
@@ -346,30 +346,30 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28Ibovespa+OR+Bovespa+OR+%22Mexican+peso%22+OR+%22Latin+American+stocks%22+OR+Merval+OR+%22Brazil+stocks%22%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 9
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 10
   },
   {
    "name": "Marchés · Europe",
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22European+shares%22+OR+%22Stoxx+600%22+OR+FTSE+OR+DAX+OR+%22European+stocks%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 11
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "archived": 10
   },
   {
    "name": "Marchés · Europe (FR)",
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22CAC+40%22+OR+%22Bourse+de+Paris%22+OR+%22Bourse+suisse%22+OR+%22SMI%22+OR+%22march%C3%A9s+europ%C3%A9ens%22%29+when%3A2d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": true,
-   "count": 3,
-   "error": null,
-   "archived": 12
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "archived": 9
   },
   {
    "name": "Marchés · Moyen-Orient",
@@ -379,7 +379,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 10
   },
   {
    "name": "Marchés · Asie-Pacifique",
@@ -389,7 +389,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 13
   },
   {
    "name": "Marchés · Afrique",
@@ -399,7 +399,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 12
+   "archived": 10
   }
  ]
 }
