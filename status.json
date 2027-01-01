@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:16:00Z",
+ "generated_at": "2027-01-01T06:19:29Z",
  "sources": [
   {
    "name": "CNBC",
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 15
+   "archived": 12
   },
   {
    "name": "Libération Économie",
@@ -269,7 +269,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 2
+   "archived": 3
   },
   {
    "name": "Transactions · Europe",
@@ -279,16 +279,16 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "archived": 8
+   "archived": 9
   },
   {
    "name": "Transactions · Europe (FR)",
    "cat": "hotellerie",
    "topic": "transactions",
    "url": "https://news.google.com/rss/search?q=h%C3%B4tel+%28rach%C3%A8te+OR+rachat+OR+acquiert+OR+cession+OR+c%C3%A8de+OR+vendu+OR+%22acquisition%22%29+when%3A7d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "count": 3,
+   "error": null,
    "archived": 3
   },
   {
@@ -356,20 +356,20 @@
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22European+shares%22+OR+%22Stoxx+600%22+OR+FTSE+OR+DAX+OR+%22European+stocks%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 10
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 13
   },
   {
    "name": "Marchés · Europe (FR)",
    "cat": "finance",
    "topic": "marches",
    "url": "https://news.google.com/rss/search?q=%28%22CAC+40%22+OR+%22Bourse+de+Paris%22+OR+%22Bourse+suisse%22+OR+%22SMI%22+OR+%22march%C3%A9s+europ%C3%A9ens%22%29+when%3A2d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "archived": 9
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "archived": 11
   },
   {
    "name": "Marchés · Moyen-Orient",
